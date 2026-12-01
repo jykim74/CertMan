@@ -339,7 +339,7 @@ int ManApplet::checkLicense()
         ret = JS_LCN_dec( strEmail.toStdString().c_str(), &binEncLCN, &binLCN );
         if( ret != 0 )
         {
-            elog( QString( "failed to decrypt license: %1" ).arg( JERR(ret)));
+//            elog( QString( "failed to decrypt license: %1" ).arg( JERR(ret)));
             goto end;
         }
     }
@@ -349,7 +349,7 @@ int ManApplet::checkLicense()
     ret = JS_LCN_ParseBIN( &binLCN, &license_info_ );
     if( ret != 0 )
     {
-        elog( QString( "failed to parse license: %1" ).arg( JERR(ret)));
+//        elog( QString( "failed to parse license: %1" ).arg( JERR(ret)));
         goto end;
     }
 
@@ -373,7 +373,7 @@ int ManApplet::checkLicense()
     }
     else
     {
-        elog( QString( "The license is invalid: %1" ).arg( JERR(ret)));
+//        elog( QString( "The license is invalid: %1" ).arg( JERR(ret)));
     }
 
 end :
