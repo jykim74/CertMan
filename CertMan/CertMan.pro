@@ -270,6 +270,9 @@ RESOURCES += \
 
 TRANSLATIONS += i18n/certman_ko_KR.ts
 TRANSLATIONS += i18n/certman_ja_JP.ts
+TRANSLATIONS += i18n/certman_zh_CN.ts
+TRANSLATIONS += i18n/certman_es_ES.ts
+TRANSLATIONS += i18n/certman_de_DE.ts
 
 INCLUDEPATH += "../../PKILib"
 
