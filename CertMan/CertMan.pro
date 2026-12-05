@@ -269,6 +269,7 @@ RESOURCES += \
     certman.qrc
 
 TRANSLATIONS += i18n/certman_ko_KR.ts
+TRANSLATIONS += i18n/certman_ja_JP.ts
 
 INCLUDEPATH += "../../PKILib"
 
