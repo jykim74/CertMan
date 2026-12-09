@@ -29,6 +29,7 @@ public:
     void setAuthorization( const QString strUserID, const QString strPasswd );
     void setNonce( bool bVal );
     void setPIN( const QString strPIN );
+    void setCMS( bool bVal );
 
 public slots:
     int readReady();
@@ -67,6 +68,7 @@ private:
     bool tls_;
     bool auth_;
     bool nonce_;
+    bool cms_;
     QString pin_;
 
     QString userid_;

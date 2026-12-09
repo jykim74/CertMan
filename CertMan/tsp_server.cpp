@@ -22,6 +22,7 @@ TSPServer::TSPServer( QObject *parent ) :
     tls_ = false;
     auth_ = false;
     nonce_ = false;
+    cms_ = false;
 
     memset( &tsp_cert_, 0x00, sizeof(BIN));
     memset( &tsp_pri_key_, 0x00, sizeof(BIN));
@@ -88,6 +89,11 @@ void TSPServer::setNonce( bool bVal )
 void TSPServer::setPIN( const QString strPIN )
 {
     pin_ = strPIN;
+}
+
+void TSPServer::setCMS( bool bVal )
+{
+    cms_ = bVal;
 }
 
 int TSPServer::startServer( int nPort )
@@ -193,20 +199,40 @@ int TSPServer::procTSP( const BIN *pReq, BIN *pRsp )
             goto end;
         }
 
-        ret = JS_TSP_encodeResponseByP11(
-            pReq, sHash, sPolicy, &tsp_cert_, &tsp_pri_key_, pP11CTX,
-            (void (*)(void *))serialCallback, (void *)dbMgr,
-            &nSerial, &binTST, &binP7, pRsp );
+        if( cms_ == true )
+        {
+            ret = JS_TSP_encodeResponseCMSByP11(
+                pReq, sHash, sPolicy, &tsp_cert_, &tsp_pri_key_, pP11CTX,
+                (void (*)(void *))serialCallback, (void *)dbMgr,
+                &nSerial, &binTST, &binP7, pRsp );
+        }
+        else
+        {
+            ret = JS_TSP_encodeResponseByP11(
+                pReq, sHash, sPolicy, &tsp_cert_, &tsp_pri_key_, pP11CTX,
+                (void (*)(void *))serialCallback, (void *)dbMgr,
+                &nSerial, &binTST, &binP7, pRsp );
+        }
 
         JS_PKCS11_Logout( pP11CTX );
         JS_PKCS11_CloseSession( pP11CTX );
     }
     else
     {
-        ret = JS_TSP_encodeResponse(
-            pReq, sHash, sPolicy, &tsp_cert_, &tsp_pri_key_,
-            (void (*)(void *))serialCallback, dbMgr,
-            &nSerial, &binTST, &binP7, pRsp );
+        if( cms_ == true )
+        {
+            ret = JS_TSP_encodeResponseCMS(
+                pReq, sHash, sPolicy, &tsp_cert_, &tsp_pri_key_,
+                (void (*)(void *))serialCallback, dbMgr,
+                &nSerial, &binTST, &binP7, pRsp );
+        }
+        else
+        {
+            ret = JS_TSP_encodeResponse(
+                pReq, sHash, sPolicy, &tsp_cert_, &tsp_pri_key_,
+                (void (*)(void *))serialCallback, dbMgr,
+                &nSerial, &binTST, &binP7, pRsp );
+        }
     }
 
     if( ret != 0 )
