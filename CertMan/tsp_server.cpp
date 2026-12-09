@@ -22,7 +22,7 @@ TSPServer::TSPServer( QObject *parent ) :
     tls_ = false;
     auth_ = false;
     nonce_ = false;
-    cms_ = false;
+    pkcs7_ = false;
 
     memset( &tsp_cert_, 0x00, sizeof(BIN));
     memset( &tsp_pri_key_, 0x00, sizeof(BIN));
@@ -91,9 +91,9 @@ void TSPServer::setPIN( const QString strPIN )
     pin_ = strPIN;
 }
 
-void TSPServer::setCMS( bool bVal )
+void TSPServer::setPKCS7( bool bVal )
 {
-    cms_ = bVal;
+    pkcs7_ = bVal;
 }
 
 int TSPServer::startServer( int nPort )
@@ -199,7 +199,7 @@ int TSPServer::procTSP( const BIN *pReq, BIN *pRsp )
             goto end;
         }
 
-        if( cms_ == true )
+        if( pkcs7_ == false )
         {
             ret = JS_TSP_encodeResponseCMSByP11(
                 pReq, sHash, sPolicy, &tsp_cert_, &tsp_pri_key_, pP11CTX,
@@ -219,7 +219,7 @@ int TSPServer::procTSP( const BIN *pReq, BIN *pRsp )
     }
     else
     {
-        if( cms_ == true )
+        if( pkcs7_ == false )
         {
             ret = JS_TSP_encodeResponseCMS(
                 pReq, sHash, sPolicy, &tsp_cert_, &tsp_pri_key_,

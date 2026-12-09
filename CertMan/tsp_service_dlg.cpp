@@ -220,7 +220,7 @@ void TSPServiceDlg::clickStart()
     tsp_srv_->setTSPPriKey( &binPriKey, bP11 );
     tsp_srv_->setNonce( mNeedNonceCheck->isChecked() );
     tsp_srv_->setPIN( mPINText->text() );
-    tsp_srv_->setCMS( mUseCMSCheck->isChecked() );
+    tsp_srv_->setPKCS7( mPKCS7Check->isChecked() );
 
     if( mAuthGroup->isChecked() ) tsp_srv_->setAuthorization( strUserID, strPasswd );
 
