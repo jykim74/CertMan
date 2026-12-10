@@ -405,12 +405,6 @@ int CAServer::procCMP( const BIN *pReq, BIN *pRsp )
         goto end;
     }
 
-    strDN = sReqInfo.pSubjectDN;
-    if( strDN.length() < 1 )
-    {
-        log( QString( "There is no DN value." ));
-        goto end;
-    }
 
     nProtectNid = JS_PKI_getNidFromTextOID( sReqInfo.pProtectAlg );
 
@@ -456,6 +450,16 @@ int CAServer::procCMP( const BIN *pReq, BIN *pRsp )
     }
 
     nReqType = sReqInfo.nType;
+
+    if( nReqType == JS_CMP_PKIBODY_IR || nReqType == JS_CMP_PKIBODY_CR || nReqType == JS_CMP_PKIBODY_P10CR )
+    {
+        strDN = sReqInfo.pSubjectDN;
+        if( strDN.length() < 1 )
+        {
+            log( QString( "There is no DN value." ));
+            goto end;
+        }
+    }
 
     switch (nReqType) {
     case JS_CMP_PKIBODY_GENM:
@@ -1068,6 +1072,9 @@ int CAServer::runCMP_GENM( void *pSrvCTX, const BIN *pReq, const QString strAuth
 
     JNumBINList *pValueList = NULL;
     BINList *pChainList = NULL;
+
+    if( pITAVList == NULL )
+        return JSR_CMP_GENM_FAIL;
 
     setITAVValue( pITAVList, &pValueList );
     getChainList( &pChainList );
