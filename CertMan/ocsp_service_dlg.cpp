@@ -223,6 +223,8 @@ void OCSPServiceDlg::clickStart()
     if( ret != JSR_OK )
     {
         manApplet->warningBox( tr( "failed to start server: %1").arg(ret), this );
+        delete ocsp_srv_;
+        ocsp_srv_ = nullptr;
         goto end;
     }
 

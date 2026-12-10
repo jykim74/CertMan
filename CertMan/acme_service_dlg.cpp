@@ -345,6 +345,8 @@ void ACMEServiceDlg::clickStart()
     ret = acme_srv_->startServer( nPort );
     if( ret != JSR_OK )
     {
+        delete acme_srv_;
+        acme_srv_ = nullptr;
         manApplet->warningBox( tr( "failed to start server: %1").arg(ret), this );
         goto end;
     }

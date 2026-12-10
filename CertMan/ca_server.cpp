@@ -120,7 +120,24 @@ int CAServer::startServer( int nPort )
     else
     {
         if( tls_ == true )
+        {
+            int nKeyType = JS_PKI_getCertKeyType( &tls_cert_ );
+            int nPriType = -1;
+            if( nKeyType == JS_PKI_KEY_TYPE_RSA )
+                nPriType = QSsl::Rsa;
+            else if( nKeyType == JS_PKI_KEY_TYPE_ECDSA )
+                nPriType = QSsl::Ec;
+            else if( nKeyType == JS_PKI_KEY_TYPE_DSA )
+                nPriType = QSsl::Dsa;
+            else
+            {
+                elog( QString( "Invalid TLS KeyAlgorithm: %1").arg( nKeyType ));
+                log( "Could not start server" );
+                return JSR_ERR;
+            }
+
             log( QString( "TLS Listening to port: %1" ).arg( nPort ));
+        }
         else
             log( QString( "Listening to port: %1" ).arg( nPort ));
 
@@ -1038,6 +1055,9 @@ void CAServer::incomingConnection( qintptr  socketDescriptor )
         else
         {
             elog( QString( "Invalid TLS KeyAlgorithm: %1").arg( nKeyType ));
+            tls_client_->disconnectFromHost();
+            tls_client_->deleteLater();
+            tls_client_ = nullptr;
             return;
         }
 
