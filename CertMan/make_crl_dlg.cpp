@@ -125,14 +125,14 @@ void MakeCRLDlg::accept()
 
     if( caCert.getStatus() == JS_CERT_STATUS_REVOKE )
     {
-        QString strMsg = tr( "The CA certificate has been revoked. continue?" );
+        QString strMsg = tr( "The CA certificate has been revoked. Continue?" );
         bool bVal = manApplet->yesOrNoBox( strMsg, NULL );
         if( bVal == false ) return;
     }
 
     if( caCert.getNotAfter() < now_t )
     {
-        QString strMsg = tr( "The CA certificate has been expired. continue?" );
+        QString strMsg = tr( "The CA certificate has expired. Continue?" );
         bool bVal = manApplet->yesOrNoBox( strMsg, NULL );
         if( bVal == false ) return;
     }

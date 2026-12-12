@@ -410,7 +410,7 @@ void MakeCertDlg::accept()
 
         if( issuerCert.getStatus() == JS_CERT_STATUS_REVOKE )
         {
-            QString strMsg = tr( "The CA certificate has been revoked. continue?" );
+            QString strMsg = tr( "The CA certificate has been revoked. Continue?" );
             bool bVal = manApplet->yesOrNoBox( strMsg, NULL );
             if( bVal == false )
             {
@@ -424,7 +424,7 @@ void MakeCertDlg::accept()
 
         if( issuerCert.getNotAfter() < now_t )
         {
-            QString strMsg = tr( "The CA certificate has been expired. continue?" );
+            QString strMsg = tr( "The CA certificate has expired. Continue?" );
             bool bVal = manApplet->yesOrNoBox( strMsg, NULL );
             if( bVal == false )
             {

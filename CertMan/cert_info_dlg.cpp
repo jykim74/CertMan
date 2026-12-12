@@ -134,7 +134,7 @@ void CertInfoDlg::slotTreeMenuRequested( QPoint pos )
 
     if( item == NULL )
     {
-        manApplet->warningBox( tr( "No avaiable item" ), this );
+        manApplet->warningBox( tr( "No available items" ), this );
         return;
     }
 
@@ -161,7 +161,7 @@ void CertInfoDlg::treeViewCert()
 
     if( item == NULL )
     {
-        manApplet->warningBox( tr( "No avaiable item" ), this );
+        manApplet->warningBox( tr( "No available items" ), this );
         return;
     }
 
@@ -691,7 +691,7 @@ void CertInfoDlg::clickPathValidation()
     manApplet->log( QString( "PVDCertValid : %1").arg(ret));
     if( ret == 1 )
     {
-        QString strOK = "Path Validation was successfull";
+        QString strOK = "Path Validation was successful";
         manApplet->log( strOK );
         manApplet->messageBox( strOK, this );
     }

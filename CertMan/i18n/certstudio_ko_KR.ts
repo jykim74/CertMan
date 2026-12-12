@@ -137,7 +137,7 @@
     </message>
     <message>
         <location filename="../acme_service_dlg.ui" line="796"/>
-        <source>TLS Certificate and Privte Key</source>
+        <source>TLS Certificate and Private Key</source>
         <translation>TLS 인증서 및 개인키</translation>
     </message>
     <message>
@@ -967,7 +967,7 @@
     </message>
     <message>
         <location filename="../crl_info_dlg.cpp" line="132"/>
-        <source>CRL Verification was successfull</source>
+        <source>CRL Verification was successful</source>
         <translation>CRL 검증에 성공하였습니다.</translation>
     </message>
     <message>
@@ -985,7 +985,7 @@
         <translation type="vanished">CA 정보가 없습니다</translation>
     </message>
     <message>
-        <source>CRL Verification is successfull</source>
+        <source>CRL Verification is successful</source>
         <translation type="vanished">CRL 검증에 성공하였습니다.</translation>
     </message>
     <message>
@@ -1459,7 +1459,7 @@
     <message>
         <location filename="../cert_info_dlg.cpp" line="137"/>
         <location filename="../cert_info_dlg.cpp" line="164"/>
-        <source>No avaiable item</source>
+        <source>No available items</source>
         <translation>선택된 아이템이 없습니다</translation>
     </message>
     <message>
@@ -2597,7 +2597,7 @@
     <message>
         <location filename="../lcn_info_dlg.cpp" line="620"/>
         <location filename="../lcn_info_dlg.cpp" line="736"/>
-        <source>You have changed license. Restart to apply it?</source>
+        <source>The license has changed. Restart now to apply it?</source>
         <translation>라이선스가 변경 되었습니다.적용을 위해 다시 시작 하시겠습니까?</translation>
     </message>
     <message>
@@ -2659,7 +2659,7 @@
     </message>
     <message>
         <location filename="../login_dlg.cpp" line="57"/>
-        <source>Plaes enter a assword</source>
+        <source>Please enter a password</source>
         <translation>암호를 입력하세요</translation>
     </message>
     <message>
@@ -2908,7 +2908,7 @@
     </message>
     <message>
         <location filename="../mainwindow2.cpp" line="1074"/>
-        <source>You have changed toolbar settings. Restart to apply it?</source>
+        <source>Toolbar settings have changed. Restart now to apply them?</source>
         <translation>툴바 설정이 변경 되었습니다. 다시 시작 하겠습니까?</translation>
     </message>
     <message>
@@ -3606,28 +3606,28 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="539"/>
-        <source>Setting up an TSP server</source>
+        <source>Setting up a TSP server</source>
         <translation>TSP 서버 설정 하기</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="547"/>
         <location filename="../mainwindow.cpp" line="606"/>
-        <source>Setting up an CMP server</source>
+        <source>Setting up a CMP server</source>
         <translation>CMP 서버 설정 하기</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="555"/>
-        <source>Setting up an register server</source>
+        <source>Setting up a registration server</source>
         <translation>등록 서버 설정 하기</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="563"/>
-        <source>Setting up an CC server</source>
+        <source>Setting up a CC server</source>
         <translation>CC 서버 설정 하기</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="571"/>
-        <source>Setting up an KMS server</source>
+        <source>Setting up a KMS server</source>
         <translation>KMS 서버 설정 하기</translation>
     </message>
     <message>
@@ -3642,7 +3642,7 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="590"/>
-        <source>Setting up an TSP service</source>
+        <source>Setting up a TSP service</source>
         <translation>TSP 서버 설정 하기</translation>
     </message>
     <message>
@@ -3716,7 +3716,7 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1017"/>
-        <source>The data(%1) is created successfully</source>
+        <source>The database(%1) was created successfully</source>
         <translation>데이타(%1) 생성에 성공하였습니다</translation>
     </message>
     <message>
@@ -3867,7 +3867,7 @@
     <message>
         <location filename="../mainwindow.cpp" line="3839"/>
         <location filename="../mainwindow.cpp" line="4072"/>
-        <source>The certificate has not keypair data</source>
+        <source>The certificate has no key pair data</source>
         <translation>인증서가 키 쌍 정보가 없습니다</translation>
     </message>
     <message>
@@ -3934,7 +3934,7 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="4535"/>
-        <source>There are no OCSP settinsgs</source>
+        <source>There are no OCSP settings</source>
         <translation>OCSP 설정이 없습니다</translation>
     </message>
     <message>
@@ -4416,7 +4416,7 @@
         <translation>서명자 등록</translation>
     </message>
     <message>
-        <source>Make CRL profille</source>
+        <source>Make CRL profile</source>
         <translation type="vanished">CRL 프로파일 만들기</translation>
     </message>
     <message>
@@ -4489,7 +4489,7 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="408"/>
-        <source>Create a CRL profille</source>
+        <source>Create a CRL profile</source>
         <translation>CRL 프로파일 만들기</translation>
     </message>
     <message>
@@ -4698,7 +4698,7 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="823"/>
-        <source>getCRLWitSCEP</source>
+        <source>Get CRL with SCEP</source>
         <translation>SCEP로 CRL가져오기</translation>
     </message>
     <message>
@@ -4726,7 +4726,7 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="908"/>
-        <source>Issue whit CMP</source>
+        <source>Issue with CMP</source>
         <translation>CMP로 발급</translation>
     </message>
     <message>
@@ -4880,12 +4880,12 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2661"/>
-        <source>The cert have certificates or crls to be issued</source>
+        <source>This certificate has issued certificates or CRLs</source>
         <translation>해당 인증서는 발급한 인증서 또는 CRL이 있습니다.</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2742"/>
-        <source>The KeyNum(%1) has already used in Req or Cert</source>
+        <source>KeyNum(%1) is already used in a request or certificate</source>
         <translation>키 번호(%1) 은 요청서 또는 인증서에서 이미 사용 되고 있습니다.</translation>
     </message>
     <message>
@@ -5035,7 +5035,7 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1852"/>
-        <source>Are you sure to remove?</source>
+        <source>Are you sure you want to remove it?</source>
         <translation>정말로 제거 하겠습니까?</translation>
     </message>
     <message>
@@ -5098,7 +5098,7 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2530"/>
-        <source>A item is not selected</source>
+        <source>No item is selected</source>
         <translation>아이템이 선택 되지 않았습니다</translation>
     </message>
     <message>
@@ -5112,7 +5112,7 @@
         <translation>라이선스 정보</translation>
     </message>
     <message>
-        <source>You have changed license. Restart to apply it?</source>
+        <source>The license has changed. Restart now to apply it?</source>
         <translation type="vanished">라이선스가 변경 되었습니다.적용을 위해 다시 시작 하시겠습니까?</translation>
     </message>
     <message>
@@ -5127,7 +5127,7 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1244"/>
-        <source>Are you sure to close database?</source>
+        <source>Are you sure you want to close the database?</source>
         <translation>정말 데이타베이스를 닫겠습니까?</translation>
     </message>
     <message>
@@ -5148,7 +5148,7 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2369"/>
-        <source>Set Password successfully</source>
+        <source>Password set successfully</source>
         <translation>패스워드 설정에 성공하였습니다</translation>
     </message>
     <message>
@@ -5166,7 +5166,7 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2511"/>
-        <source>Change Password successfully</source>
+        <source>Password changed successfully</source>
         <translation>패스워드 변경에 성공 하였습니다</translation>
     </message>
     <message>
@@ -5307,12 +5307,12 @@
     </message>
     <message>
         <location filename="../make_crl_dlg.cpp" line="128"/>
-        <source>The CA certificate has been revoked. continue?</source>
+        <source>The CA certificate has been revoked. Continue?</source>
         <translation>CA 인증서가 만료 되었습니다. 계속 하시겠습니까?</translation>
     </message>
     <message>
         <location filename="../make_crl_dlg.cpp" line="135"/>
-        <source>The CA certificate has been expired. continue?</source>
+        <source>The CA certificate has expired. Continue?</source>
         <translation>CA 인증서가 만료 되었습니다. 계속 하시겠습니까?</translation>
     </message>
     <message>
@@ -5673,7 +5673,7 @@
     </message>
     <message>
         <location filename="../make_crl_profile_dlg.ui" line="522"/>
-        <source>Ceritificate Issuer</source>
+        <source>Certificate Issuer</source>
         <translation>인증서 발급자</translation>
     </message>
     <message>
@@ -5798,7 +5798,7 @@
     </message>
     <message>
         <location filename="../make_crl_profile_dlg.cpp" line="518"/>
-        <source>Enter OID and Value both</source>
+        <source>Enter both OID and Value</source>
         <translation>OID 와 값 둘다 입력하세요</translation>
     </message>
     <message>
@@ -5852,7 +5852,7 @@
     </message>
     <message>
         <location filename="../make_crl_profile_dlg.ui" line="427"/>
-        <source>FixedNumer</source>
+        <source>Fixed Number</source>
         <translation>고정된 번호</translation>
     </message>
     <message>
@@ -6010,7 +6010,7 @@
     </message>
     <message>
         <location filename="../make_cert_dlg.cpp" line="413"/>
-        <source>The CA certificate has been revoked. continue?</source>
+        <source>The CA certificate has been revoked. Continue?</source>
         <translation>CA 인증서가 폐기 되었습니다. 계속 하시겠습니까?</translation>
     </message>
     <message>
@@ -6122,7 +6122,7 @@
     </message>
     <message>
         <location filename="../make_cert_dlg.cpp" line="427"/>
-        <source>The CA certificate has been expired. continue?</source>
+        <source>The CA certificate has expired. Continue?</source>
         <translation>CA 인증서가 만료 되었습니다. 계속 하시겠습니까?</translation>
     </message>
     <message>
@@ -6835,7 +6835,7 @@
     </message>
     <message>
         <location filename="../make_cert_profile_dlg.cpp" line="154"/>
-        <source>View certificate profille</source>
+        <source>View certificate profile</source>
         <translation>인증서 프로파일 보기</translation>
     </message>
     <message>
@@ -6972,7 +6972,7 @@
     </message>
     <message>
         <location filename="../make_cert_profile_dlg.cpp" line="1098"/>
-        <source>Enter issuerDomainPolicy and subjectDomainPolicy both</source>
+        <source>Enter both issuerDomainPolicy and subjectDomainPolicy</source>
         <translation>IssuerDomainPolicy 와 SubjectDomainPolicy 값 둘다 입력하세요</translation>
     </message>
     <message>
@@ -6987,7 +6987,7 @@
     </message>
     <message>
         <location filename="../make_cert_profile_dlg.cpp" line="1178"/>
-        <source>Enter OID and Value both</source>
+        <source>Enter both OID and Value</source>
         <translation>OID 와 값 둘다 입력하세요</translation>
     </message>
     <message>
@@ -7093,7 +7093,7 @@
     </message>
     <message>
         <location filename="../make_cert_profile_dlg.cpp" line="506"/>
-        <source>Both Certificate and CSR and the The certificate first</source>
+        <source>Both Certificate and CSR and the certificate first</source>
         <translation>인증서 요청서 확장 둘다 사용 (인증서 우선)</translation>
     </message>
     <message>
@@ -8166,7 +8166,7 @@
     </message>
     <message>
         <location filename="../new_key_dlg.cpp" line="226"/>
-        <source>You have to write name</source>
+        <source>Please enter a name</source>
         <translation>이름을 입력하세요</translation>
     </message>
     <message>
@@ -9120,7 +9120,7 @@
     <name>ProgressDlg</name>
     <message>
         <location filename="../progress_dlg.ui" line="14"/>
-        <source>Progres Status Window</source>
+        <source>Progress Status Window</source>
         <translation>진행 상태 창</translation>
     </message>
     <message>
@@ -9176,7 +9176,7 @@
     </message>
     <message>
         <location filename="../progress_dlg.cpp" line="196"/>
-        <source>Set Password successfully</source>
+        <source>Password set successfully</source>
         <translation>패스워드 설정에 성공하였습니다</translation>
     </message>
     <message>
@@ -9191,7 +9191,7 @@
     </message>
     <message>
         <location filename="../progress_dlg.cpp" line="324"/>
-        <source>Change Password successfully</source>
+        <source>Password changed successfully</source>
         <translation>패스워드 변경에 성공 하였습니다</translation>
     </message>
 </context>
@@ -9301,7 +9301,7 @@
     </message>
     <message>
         <location filename="../pub_ldap_dlg.cpp" line="149"/>
-        <source>failed to create parent all: %1</source>
+        <source>failed to create all parent entries: %1</source>
         <translation>상단 모두 생성에 실패하였습니다: %1</translation>
     </message>
     <message>
@@ -9311,7 +9311,7 @@
     </message>
     <message>
         <location filename="../pub_ldap_dlg.cpp" line="160"/>
-        <source>publish to LDAP successfully</source>
+        <source>Published to LDAP successfully</source>
         <translation>LDAP 배포에 성공하였습니다</translation>
     </message>
     <message>
@@ -9880,22 +9880,22 @@
     </message>
     <message>
         <location filename="../renew_cert_dlg.cpp" line="182"/>
-        <source>The CA certificate has been revoked. continue?</source>
+        <source>The CA certificate has been revoked. Continue?</source>
         <translation>CA 인증서가 폐기 되었습니다. 계속 하시겠습니까?</translation>
     </message>
     <message>
         <location filename="../renew_cert_dlg.cpp" line="189"/>
-        <source>The CA certificate has been expired. continue?</source>
+        <source>The CA certificate has expired. Continue?</source>
         <translation>CA 인증서가 만료 되었습니다. 계속 하시겠습니까?</translation>
     </message>
     <message>
         <location filename="../renew_cert_dlg.cpp" line="239"/>
-        <source>It(%1) cannot be earlier than issuer time(%2).</source>
+        <source>The time(%1) cannot be earlier than the issuer's validity start(%2).</source>
         <translation>시작 시간(%1)은 발급자 시간(%2) 보다 빠를 수 없습니다.</translation>
     </message>
     <message>
         <location filename="../renew_cert_dlg.cpp" line="260"/>
-        <source>It(%1) cannot be later than the issuer time(%2).</source>
+        <source>The time(%1) cannot be later than the issuer's validity end(%2).</source>
         <translation>종료 시간(%1)은 발급자 시간(%2) 보다 늦을 수 없습니다.</translation>
     </message>
     <message>
@@ -10261,7 +10261,7 @@
     </message>
     <message>
         <location filename="../settings_dlg.cpp" line="154"/>
-        <source>You have changed language. Restart to apply it?</source>
+        <source>The language has changed. Restart now to apply it?</source>
         <translation>언어를 바꾸었습니다. 다시 시작 할까요?</translation>
     </message>
     <message>
@@ -10276,7 +10276,7 @@
     </message>
     <message>
         <location filename="../settings_dlg.cpp" line="431"/>
-        <source>Restored to default settings. Restart to apply it?</source>
+        <source>Default settings have been restored. Restart now to apply them?</source>
         <translation>초기 설정 복원 되었습니다. 적용을 위해 다시 시작 하겠습니까?</translation>
     </message>
     <message>
@@ -10289,7 +10289,7 @@
     </message>
     <message>
         <location filename="../settings_dlg.ui" line="181"/>
-        <source>Sever status check</source>
+        <source>Server status check</source>
         <translation>서버 상태 체크</translation>
     </message>
     <message>
@@ -10382,7 +10382,7 @@
     </message>
     <message>
         <location filename="../settings_dlg.ui" line="869"/>
-        <source>Attatch Signature</source>
+        <source>Attach Signature</source>
         <translation>서명 추가하기</translation>
     </message>
     <message>
@@ -10777,7 +10777,7 @@
     </message>
     <message>
         <location filename="../tsp_dlg.ui" line="312"/>
-        <source>View TST Infomation</source>
+        <source>View TST Information</source>
         <translation>TST 정보 보기</translation>
     </message>
     <message>
@@ -11550,8 +11550,8 @@
     </message>
     <message>
         <location filename="../view_cert_profile_dlg.ui" line="1461"/>
-        <source>requireExplicitPollicy</source>
-        <translation>requireExplicitPollicy</translation>
+        <source>requireExplicitPolicy</source>
+        <translation>requireExplicitPolicy</translation>
     </message>
     <message>
         <location filename="../view_cert_profile_dlg.ui" line="1505"/>
@@ -11674,7 +11674,7 @@
     </message>
     <message>
         <location filename="../view_cert_profile_dlg.cpp" line="763"/>
-        <source>Both Certificate and CSR and the The certificate first</source>
+        <source>Both Certificate and CSR and the certificate first</source>
         <translation>인증서 요청서 확장 둘다 사용 (인증서 우선)</translation>
     </message>
     <message>

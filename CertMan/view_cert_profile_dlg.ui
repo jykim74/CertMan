@@ -1458,7 +1458,7 @@
          <item row="0" column="3">
           <widget class="QLabel" name="mPC_REPLabel">
            <property name="text">
-            <string>requireExplicitPollicy</string>
+            <string>requireExplicitPolicy</string>
            </property>
           </widget>
          </item>

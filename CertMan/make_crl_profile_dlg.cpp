@@ -515,7 +515,7 @@ void MakeCRLProfileDlg::addExtensions()
 
     if( strOID.length() < 1 || strValue.length() < 1 )
     {
-        manApplet->warningBox( tr( "Enter OID and Value both"), this );
+        manApplet->warningBox( tr( "Enter both OID and Value"), this );
         return;
     }
 

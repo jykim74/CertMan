@@ -151,7 +151,7 @@ void MakeCertProfileDlg::setEdit(int nProfileNum )
 
 void MakeCertProfileDlg::setReadOnly()
 {
-    setWindowTitle( tr( "View certificate profille" ));
+    setWindowTitle( tr( "View certificate profile" ));
 
     mNameText->setReadOnly(true);
 }
@@ -503,7 +503,7 @@ void MakeCertProfileDlg::initUI()
     static QStringList kExtUsageList = {
         tr("The Certificate Extension Only"),
         tr("The CSR Extension Only"),
-        tr("Both Certificate and CSR and the The certificate first"),
+        tr("Both Certificate and CSR and the certificate first"),
         tr("Both Certificate and CSR and the CSR first")
     };
 
@@ -1095,7 +1095,7 @@ void MakeCertProfileDlg::addPM()
 
     if( strIDP.length() < 1 || strSDP.length() < 1 )
     {
-        manApplet->warningBox( tr( "Enter issuerDomainPolicy and subjectDomainPolicy both"), this );
+        manApplet->warningBox( tr( "Enter both issuerDomainPolicy and subjectDomainPolicy"), this );
         return;
     }
 
@@ -1175,7 +1175,7 @@ void MakeCertProfileDlg::addExtensions()
 
     if( strOID.length() < 1 || strValue.length() < 1 )
     {
-        manApplet->warningBox( tr( "Enter OID and Value both"), this );
+        manApplet->warningBox( tr( "Enter both OID and Value"), this );
         return;
     }
 

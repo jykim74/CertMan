@@ -793,7 +793,7 @@
    <item>
     <widget class="QGroupBox" name="mTLSGroup">
      <property name="title">
-      <string>TLS Certificate and Privte Key</string>
+      <string>TLS Certificate and Private Key</string>
      </property>
      <property name="checkable">
       <bool>true</bool>

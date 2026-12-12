@@ -151,7 +151,7 @@ void SettingsDlg::updateSettings()
         I18NHelper::getInstance()->setPreferredLanguage(mLangCombo->currentIndex());
     }
 
-    if( language_changed && manApplet->yesOrNoBox(tr("You have changed language. Restart to apply it?"), this, true))
+    if( language_changed && manApplet->yesOrNoBox(tr("The language has changed. Restart now to apply it?"), this, true))
         manApplet->restartApp();
 
     if( manApplet->isPRO() )
@@ -428,7 +428,7 @@ void SettingsDlg::clickRestoreDefaults()
         mgr->removeSet( kBehaviorGroup, kSCEPCertPath );
     }
 
-    if( manApplet->yesOrNoBox(tr("Restored to default settings. Restart to apply it?"), this, true))
+    if( manApplet->yesOrNoBox(tr("Default settings have been restored. Restart now to apply them?"), this, true))
         manApplet->restartApp();
 
     close();

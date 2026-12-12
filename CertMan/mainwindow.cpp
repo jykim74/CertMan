@@ -405,7 +405,7 @@ void MainWindow::createToolsActions()
     const QIcon crlProfileIcon = QIcon::fromTheme("crl-profile", QIcon(":/images/crl_profile.png"));
     make_crl_profile_act_ = new QAction( crlProfileIcon, tr("Make CR&L Profile"), this );
     make_crl_profile_act_->setShortcut(QKeySequence(Qt::SHIFT | Qt::Key_F7 ));
-    make_crl_profile_act_->setStatusTip(tr("Create a CRL profille"));
+    make_crl_profile_act_->setStatusTip(tr("Create a CRL profile"));
     connect( make_crl_profile_act_, &QAction::triggered, this, &MainWindow::makeCRLProfile);
     toolsMenu->addAction( make_crl_profile_act_ );
     if( isView( ACT_TOOL_MAKE_CRL_PROFILE ) ) tool_tool_->addAction( make_crl_profile_act_ );
@@ -536,7 +536,7 @@ void MainWindow::createDataActions()
         tsp_act_ = new QAction( tspIcon, tr("&TSP Server"), this);
         tsp_act_->setShortcut(QKeySequence(Qt::SHIFT | Qt::Key_T));
         connect( tsp_act_, &QAction::triggered, this, &MainWindow::TSPSrv);
-        tsp_act_->setStatusTip(tr("Setting up an TSP server"));
+        tsp_act_->setStatusTip(tr("Setting up a TSP server"));
         serverMenu->addAction( tsp_act_ );
         if( isView( ACT_SERVER_TSP ) ) server_tool_->addAction( tsp_act_ );
 
@@ -544,7 +544,7 @@ void MainWindow::createDataActions()
         cmp_act_ = new QAction( cmpIcon, tr("&CMP Server"), this);
         cmp_act_->setShortcut(QKeySequence(Qt::SHIFT | Qt::Key_C));
         connect( cmp_act_, &QAction::triggered, this, &MainWindow::CMPSrv);
-        cmp_act_->setStatusTip(tr("Setting up an CMP server"));
+        cmp_act_->setStatusTip(tr("Setting up a CMP server"));
         serverMenu->addAction( cmp_act_ );
         if( isView( ACT_SERVER_CMP ) ) server_tool_->addAction( cmp_act_ );
 
@@ -552,7 +552,7 @@ void MainWindow::createDataActions()
         reg_act_ = new QAction( regIcon, tr("&REG Server"), this);
         reg_act_->setShortcut(QKeySequence(Qt::SHIFT | Qt::Key_R));
         connect( reg_act_, &QAction::triggered, this, &MainWindow::RegSrv);
-        reg_act_->setStatusTip(tr("Setting up an register server"));
+        reg_act_->setStatusTip(tr("Setting up a registration server"));
         serverMenu->addAction( reg_act_ );
         if( isView( ACT_SERVER_REG ) ) server_tool_->addAction( reg_act_ );
 
@@ -560,7 +560,7 @@ void MainWindow::createDataActions()
         cc_act_ = new QAction( ccIcon, tr("&CC Server"), this);
         cc_act_->setShortcut(QKeySequence(Qt::SHIFT | Qt::Key_A));
         connect( cc_act_, &QAction::triggered, this, &MainWindow::CCSrv);
-        cc_act_->setStatusTip(tr("Setting up an CC server"));
+        cc_act_->setStatusTip(tr("Setting up a CC server"));
         serverMenu->addAction( cc_act_ );
         if( isView( ACT_SERVER_CC ) ) server_tool_->addAction( cc_act_ );
 
@@ -568,7 +568,7 @@ void MainWindow::createDataActions()
         kms_act_ = new QAction( kmsIcon, tr("&KMS Server"), this);
         kms_act_->setShortcut(QKeySequence(Qt::SHIFT | Qt::Key_K));
         connect( kms_act_, &QAction::triggered, this, &MainWindow::KMSSrv);
-        kms_act_->setStatusTip(tr("Setting up an KMS server"));
+        kms_act_->setStatusTip(tr("Setting up a KMS server"));
         serverMenu->addAction( kms_act_ );
         if( isView( ACT_SERVER_KMS ) ) server_tool_->addAction( kms_act_ );
     }
@@ -587,7 +587,7 @@ void MainWindow::createServiceActions()
     tsp_service_act_ = new QAction( tspIcon, tr("&TSP Service"), this);
     tsp_service_act_->setShortcut(QKeySequence(Qt::SHIFT | Qt::Key_T));
     connect( tsp_service_act_, &QAction::triggered, this, &MainWindow::TSPService);
-    tsp_service_act_->setStatusTip(tr("Setting up an TSP service"));
+    tsp_service_act_->setStatusTip(tr("Setting up a TSP service"));
     serviceMenu->addAction( tsp_service_act_ );
     if( isView( ACT_SERVICE_TSP ) ) service_tool_->addAction( tsp_service_act_ );
 
@@ -603,7 +603,7 @@ void MainWindow::createServiceActions()
     ca_service_act_ = new QAction( cmpIcon, tr("&CA Service"), this);
     ca_service_act_->setShortcut(QKeySequence(Qt::SHIFT | Qt::Key_C));
     connect( ca_service_act_, &QAction::triggered, this, &MainWindow::CAService);
-    ca_service_act_->setStatusTip(tr("Setting up an CMP server"));
+    ca_service_act_->setStatusTip(tr("Setting up a CMP server"));
     serviceMenu->addAction( ca_service_act_ );
     if( isView( ACT_SERVICE_CA ) ) service_tool_->addAction( ca_service_act_ );
 
@@ -820,7 +820,7 @@ void MainWindow::showRightMenu(QPoint point)
             menu.addAction( tr("RevokeWithReg"), this, &MainWindow::revokeByReg );
 #ifdef USE_SCEP
             menu.addAction( tr( "RenewWithSCEP" ), this, &MainWindow::renewSCEP );
-            menu.addAction( tr( "getCRLWitSCEP"), this, &MainWindow::getCRLSCEP );
+            menu.addAction( tr( "Get CRL with SCEP"), this, &MainWindow::getCRLSCEP );
 #endif
         }
     }
@@ -905,7 +905,7 @@ void MainWindow::showRightMenu(QPoint point)
         if( manApplet->isPRO() )
         {
 #ifdef USE_CMP
-            menu.addAction(tr("Issue whit CMP"), this, &MainWindow::issueCMP );
+            menu.addAction(tr("Issue with CMP"), this, &MainWindow::issueCMP );
 #endif
         }
     }
@@ -1014,7 +1014,7 @@ void MainWindow::newFile()
     }
     else
     {
-        manApplet->messageBox( tr( "The data(%1) is created successfully" ).arg(fileName), this );
+        manApplet->messageBox( tr( "Database(%1) created successfully" ).arg(fileName), this );
     }
 
     if( manApplet->isLicense() && setPassDlg.usePasswd() )
@@ -1241,7 +1241,7 @@ void MainWindow::logout()
     }
     else
     {
-        bool bVal = manApplet->yesOrNoBox( tr( "Are you sure to close database?"), this, false );
+        bool bVal = manApplet->yesOrNoBox( tr( "Do you want to close the database?"), this, false );
         if( bVal == false ) return;
 
         dbMgr->close();
@@ -1849,7 +1849,7 @@ void MainWindow::removeRevokeCert()
     QTableWidgetItem* item = right_table_->item( row, 0 );
     int num = item->text().toInt();
 
-    bool bVal = manApplet->yesOrNoBox( tr( "Are you sure to remove?"), this );
+    bool bVal = manApplet->yesOrNoBox( tr( "Do you want to remove it?"), this );
     if( bVal == false ) return;
 
     manApplet->dbMgr()->delRevokeRec( num );
@@ -2328,12 +2328,12 @@ void MainWindow::setPasswd()
 
                 if( isKMIPPrivate( strKeyAlg ) )
                 {
-                    manApplet->log( QString( "KeyNum(%1) is KIMP Private and Skip" ).arg( keyPair.getNum() ));
+                    manApplet->log( QString( "KeyNum(%1) is a KMIP private key and is skipped" ).arg( keyPair.getNum() ));
                     nKMIPCount++;
                 }
                 else if( isPKCS11Private( strKeyAlg ))
                 {
-                    manApplet->log( QString( "KeyNum(%1) is PKCS11 Private and Skip" ).arg( keyPair.getNum() ));
+                    manApplet->log( QString( "KeyNum(%1) is a PKCS11 private key and is skipped" ).arg( keyPair.getNum() ));
                     nPKCS11Count++;
                 }
                 else if( isInternalPrivate( strKeyAlg ) )
@@ -2366,7 +2366,7 @@ void MainWindow::setPasswd()
                         .arg( nKeyCount ).arg( nKMIPCount ).arg( nPKCS11Count ).arg( nCount ).arg( nFail ) );
     }
 
-    manApplet->messageBox( tr( "Set Password successfully" ), this );
+    manApplet->messageBox( tr( "Password set successfully" ), this );
 #else
     ProgressDlg progDlg;
     progDlg.setCmd( kCmdEncPriKey );
@@ -2460,12 +2460,12 @@ void MainWindow::changePasswd()
 
                 if( isKMIPPrivate( strKeyAlg ) )
                 {
-                    manApplet->log( QString( "KeyNum(%1) is KIMP Private and Skip" ).arg( keyPair.getNum() ));
+                    manApplet->log( QString( "KeyNum(%1) is a KMIP private key and is skipped" ).arg( keyPair.getNum() ));
                     nKMIPCount++;
                 }
                 else if( isPKCS11Private( strKeyAlg ))
                 {
-                    manApplet->log( QString( "KeyNum(%1) is PKCS11 Private and Skip" ).arg( keyPair.getNum() ));
+                    manApplet->log( QString( "KeyNum(%1) is a PKCS11 private key and is skipped" ).arg( keyPair.getNum() ));
                     nPKCS11Count++;
                 }
                 else if( isInternalPrivate( strKeyAlg ) )
@@ -2474,7 +2474,7 @@ void MainWindow::changePasswd()
                     ret = manApplet->getDecPriBIN( strOldPass, keyPair.getPrivateKey(), &binPri );
                     if( ret != 0 )
                     {
-                        manApplet->elog( QString( "KeyNum(%1) is fail to decrypt" ).arg( keyPair.getNum() ));
+                        manApplet->elog( QString( "KeyNum(%1): failed to decrypt" ).arg( keyPair.getNum() ));
                         JS_BIN_reset( &binPri );
                         nFail++;
                         continue;
@@ -2483,7 +2483,7 @@ void MainWindow::changePasswd()
                     QString strEncPri = manApplet->getEncPriHex( &binPri );
                     if( strEncPri.length() < 1 )
                     {
-                        manApplet->elog( QString( "KeyNum(%1) is fail to encrypt" ).arg( keyPair.getNum() ));
+                        manApplet->elog( QString( "KeyNum(%1): failed to encrypt" ).arg( keyPair.getNum() ));
                         JS_BIN_reset( &binPri );
                         nFail++;
                         continue;
@@ -2508,7 +2508,7 @@ void MainWindow::changePasswd()
                         .arg( nKeyCount ).arg( nKMIPCount ).arg( nPKCS11Count ).arg( nCount ).arg( nFail ) );
     }
 
-    manApplet->messageBox( tr( "Change Password successfully" ), this );
+    manApplet->messageBox( tr( "Password changed successfully" ), this );
 #else
     ProgressDlg progDlg;
     progDlg.setCmd( kCmdChangeEnc );
@@ -2527,7 +2527,7 @@ void MainWindow::publishLDAP()
     int row = right_table_->currentRow();
     if( row < 0 )
     {
-        manApplet->warningBox( tr( "A item is not selected"), this );
+        manApplet->warningBox( tr( "No item selected"), this );
         return;
     }
 
@@ -2658,7 +2658,7 @@ void MainWindow::deleteCertificate()
 
         if( nCertCnt > 0 || nCRLCnt > 0 )
         {
-            manApplet->warningBox( tr("The cert have certificates or crls to be issued"), this );
+            manApplet->warningBox( tr("This certificate has issued certificates or CRLs"), this );
             return;
         }
 #if 0
@@ -2739,7 +2739,7 @@ void MainWindow::deleteKeyPair()
 
     if( nReqCnt > 0 || nCertCnt > 0)
     {
-        manApplet->warningBox( tr( "The KeyNum(%1) has already used in Req or Cert").arg(num), this );
+        manApplet->warningBox( tr( "KeyNum(%1) is already used by a request or certificate").arg(num), this );
         return;
     }
 
@@ -3207,7 +3207,7 @@ void MainWindow::issueCMP()
     ret = JS_CMP_clientIssueGENM( strURL.toStdString().c_str(), pTrustList, &binRefNum, &binAuthCode, &pInfoList );
     if( ret != 0 )
     {
-        manApplet->elog( QString( "CMP's GENM execution fails [%1]").arg( ret ));
+        manApplet->elog( QString( "CMP GENM failed [%1]").arg( ret ));
         goto end;
     }
 
@@ -3289,7 +3289,7 @@ void MainWindow::issueCMP()
     ret = JS_CMP_clientIR( strURL.toStdString().c_str(), pTrustList, strDN.toStdString().c_str(), &binRefNum, &binAuthCode, &binPri, 0, &binCert );
     if( ret != 0 )
     {
-        manApplet->elog( QString( "CMP's IR execution fails [%1]").arg( ret ));
+        manApplet->elog( QString( "CMP IR failed [%1]").arg( ret ));
         goto end;
     }
 
@@ -3371,7 +3371,7 @@ void MainWindow::updateCMP()
     ret = JS_CMP_clientUpdateGENM( strURL.toStdString().c_str(), pTrustList, &binCert, &binPri, &pInfoList );
     if( ret != 0 )
     {
-        manApplet->elog( QString( "CMP's GENM execution fails [%1]").arg( ret ));
+        manApplet->elog( QString( "CMP GENM execution failed [%1]").arg( ret ));
         goto end;
     }
 
@@ -3452,7 +3452,7 @@ void MainWindow::updateCMP()
     ret = JS_CMP_clientKUR( strURL.toStdString().c_str(), pTrustList, &binCACert, &binCert, &binPri, &binNewPri, 0, &binNewCert );
     if( ret != 0 )
     {
-        manApplet->elog( QString( "CMP's KUR execution fails [%1]").arg( ret ));
+        manApplet->elog( QString( "CMP KUR failed [%1]").arg( ret ));
         goto end;
     }
 
@@ -3527,7 +3527,7 @@ void MainWindow::revokeCMP()
     ret = JS_CMP_clientRR( strURL.toStdString().c_str(), pTrustList, &binCACert, &binCert, &binPri, nReason );
     if( ret != 0 )
     {
-        manApplet->elog( QString( "CMP's RR execution fails [%1]").arg( ret ));
+        manApplet->elog( QString( "CMP RR failed [%1]").arg( ret ));
         goto end;
     }
 
@@ -3836,7 +3836,7 @@ void MainWindow::renewSCEP()
 
     if( certRec.getKeyNum() < 0 )
     {
-        manApplet->warningBox( tr( "The certificate has not keypair data"), this );
+        manApplet->warningBox( tr( "The certificate has no key pair data"), this );
         goto end;
     }
 
@@ -4069,7 +4069,7 @@ void MainWindow::getCRLSCEP()
 
     if( certRec.getKeyNum() < 0 )
     {
-        manApplet->warningBox( tr( "The certificate has not keypair data"), this );
+        manApplet->warningBox( tr( "The certificate has no key pair data"), this );
         goto end;
     }
 
@@ -4193,7 +4193,7 @@ void MainWindow::toggleLog()
     }
     else
     {
-        log( "Log is halt" );
+        log( "Logging is halted" );
         log_halt_ = true;
         halt_log_act_->setIcon( QIcon( ":/images/log_halt.png" ));
         manApplet->messageBox( tr( "Stop logging" ), this );
@@ -4532,7 +4532,7 @@ void MainWindow::checkOCSP()
     bool bVal = manApplet->settingsMgr()->OCSPUse();
     if( bVal == false )
     {
-        manApplet->warningBox( tr( "There are no OCSP settinsgs" ), this );
+        manApplet->warningBox( tr( "There are no OCSP settings" ), this );
         return;
     }
 
@@ -5981,7 +5981,7 @@ void MainWindow::infoCertProfile( int seq )
     manApplet->dbMgr()->getCertProfileExtensionList( seq, extList );
 
     if( extList.size() > 0 )
-        info( QString( "== Extensions Informations [ Count: %1 ]\n" ).arg( extList.size() ) );
+        info( QString( "== Extensions Information [ Count: %1 ]\n" ).arg( extList.size() ) );
 
     for( int i = 0; i < extList.size(); i++ )
     {
@@ -6111,7 +6111,7 @@ void MainWindow::infoCRLProfile( int seq )
     manApplet->dbMgr()->getCRLProfileExtensionList( seq, extList );
 
     if( extList.size() > 0 )
-        info( QString( "== Extensions Informations [ Count: %1 ]\n" ).arg( extList.size() ) );
+        info( QString( "== Extensions Information [ Count: %1 ]\n" ).arg( extList.size() ) );
 
     for( int i = 0; i < extList.size(); i++ )
     {

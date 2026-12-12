@@ -186,7 +186,7 @@ int TSPServer::procTSP( const BIN *pReq, BIN *pRsp )
     {
         if( binNonce.nLen <= 0 )
         {
-            log( QString( "need nonce value" ) );
+            log( QString( "Nonce value is required" ) );
             ret = JS_TSP_encodeFailResponse( JS_TS_STATUS_REJECTION, pRsp );
             goto end;
         }

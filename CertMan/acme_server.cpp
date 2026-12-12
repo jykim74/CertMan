@@ -834,7 +834,7 @@ int ACMEServer::procACME( const QString strMethod, const QString strPath, const 
 
         if( strPath.compare( url.path(), Qt::CaseInsensitive ) != 0 )
         {
-            elog( QString( "URL is not matached[%1").arg( url.path() ));
+            elog( QString( "URL does not match [%1]").arg( url.path() ));
             return JSR_ERR2;
         }
 

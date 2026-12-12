@@ -760,7 +760,7 @@ int ViewCertProfileDlg::setProfile( int nNum )
     static QStringList kExtUsageList = {
         tr("The Certificate Extension Only"),
         tr("The CSR Extension Only"),
-        tr("Both Certificate and CSR and the The certificate first"),
+        tr("Both Certificate and CSR and the certificate first"),
         tr("Both Certificate and CSR and the CSR first")
     };
 

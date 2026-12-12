@@ -287,7 +287,7 @@ int OCSPServer::procOCSP( const BIN *pReq, BIN *pRsp )
         ret = JS_OCSP_getReqSignerName( pReq, &pSignerName, &pDNHash );
         if( ret != 0 )
         {
-            log( QString("Request need to sign(%1)").arg(ret) );
+            log( QString("Request must be signed(%1)").arg(ret) );
             ret = JS_OCSP_encodeFailResponse( JS_OCSP_RESPONSE_STATUS_SIGREQUIRED, pRsp );
             goto end;
         }

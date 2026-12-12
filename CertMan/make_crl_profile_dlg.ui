@@ -424,7 +424,7 @@
             <item row="0" column="3">
              <widget class="QLabel" name="mCRLNumLabel">
               <property name="text">
-               <string>FixedNumer</string>
+               <string>Fixed Number</string>
               </property>
              </widget>
             </item>
@@ -519,7 +519,7 @@
             <item row="0" column="2">
              <widget class="QCheckBox" name="mAKICertIssuerCheck">
               <property name="text">
-               <string>Ceritificate Issuer</string>
+               <string>Certificate Issuer</string>
               </property>
              </widget>
             </item>

@@ -178,7 +178,7 @@
        <item>
         <widget class="QCheckBox" name="mServerStatusCheck">
          <property name="text">
-          <string>Sever status check</string>
+          <string>Server status check</string>
          </property>
         </widget>
        </item>
@@ -866,7 +866,7 @@
           <item>
            <widget class="QCheckBox" name="mOCSPAttachSignCheck">
             <property name="text">
-             <string>Attatch Signature</string>
+             <string>Attach Signature</string>
             </property>
            </widget>
           </item>

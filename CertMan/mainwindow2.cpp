@@ -1071,7 +1071,7 @@ void MainWindow::viewSetDefault()
     manApplet->settingsMgr()->clearViewValue(VIEW_SERVER);
     manApplet->settingsMgr()->clearViewValue(VIEW_HELP);
 
-    bVal = manApplet->yesOrNoBox(tr("You have changed toolbar settings. Restart to apply it?"), this, false);
+    bVal = manApplet->yesOrNoBox(tr("Toolbar settings have changed. Restart now to apply them?"), this, false);
     if( bVal == false ) return;
 
     manApplet->restartApp();

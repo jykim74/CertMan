@@ -137,7 +137,7 @@
     </message>
     <message>
         <location filename="../acme_service_dlg.ui" line="796"/>
-        <source>TLS Certificate and Privte Key</source>
+        <source>TLS Certificate and Private Key</source>
         <translation>TLS証明書と秘密鍵</translation>
     </message>
     <message>
@@ -875,7 +875,7 @@
     </message>
     <message>
         <location filename="../crl_info_dlg.cpp" line="132"/>
-        <source>CRL Verification was successfull</source>
+        <source>CRL Verification was successful</source>
         <translation>CRL検証に成功しました。</translation>
     </message>
     <message>
@@ -889,7 +889,7 @@
         <translation>証明書失効リスト [期限切れ]</translation>
     </message>
     <message>
-        <source>CRL Verification is successfull</source>
+        <source>CRL Verification is successful</source>
         <translation type="vanished">CRL検証に成功しました。</translation>
     </message>
     <message>
@@ -1351,7 +1351,7 @@
     <message>
         <location filename="../cert_info_dlg.cpp" line="137"/>
         <location filename="../cert_info_dlg.cpp" line="164"/>
-        <source>No avaiable item</source>
+        <source>No available items</source>
         <translation>選択されたアイテムがありません</translation>
     </message>
     <message>
@@ -2244,7 +2244,7 @@
     <message>
         <location filename="../lcn_info_dlg.cpp" line="620"/>
         <location filename="../lcn_info_dlg.cpp" line="736"/>
-        <source>You have changed license. Restart to apply it?</source>
+        <source>The license has changed. Restart now to apply it?</source>
         <translation>ライセンスが変更されました。適用するために再起動しますか?</translation>
     </message>
     <message>
@@ -2290,7 +2290,7 @@
     </message>
     <message>
         <location filename="../login_dlg.cpp" line="57"/>
-        <source>Plaes enter a assword</source>
+        <source>Please enter a password</source>
         <translation>パスワードを入力してください</translation>
     </message>
     <message>
@@ -2507,7 +2507,7 @@
     </message>
     <message>
         <location filename="../mainwindow2.cpp" line="1074"/>
-        <source>You have changed toolbar settings. Restart to apply it?</source>
+        <source>Toolbar settings have changed. Restart now to apply them?</source>
         <translation>ツールバー設定が変更されました。再起動しますか?</translation>
     </message>
     <message>
@@ -2945,28 +2945,28 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="539"/>
-        <source>Setting up an TSP server</source>
+        <source>Setting up a TSP server</source>
         <translation>TSPサーバーを設定</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="547"/>
         <location filename="../mainwindow.cpp" line="606"/>
-        <source>Setting up an CMP server</source>
+        <source>Setting up a CMP server</source>
         <translation>CMPサーバーを設定</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="555"/>
-        <source>Setting up an register server</source>
+        <source>Setting up a registration server</source>
         <translation>登録サーバーを設定</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="563"/>
-        <source>Setting up an CC server</source>
+        <source>Setting up a CC server</source>
         <translation>CCサーバーを設定</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="571"/>
-        <source>Setting up an KMS server</source>
+        <source>Setting up a KMS server</source>
         <translation>KMSサーバーを設定</translation>
     </message>
     <message>
@@ -2981,7 +2981,7 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="590"/>
-        <source>Setting up an TSP service</source>
+        <source>Setting up a TSP service</source>
         <translation>TSPサーバーを設定</translation>
     </message>
     <message>
@@ -3055,7 +3055,7 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1017"/>
-        <source>The data(%1) is created successfully</source>
+        <source>The database(%1) was created successfully</source>
         <translation>データ(%1)の作成に成功しました</translation>
     </message>
     <message>
@@ -3202,7 +3202,7 @@
     <message>
         <location filename="../mainwindow.cpp" line="3839"/>
         <location filename="../mainwindow.cpp" line="4072"/>
-        <source>The certificate has not keypair data</source>
+        <source>The certificate has no key pair data</source>
         <translation>証明書に鍵ペア情報がありません</translation>
     </message>
     <message>
@@ -3257,7 +3257,7 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="4535"/>
-        <source>There are no OCSP settinsgs</source>
+        <source>There are no OCSP settings</source>
         <translation>OCSP設定がありません</translation>
     </message>
     <message>
@@ -3679,7 +3679,7 @@
         <translation>署名者登録</translation>
     </message>
     <message>
-        <source>Make CRL profille</source>
+        <source>Make CRL profile</source>
         <translation type="vanished">CRLプロファイル作成</translation>
     </message>
     <message>
@@ -3744,7 +3744,7 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="408"/>
-        <source>Create a CRL profille</source>
+        <source>Create a CRL profile</source>
         <translation>CRLプロファイル作成</translation>
     </message>
     <message>
@@ -3913,7 +3913,7 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="823"/>
-        <source>getCRLWitSCEP</source>
+        <source>Get CRL with SCEP</source>
         <translation>SCEPでCRL取得</translation>
     </message>
     <message>
@@ -3933,7 +3933,7 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="908"/>
-        <source>Issue whit CMP</source>
+        <source>Issue with CMP</source>
         <translation>CMPで発行</translation>
     </message>
     <message>
@@ -4039,12 +4039,12 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2661"/>
-        <source>The cert have certificates or crls to be issued</source>
+        <source>This certificate has issued certificates or CRLs</source>
         <translation>この証明書には発行した証明書またはCRLがあります。</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2742"/>
-        <source>The KeyNum(%1) has already used in Req or Cert</source>
+        <source>KeyNum(%1) is already used in a request or certificate</source>
         <translation>鍵番号(%1)はリクエストまたは証明書で既に使用されています。</translation>
     </message>
     <message>
@@ -4178,7 +4178,7 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1852"/>
-        <source>Are you sure to remove?</source>
+        <source>Are you sure you want to remove it?</source>
         <translation>本当に削除しますか?</translation>
     </message>
     <message>
@@ -4233,7 +4233,7 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2530"/>
-        <source>A item is not selected</source>
+        <source>No item is selected</source>
         <translation>アイテムが選択されていません</translation>
     </message>
     <message>
@@ -4247,7 +4247,7 @@
         <translation>ライセンス情報</translation>
     </message>
     <message>
-        <source>You have changed license. Restart to apply it?</source>
+        <source>The license has changed. Restart now to apply it?</source>
         <translation type="vanished">ライセンスが変更されました。適用するために再起動しますか?</translation>
     </message>
     <message>
@@ -4258,7 +4258,7 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1244"/>
-        <source>Are you sure to close database?</source>
+        <source>Are you sure you want to close the database?</source>
         <translation>本当にデータベースを閉じますか?</translation>
     </message>
     <message>
@@ -4267,7 +4267,7 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2369"/>
-        <source>Set Password successfully</source>
+        <source>Password set successfully</source>
         <translation>パスワードの設定に成功しました</translation>
     </message>
     <message>
@@ -4277,7 +4277,7 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2511"/>
-        <source>Change Password successfully</source>
+        <source>Password changed successfully</source>
         <translation>パスワードの変更に成功しました</translation>
     </message>
     <message>
@@ -4378,12 +4378,12 @@
     </message>
     <message>
         <location filename="../make_crl_dlg.cpp" line="128"/>
-        <source>The CA certificate has been revoked. continue?</source>
+        <source>The CA certificate has been revoked. Continue?</source>
         <translation>CA証明書は期限切れです。続行しますか?</translation>
     </message>
     <message>
         <location filename="../make_crl_dlg.cpp" line="135"/>
-        <source>The CA certificate has been expired. continue?</source>
+        <source>The CA certificate has expired. Continue?</source>
         <translation>CA証明書は期限切れです。続行しますか?</translation>
     </message>
     <message>
@@ -4680,7 +4680,7 @@
     </message>
     <message>
         <location filename="../make_crl_profile_dlg.ui" line="522"/>
-        <source>Ceritificate Issuer</source>
+        <source>Certificate Issuer</source>
         <translation>証明書発行者</translation>
     </message>
     <message>
@@ -4797,7 +4797,7 @@
     </message>
     <message>
         <location filename="../make_crl_profile_dlg.cpp" line="518"/>
-        <source>Enter OID and Value both</source>
+        <source>Enter both OID and Value</source>
         <translation>OIDと値の両方を入力してください</translation>
     </message>
     <message>
@@ -4843,7 +4843,7 @@
     </message>
     <message>
         <location filename="../make_crl_profile_dlg.ui" line="427"/>
-        <source>FixedNumer</source>
+        <source>Fixed Number</source>
         <translation>固定番号</translation>
     </message>
     <message>
@@ -4961,7 +4961,7 @@
     </message>
     <message>
         <location filename="../make_cert_dlg.cpp" line="413"/>
-        <source>The CA certificate has been revoked. continue?</source>
+        <source>The CA certificate has been revoked. Continue?</source>
         <translation>CA証明書は失効しています。続行しますか?</translation>
     </message>
     <message>
@@ -5069,7 +5069,7 @@
     </message>
     <message>
         <location filename="../make_cert_dlg.cpp" line="427"/>
-        <source>The CA certificate has been expired. continue?</source>
+        <source>The CA certificate has expired. Continue?</source>
         <translation>CA証明書は期限切れです。続行しますか?</translation>
     </message>
     <message>
@@ -5654,7 +5654,7 @@
     </message>
     <message>
         <location filename="../make_cert_profile_dlg.cpp" line="154"/>
-        <source>View certificate profille</source>
+        <source>View certificate profile</source>
         <translation>証明書プロファイル表示</translation>
     </message>
     <message>
@@ -5787,7 +5787,7 @@
     </message>
     <message>
         <location filename="../make_cert_profile_dlg.cpp" line="1098"/>
-        <source>Enter issuerDomainPolicy and subjectDomainPolicy both</source>
+        <source>Enter both issuerDomainPolicy and subjectDomainPolicy</source>
         <translation>IssuerDomainPolicyとSubjectDomainPolicyの両方の値を入力してください</translation>
     </message>
     <message>
@@ -5802,7 +5802,7 @@
     </message>
     <message>
         <location filename="../make_cert_profile_dlg.cpp" line="1178"/>
-        <source>Enter OID and Value both</source>
+        <source>Enter both OID and Value</source>
         <translation>OIDと値の両方を入力してください</translation>
     </message>
     <message>
@@ -5884,7 +5884,7 @@
     </message>
     <message>
         <location filename="../make_cert_profile_dlg.cpp" line="506"/>
-        <source>Both Certificate and CSR and the The certificate first</source>
+        <source>Both Certificate and CSR and the certificate first</source>
         <translation>証明書とリクエストの拡張を両方使用 (証明書優先)</translation>
     </message>
     <message>
@@ -6825,7 +6825,7 @@
     </message>
     <message>
         <location filename="../new_key_dlg.cpp" line="226"/>
-        <source>You have to write name</source>
+        <source>Please enter a name</source>
         <translation>名前を入力してください</translation>
     </message>
     <message>
@@ -7707,7 +7707,7 @@
     <name>ProgressDlg</name>
     <message>
         <location filename="../progress_dlg.ui" line="14"/>
-        <source>Progres Status Window</source>
+        <source>Progress Status Window</source>
         <translation>進行状況ウィンドウ</translation>
     </message>
     <message>
@@ -7763,7 +7763,7 @@
     </message>
     <message>
         <location filename="../progress_dlg.cpp" line="196"/>
-        <source>Set Password successfully</source>
+        <source>Password set successfully</source>
         <translation>パスワードの設定に成功しました</translation>
     </message>
     <message>
@@ -7778,7 +7778,7 @@
     </message>
     <message>
         <location filename="../progress_dlg.cpp" line="324"/>
-        <source>Change Password successfully</source>
+        <source>Password changed successfully</source>
         <translation>パスワードの変更に成功しました</translation>
     </message>
 </context>
@@ -7872,7 +7872,7 @@
     </message>
     <message>
         <location filename="../pub_ldap_dlg.cpp" line="149"/>
-        <source>failed to create parent all: %1</source>
+        <source>failed to create all parent entries: %1</source>
         <translation>上位エントリの一括作成に失敗しました: %1</translation>
     </message>
     <message>
@@ -7882,7 +7882,7 @@
     </message>
     <message>
         <location filename="../pub_ldap_dlg.cpp" line="160"/>
-        <source>publish to LDAP successfully</source>
+        <source>Published to LDAP successfully</source>
         <translation>LDAP公開に成功しました</translation>
     </message>
     <message>
@@ -8419,22 +8419,22 @@
     </message>
     <message>
         <location filename="../renew_cert_dlg.cpp" line="182"/>
-        <source>The CA certificate has been revoked. continue?</source>
+        <source>The CA certificate has been revoked. Continue?</source>
         <translation>CA証明書は失効しています。続行しますか?</translation>
     </message>
     <message>
         <location filename="../renew_cert_dlg.cpp" line="189"/>
-        <source>The CA certificate has been expired. continue?</source>
+        <source>The CA certificate has expired. Continue?</source>
         <translation>CA証明書は期限切れです。続行しますか?</translation>
     </message>
     <message>
         <location filename="../renew_cert_dlg.cpp" line="239"/>
-        <source>It(%1) cannot be earlier than issuer time(%2).</source>
+        <source>The time(%1) cannot be earlier than the issuer's validity start(%2).</source>
         <translation>開始時刻(%1)は発行者の時刻(%2)より前にできません。</translation>
     </message>
     <message>
         <location filename="../renew_cert_dlg.cpp" line="260"/>
-        <source>It(%1) cannot be later than the issuer time(%2).</source>
+        <source>The time(%1) cannot be later than the issuer's validity end(%2).</source>
         <translation>終了時刻(%1)は発行者の時刻(%2)より後にできません。</translation>
     </message>
     <message>
@@ -8768,7 +8768,7 @@
     </message>
     <message>
         <location filename="../settings_dlg.cpp" line="154"/>
-        <source>You have changed language. Restart to apply it?</source>
+        <source>The language has changed. Restart now to apply it?</source>
         <translation>言語を変更しました。再起動しますか?</translation>
     </message>
     <message>
@@ -8783,12 +8783,12 @@
     </message>
     <message>
         <location filename="../settings_dlg.cpp" line="431"/>
-        <source>Restored to default settings. Restart to apply it?</source>
+        <source>Default settings have been restored. Restart now to apply them?</source>
         <translation>初期設定に戻しました。適用するために再起動しますか?</translation>
     </message>
     <message>
         <location filename="../settings_dlg.ui" line="181"/>
-        <source>Sever status check</source>
+        <source>Server status check</source>
         <translation>サーバーステータスチェック</translation>
     </message>
     <message>
@@ -8869,7 +8869,7 @@
     </message>
     <message>
         <location filename="../settings_dlg.ui" line="869"/>
-        <source>Attatch Signature</source>
+        <source>Attach Signature</source>
         <translation>署名を追加</translation>
     </message>
     <message>
@@ -9216,7 +9216,7 @@
     </message>
     <message>
         <location filename="../tsp_dlg.ui" line="312"/>
-        <source>View TST Infomation</source>
+        <source>View TST Information</source>
         <translation>TST情報表示</translation>
     </message>
     <message>
@@ -9949,8 +9949,8 @@
     </message>
     <message>
         <location filename="../view_cert_profile_dlg.ui" line="1461"/>
-        <source>requireExplicitPollicy</source>
-        <translation>requireExplicitPollicy</translation>
+        <source>requireExplicitPolicy</source>
+        <translation>requireExplicitPolicy</translation>
     </message>
     <message>
         <location filename="../view_cert_profile_dlg.ui" line="1505"/>
@@ -10073,7 +10073,7 @@
     </message>
     <message>
         <location filename="../view_cert_profile_dlg.cpp" line="763"/>
-        <source>Both Certificate and CSR and the The certificate first</source>
+        <source>Both Certificate and CSR and the certificate first</source>
         <translation>証明書とリクエストの拡張を両方使用 (証明書優先)</translation>
     </message>
     <message>

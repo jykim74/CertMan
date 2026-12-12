@@ -223,7 +223,7 @@ void NewKeyDlg::clickOK()
 
     if( strName.isEmpty() )
     {
-        manApplet->warningBox( tr("You have to write name"), this );
+        manApplet->warningBox( tr("Please enter a name"), this );
         mNameText->setFocus();
         return;
     }

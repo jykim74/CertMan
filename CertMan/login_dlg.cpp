@@ -54,7 +54,7 @@ void LoginDlg::clickLogin()
     QString strPasswd = mPasswdText->text();
     if( strPasswd.length() < 1 )
     {
-        manApplet->warningBox( tr("Plaes enter a assword"), this );
+        manApplet->warningBox( tr("Please enter a password"), this );
         return;
     }
 

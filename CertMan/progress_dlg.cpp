@@ -148,13 +148,13 @@ int ProgressDlg::runEncryptPrivateKey()
 
                 if( isKMIPPrivate( strKeyAlg ) )
                 {
-                    manApplet->log( QString( "KeyNum(%1) is KIMP Private and Skip" ).arg( keyPair.getNum() ));
+                    manApplet->log( QString( "KeyNum(%1) is a KMIP private key and is skipped" ).arg( keyPair.getNum() ));
                     nKMIPCount++;
                     nCount++;
                 }
                 else if( isPKCS11Private( strKeyAlg ))
                 {
-                    manApplet->log( QString( "KeyNum(%1) is PKCS11 Private and Skip" ).arg( keyPair.getNum() ));
+                    manApplet->log( QString( "KeyNum(%1) is a PKCS11 private key and is skipped" ).arg( keyPair.getNum() ));
                     nPKCS11Count++;
                     nCount++;
                 }
@@ -193,7 +193,7 @@ int ProgressDlg::runEncryptPrivateKey()
                            .arg( nKeyCount ).arg( nKMIPCount ).arg( nPKCS11Count ).arg( nCount ) );
     }
 
-    manApplet->messageBox( tr( "Set Password successfully" ), this );
+    manApplet->messageBox( tr( "Password set successfully" ), this );
     ret = JSR_OK;
 
 end :
@@ -270,13 +270,13 @@ int ProgressDlg::runChangeEncrypt()
 
                 if( isKMIPPrivate( strKeyAlg ) )
                 {
-                    manApplet->log( QString( "KeyNum(%1) is KIMP Private and Skip" ).arg( keyPair.getNum() ));
+                    manApplet->log( QString( "KeyNum(%1) is a KMIP private key and is skipped" ).arg( keyPair.getNum() ));
                     nKMIPCount++;
                     nCount++;
                 }
                 else if( isPKCS11Private( strKeyAlg ))
                 {
-                    manApplet->log( QString( "KeyNum(%1) is PKCS11 Private and Skip" ).arg( keyPair.getNum() ));
+                    manApplet->log( QString( "KeyNum(%1) is a PKCS11 private key and is skipped" ).arg( keyPair.getNum() ));
                     nPKCS11Count++;
                     nCount++;
                 }
@@ -321,7 +321,7 @@ int ProgressDlg::runChangeEncrypt()
     }
 
     ret = JSR_OK;
-    manApplet->messageBox( tr( "Change Password successfully" ), this );
+    manApplet->messageBox( tr( "Password changed successfully" ), this );
 end :
     JS_BIN_reset( &binPri );
     if( ret != JSR_OK )

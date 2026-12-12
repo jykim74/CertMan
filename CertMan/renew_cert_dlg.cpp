@@ -179,14 +179,14 @@ void RenewCertDlg::accept()
 
         if( caCert.getStatus() == JS_CERT_STATUS_REVOKE )
         {
-            QString strMsg = tr( "The CA certificate has been revoked. continue?" );
+            QString strMsg = tr( "The CA certificate has been revoked. Continue?" );
             bool bVal = manApplet->yesOrNoBox( strMsg, NULL );
             if( bVal == false ) return;
         }
 
         if( caCert.getNotAfter() < now_t )
         {
-            QString strMsg = tr( "The CA certificate has been expired. continue?" );
+            QString strMsg = tr( "The CA certificate has expired. Continue?" );
             bool bVal = manApplet->yesOrNoBox( strMsg, NULL );
             if( bVal == false ) return;
         }
@@ -236,7 +236,7 @@ void RenewCertDlg::accept()
             limitDateTime.setSecsSinceEpoch( tLimitBefore );
             beforeDateTime.setSecsSinceEpoch( notBefore );
 
-            QString strErr = tr("It(%1) cannot be earlier than issuer time(%2).")
+            QString strErr = tr("The time(%1) cannot be earlier than the issuer's validity start(%2).")
                     .arg( beforeDateTime.toString( "yyyy-MM-dd HH:mm:ss"))
                     .arg( limitDateTime.toString( "yyyy-MM-dd HH:mm:ss") );
 
@@ -257,7 +257,7 @@ void RenewCertDlg::accept()
             limitDateTime.setSecsSinceEpoch(tLimitBefore );
             afterDateTime.setSecsSinceEpoch( notAfter );
 
-            QString strErr = tr("It(%1) cannot be later than the issuer time(%2).")
+            QString strErr = tr("The time(%1) cannot be later than the issuer's validity end(%2).")
                     .arg( afterDateTime.toString( "yyyy-MM-dd HH:mm:ss"))
                     .arg( limitDateTime.toString( "yyyy-MM-dd HH:mm:ss") );
 

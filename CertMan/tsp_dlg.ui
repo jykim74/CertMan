@@ -309,7 +309,7 @@
      <item row="0" column="0">
       <widget class="QPushButton" name="mViewTSTInfoBtn">
        <property name="text">
-        <string>View TST Infomation</string>
+        <string>View TST Information</string>
        </property>
       </widget>
      </item>

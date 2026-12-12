@@ -146,7 +146,7 @@ void PubLDAPDlg::accept()
     ret = JS_LDAP_createParentAll( pLD, strPubDN.toUtf8().toStdString().c_str() );
     if( ret != 0 )
     {
-        manApplet->warningBox( tr( "failed to create parent all: %1").arg( JERR(ret) ), this );
+        manApplet->warningBox( tr( "failed to create all parent entries: %1").arg( JERR(ret) ), this );
         goto end;
     }
 
@@ -157,7 +157,7 @@ void PubLDAPDlg::accept()
         goto end;
     }
 
-    manApplet->messageBox( tr( "publish to LDAP successfully"), this );
+    manApplet->messageBox( tr( "Published to LDAP successfully"), this );
 
  end :
     JS_BIN_reset( &binData );

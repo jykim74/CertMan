@@ -459,7 +459,7 @@ int CAServer::procCMP( const BIN *pReq, BIN *pRsp )
         }
         else
         {
-            log( QString( "There is no referrence number(REF: %1)" ).arg( pRef ) );
+            log( QString( "There is no reference number(REF: %1)" ).arg( pRef ) );
             goto end;
         }
 
@@ -695,7 +695,7 @@ int CAServer::workSCEPOperation( const BIN *pPKIReq, BIN *pCertRsp )
     ret = JS_SCEP_verifyParseSignedData( pPKIReq, &nType, &binSignCert, &binSenderNonce, &pTransID, &binData );
     if( ret != 0 )
     {
-        log( QString( "fail to veriyf signeddata : %1" ).arg( ret ));
+        log( QString( "failed to verify SignedData : %1" ).arg( ret ));
         goto end;
     }
 
@@ -710,7 +710,7 @@ int CAServer::workSCEPOperation( const BIN *pPKIReq, BIN *pCertRsp )
 
     if( ret != 0 )
     {
-        log( QString( "fail to develop data : %1" ).arg( ret ));
+        log( QString( "failed to decrypt enveloped data : %1" ).arg( ret ));
         goto end;
     }
 
