@@ -1,16 +1,16 @@
 CULTURE = ko-kr
 LANG_FILE = ko_KR.wxl
-TARGET = CertMan-ko.msi
+TARGET = CertStudio-ko.msi
 
 ifeq (${MAKECMDGOALS}, en)
 	CULTURE = en-us
 	LANG_FILE = en_US.wxl
-	TARGET = CertMan-en.msi
+	TARGET = CertStudio-en.msi
 endif
 ifeq (${MAKECMDGOALS}, ko)
 	CULTURE = ko-kr
 	LANG_FILE = ko_KR.wxl
-	TARGET = CertMan-ko.msi
+	TARGET = CertStudio-ko.msi
 endif
 
 all: $(TARGET)
@@ -25,19 +25,19 @@ CFLAGS = -ext WixUIExtension -ext WixUtilExtension
 LDFLAGS = -spdb -ext WixUIExtension -ext WixUtilExtension \
 		-loc ${LANG_FILE} -cultures:${CULTURE} -sice:ICE80
 
-sources = WixUI_InstallDir_NoLicense.wxs MyInstallDirDlg.wxs fragment.wxs CertMan.wxs
+sources = WixUI_InstallDir_NoLicense.wxs MyInstallDirDlg.wxs fragment.wxs CertStudio.wxs
 
 OBJECTS = ${sources:%.wxs=%.wixobj}
 
 fragment.wxs:
-	$(PARAFFIN) -dir ./CertMan -gn group_bin -alias bin fragment.wxs
-	cp -rf ./CertMan/* ./bin
+	$(PARAFFIN) -dir ./CertStudio -gn group_bin -alias bin fragment.wxs
+	cp -rf ./CertStudio/* ./bin
 
 %.wixobj : %.wxs
 	$(CC) -arch x64 $(CFLAGS) $< -o $@
 #	$(CC) $(CFLAGS) $< -o $@
 
-CertMan.wixobj : CertMan.wxs Includes.wxi
+CertStudio.wixobj : CertStudio.wxs Includes.wxi
 	$(CC) $(CFLAGS) $< -o $@
 
 $(TARGET) : $(OBJECTS) $(LANG_FILE)

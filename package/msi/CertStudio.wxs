@@ -2,9 +2,9 @@
 <Wix xmlns='http://schemas.microsoft.com/wix/2006/wi'>
 	<?include Includes.wxi?>
 	<Product Id="$(var.ProductGuid)"
-			Name='!(loc.AppName) $(var.CurrentCertManVersion)'
+			Name='!(loc.AppName) $(var.CurrentCertStudioVersion)'
 			Language='1033'
-			Version='$(var.CurrentCertManVersion)'
+			Version='$(var.CurrentCertStudioVersion)'
 			Manufacturer='!(loc.Manufacturer)'
 			UpgradeCode="$(var.CurrentUpdateGuid)" >
 
@@ -24,13 +24,13 @@
 		<MajorUpgrade DowngradeErrorMessage='!(loc.DowngradeErrorMessage)' />
 
 		<Property Id="SUPPRESS_LAUNCH_BERVIEWER_AFTER_INSTALL_FINISH">
-			<RegistrySearch Id="SuppressLaunchCertManHKCU"
+			<RegistrySearch Id="SuppressLaunchCertStudioHKCU"
 							Root="HKCU"
 							Key="SOFTWARE\[Manufacturer]\!(loc.AppName)"
 							Name="PreconfigureSuppressLaunchAfterInstall"
 							Type="raw" />
 
-			<RegistrySearch Id="SuppressLaunchCertManHKLM"
+			<RegistrySearch Id="SuppressLaunchCertStudioHKLM"
 							Root="HKLM"
 							Key="SOFTWARE\[Manufacturer]\!(loc.AppName)"
 							Name="PreconfigureSuppressLaunchAfterInstall"
@@ -42,7 +42,7 @@
 		<Directory Id='TARGETDIR' Name='SourceDir'>
 			<Directory Id='DesktopFolder' Name="DesktopFolder" />
 			<Directory Id="ProgramMenuFolder">
-				<Directory Id="CertManStartMenuFolder" Name='!(loc.AppName)' />
+				<Directory Id="CertStudioStartMenuFolder" Name='!(loc.AppName)' />
 			</Directory>
 
 			<Directory Id='ProgramFiles64Folder' Name='PFiles'>
@@ -72,7 +72,7 @@
 		<!-- Auto-start via REgistry -->
 		<DirectoryRef Id="INSTALLDIR">
 			<!--
-			<Component Id="CertManAutoStart" Guid="$(var.GuidOfAutoStartComponent)">
+			<Component Id="CertStudioAutoStart" Guid="$(var.GuidOfAutoStartComponent)">
 				<RegistryKey Root="HKCU"
 							Key="Software\Microsoft\Windows\CurrentVersion\Run"
 							Action="create">
@@ -84,22 +84,22 @@
 			-->
 		</DirectoryRef>
 
-		<DirectoryRef Id="CertManStartMenuFolder">
-			<Component Id="CertMan_StartMenuShortCut" Guid="$(var.GuidOfStartMenuShortCutComponent)" >
-				<RemoveFolder Id="CertManStartMenuFolder" On="uninstall" />
+		<DirectoryRef Id="CertStudioStartMenuFolder">
+			<Component Id="CertStudio_StartMenuShortCut" Guid="$(var.GuidOfStartMenuShortCutComponent)" >
+				<RemoveFolder Id="CertStudioStartMenuFolder" On="uninstall" />
 				<RegistryValue Root="HKCU" Key="Software\[Manufacturer]\[ProductName]"
 						Name="Installed" Type="integer" Value="1" KeyPath='yes' />
 
 				<!-- shortcut to 'start certman' -->
-				<Shortcut Id="ApplicationStartMenuShortCut" Directory="CertManStartMenuFolder"
+				<Shortcut Id="ApplicationStartMenuShortCut" Directory="CertStudioStartMenuFolder"
 							Name="!(loc.AppName)" Target="[#certman.exe]"
 							Hotkey="0" IconIndex="0" Show="normal"
 							WorkingDirectory="bin" />
 
 				<!-- shortcut to 'Uninstall' -->
-				<Shortcut Id="UninstallProduct" Name="!(loc.UninstallCertMan)"
+				<Shortcut Id="UninstallProduct" Name="!(loc.UninstallCertStudio)"
 							Target="[SystemFolder]msiexec.exe" IconIndex="0"
-							Arguments="/x [ProductCode]" Description="!(loc.UninstallCertMan)" />
+							Arguments="/x [ProductCode]" Description="!(loc.UninstallCertStudio)" />
 			</Component>
 		</DirectoryRef>
 
@@ -121,10 +121,10 @@
 -->
 
 		<Feature Id='Main' Level='1'>
-			<ComponentRef Id='CertMan_StartMenuShortCut' />
+			<ComponentRef Id='CertStudio_StartMenuShortCut' />
 			<ComponentRef Id='ApplicationDesktopShortcut' />
 			<!--
-			<ComponentRef Id='CertManAutoStart' />
+			<ComponentRef Id='CertStudioAutoStart' />
 			-->
 			<!-- defined in fragment.wxs -->
 			<ComponentGroupRef Id='group_bin' />

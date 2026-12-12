@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WixLocalization Culture="en-us" xmlns="http://schemas.microsoft.com/wix/2006/localization">
 
-  <String Id="AppName">CertMan</String>
-  <String Id="PackageDescription">CertMan Installer</String>
+  <String Id="AppName">CertStudio</String>
+  <String Id="PackageDescription">CertStudio Installer</String>
   <String Id="PackageComments">CertMan Installer</String>
   <String Id="Manufacturer">JKLab</String>
-  <String Id="DowngradeErrorMessage">A more up-to-date version of CertMan is detected on your machine. The installer will now quit</String>
-  <String Id="UninstallCertMan">Uninstall CertMan</String>
-  <String Id="StartCertMan">Start CertMan</String>
-  <String Id="AutoStartText">Start CertMan on startup</String>
+  <String Id="DowngradeErrorMessage">A more up-to-date version of CertStudio is detected on your machine. The installer will now quit</String>
+  <String Id="UninstallCertStudio">Uninstall CertStudio</String>
+  <String Id="StartCertStudio">Start CertStudio</String>
+  <String Id="AutoStartText">Start CertStudio on startup</String>
 
 </WixLocalization>
 
