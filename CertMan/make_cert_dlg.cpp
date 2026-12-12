@@ -789,10 +789,10 @@ void MakeCertDlg::accept()
         if( userRec.getName().length() > 0 )
         {
             dbMgr->addUserRec( userRec );
-            addAudit( dbMgr, JS_GEN_KIND_CERTMAN, JS_GEN_OP_REG_USER, "" );
+            addAudit( dbMgr, JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_REG_USER, "" );
         }
 
-        addAudit( dbMgr, JS_GEN_KIND_CERTMAN, JS_GEN_OP_GEN_CERT, sMadeCertInfo.pSubjectName );
+        addAudit( dbMgr, JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_GEN_CERT, sMadeCertInfo.pSubjectName );
     }
 
     /*

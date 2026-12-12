@@ -128,7 +128,7 @@ void UserDlg::accept()
 //    if( pHexRef ) JS_free( pHexRef );
 
     if( manApplet->isPRO() )
-        addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERTMAN, JS_GEN_OP_REG_USER, "" );
+        addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_REG_USER, "" );
 
 
     QDialog::accept();

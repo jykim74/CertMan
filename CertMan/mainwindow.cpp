@@ -338,7 +338,7 @@ void MainWindow::createFileActions()
 
     quit_act_ = new QAction(tr("&Quit"), this );
     quit_act_->setShortcut(QKeySequence::Quit);
-    quit_act_->setStatusTip( tr("Quit CertMan") );
+    quit_act_->setStatusTip( tr("Quit CertStudio") );
     connect( quit_act_, &QAction::triggered, this, &MainWindow::quit);
     fileMenu->addAction( quit_act_ );
 }
@@ -678,31 +678,31 @@ void MainWindow::createHelpActions()
     helpMenu->addAction( lcn_info_act_ );
     lcn_info_act_->setStatusTip(tr("License Information"));
 
-    const QIcon manIcon = QIcon::fromTheme("certman_manual", QIcon(":/images/manual.png"));
+    const QIcon manIcon = QIcon::fromTheme("certstudio_man", QIcon(":/images/manual.png"));
     man_act_ = new QAction( manIcon, tr("Manual"), this);
     connect( man_act_, &QAction::triggered, this, &MainWindow::openManual);
     helpMenu->addAction( man_act_ );
-    man_act_->setStatusTip(tr("CertMan manual"));
+    man_act_->setStatusTip(tr("CertStudio manual"));
     if( isView( ACT_HELP_MANUAL ) ) help_tool_->addAction( man_act_ );
 
-    const QIcon certManIcon = QIcon::fromTheme("certman", QIcon(":/images/certman.png"));
+    const QIcon certStudioIcon = QIcon::fromTheme("certstudio", QIcon(":/images/logo/CertStudio_64.png"));
 
-    bug_issue_act_ = new QAction( certManIcon, tr("Bug or Issue Report"), this);
+    bug_issue_act_ = new QAction( certStudioIcon, tr("Bug or Issue Report"), this);
     connect( bug_issue_act_, &QAction::triggered, this, &MainWindow::bugIssueReport);
     helpMenu->addAction( bug_issue_act_ );
     bug_issue_act_->setStatusTip(tr("Bug or Issue Report"));
 
-    qna_act_ = new QAction( certManIcon, tr("Q and A"), this);
+    qna_act_ = new QAction( certStudioIcon, tr("Q and A"), this);
     connect( qna_act_, &QAction::triggered, this, &MainWindow::qnaDiscussion);
     helpMenu->addAction( qna_act_ );
     qna_act_->setStatusTip(tr("Question and Answer"));
 
-    about_act_ = new QAction( certManIcon, tr("&About CertMan"), this);
+    about_act_ = new QAction( certStudioIcon, tr("&About CertStudio"), this);
     connect( about_act_, &QAction::triggered, this, &MainWindow::about);
     helpMenu->addAction( about_act_ );
     help_tool_->addAction( about_act_ );
     about_act_->setShortcut( QKeySequence(Qt::Key_F1));
-    about_act_->setStatusTip(tr("About CertMan"));
+    about_act_->setStatusTip(tr("About CertStudio"));
     if( isView( ACT_HELP_ABOUT ) ) help_tool_->addAction( about_act_ );
 }
 
@@ -970,7 +970,7 @@ void MainWindow::newFile()
     if( setPassDlg.exec() != QDialog::Accepted )
         return;
 
-    QFile resFile( ":/certman.db" );
+    QFile resFile( ":/certstudio.db" );
     resFile.open(QIODevice::ReadOnly);
     QByteArray data = resFile.readAll();
     resFile.close();
@@ -1023,7 +1023,7 @@ void MainWindow::newFile()
         ConfigRec config;
         QString strHMAC = getPasswdHMAC( strPass );
 
-        config.setKind( JS_GEN_KIND_CERTMAN );
+        config.setKind( JS_GEN_KIND_CERT_STUDIO );
         config.setName( "Passwd" );
         config.setValue( strHMAC );
 
@@ -1049,7 +1049,7 @@ int MainWindow::openDB( const QString dbPath )
 
     QString strConf;
 
-    manApplet->dbMgr()->getConfigValue( JS_GEN_KIND_CERTMAN, "Passwd", strConf );
+    manApplet->dbMgr()->getConfigValue( JS_GEN_KIND_CERT_STUDIO, "Passwd", strConf );
 
     if( strConf.length() > 1 )
     {
@@ -1067,14 +1067,14 @@ int MainWindow::openDB( const QString dbPath )
     if( manApplet->isPRO() == true )
     {
         if( manApplet->trayIcon()->supportsMessages() )
-            manApplet->trayIcon()->showMessage( "CertMan", tr("The CertMan is open"), QSystemTrayIcon::Information, 10000 );
+            manApplet->trayIcon()->showMessage( "CertStudio", tr("The CertStudio is open"), QSystemTrayIcon::Information, 10000 );
     }
 
     if( ret == 0 )
     {
         setTitle( dbPath );
         adjustForCurrentFile( dbPath );
-        if( manApplet->isPRO() ) addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERTMAN, JS_GEN_OP_OPENDB, "" );
+        if( manApplet->isPRO() ) addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_OPENDB, "" );
         manApplet->setDBPath( dbPath );
     }
 
@@ -1251,7 +1251,7 @@ void MainWindow::logout()
         manApplet->messageBox( tr( "Database is closed"), this );
 
         if( manApplet->isPRO() )
-            addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERTMAN, JS_GEN_OP_LOGOUT, "" );
+            addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_LOGOUT, "" );
 
     }
 }
@@ -1700,7 +1700,7 @@ void MainWindow::deleteConfig()
     manApplet->dbMgr()->delConfigRec( num );
 
     if( manApplet->isPRO() )
-        addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERTMAN, JS_GEN_OP_DEL_CONFIG, "" );
+        addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_DEL_CONFIG, "" );
 
     createRightConfigList();
 }
@@ -2296,7 +2296,7 @@ void MainWindow::setPasswd()
     ConfigRec config;
     QString strHMAC = getPasswdHMAC( strPass );
 
-    config.setKind( JS_GEN_KIND_CERTMAN );
+    config.setKind( JS_GEN_KIND_CERT_STUDIO );
     config.setName( "Passwd" );
     config.setValue( strHMAC );
 
@@ -2428,7 +2428,7 @@ void MainWindow::changePasswd()
 
     strNewPass = setPassDlg.getPasswd();
     QString strHMAC = getPasswdHMAC( strNewPass );
-    dbMgr->modConfigRec( JS_GEN_KIND_CERTMAN, "Passwd", strHMAC );
+    dbMgr->modConfigRec( JS_GEN_KIND_CERT_STUDIO, "Passwd", strHMAC );
 
     manApplet->setPasswdKey( strNewPass );
 
@@ -2596,7 +2596,7 @@ void MainWindow::deleteCertProfile()
     manApplet->dbMgr()->delCertProfileExtensionList( num );
 
     if( manApplet->isPRO() )
-        addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERTMAN, JS_GEN_OP_DEL_CERT_PROFILE, "" );
+        addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_DEL_CERT_PROFILE, "" );
 
 //    createRightCertProfileList();
     left_model_->clickTreeMenu( CM_ITEM_TYPE_CERT_PROFILE );
@@ -2622,7 +2622,7 @@ void MainWindow::deleteCRLProfile()
     manApplet->dbMgr()->delCRLProfileExtensionList( num );
 
     if( manApplet->isPRO() )
-        addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERTMAN, JS_GEN_OP_DEL_CRL_PROFILE, "" );
+        addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_DEL_CRL_PROFILE, "" );
 
 //    createRightCRLProfileList();
     left_model_->clickTreeMenu( CM_ITEM_TYPE_CRL_PROFILE );
@@ -2791,7 +2791,7 @@ void MainWindow::deleteUser()
     manApplet->log( QString("UserNum:%1 is deleted").arg(num));
 
     if( manApplet->isPRO() )
-        addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERTMAN, JS_GEN_OP_DEL_USER, "" );
+        addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_DEL_USER, "" );
 
 
 //    createRightUserList();
@@ -2836,7 +2836,7 @@ void MainWindow::deleteSigner()
     manApplet->dbMgr()->delSignerRec( num );
 
     if( manApplet->isPRO() )
-        addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERTMAN, JS_GEN_OP_DEL_SIGNER, "" );
+        addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_DEL_SIGNER, "" );
 
 
     if( signer.getType() == SIGNER_TYPE_REG )
@@ -4456,19 +4456,19 @@ void MainWindow::licenseInfo()
 
 void MainWindow::bugIssueReport()
 {
-    QString link = "https://github.com/jykim74/CertMan/issues/new";
+    QString link = "https://github.com/jykim74/CertStudio/issues/new";
     QDesktopServices::openUrl(QUrl(link));
 }
 
 void MainWindow::qnaDiscussion()
 {
-    QString link = "https://github.com/jykim74/CertMan/discussions";
+    QString link = "https://github.com/jykim74/CertStudio/discussions";
     QDesktopServices::openUrl(QUrl(link));
 }
 
 void MainWindow::openManual()
 {
-    QString link = "https://jykim74.github.io/certman_manual";
+    QString link = "https://jykim74.github.io/certstudio_man";
     QDesktopServices::openUrl(QUrl(link));
 }
 

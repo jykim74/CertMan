@@ -115,14 +115,14 @@ void ConfigDlg::clickOK()
     {
         dbMgr->modConfigRec( cur_num_, config );
         if( manApplet->isPRO() )
-            addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERTMAN, JS_GEN_OP_MOD_CONFIG, "" );
+            addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_MOD_CONFIG, "" );
 
     }
     else
     {
         dbMgr->addConfigRec( config );
         if( manApplet->isPRO() )
-            addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERTMAN, JS_GEN_OP_ADD_CONFIG, "" );
+            addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_ADD_CONFIG, "" );
     }
 
 //    manApplet->mainWindow()->createRightConfigList( nKind );

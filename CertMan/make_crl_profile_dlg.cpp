@@ -304,7 +304,7 @@ void MakeCRLProfileDlg::clickOK()
         nProfileNum = profile_num_;
 
         if( manApplet->isPRO() )
-            addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERTMAN, JS_GEN_OP_MOD_CRL_PROFILE, "" );
+            addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_MOD_CRL_PROFILE, "" );
 
     }
     else
@@ -313,7 +313,7 @@ void MakeCRLProfileDlg::clickOK()
         if( ret != 0 ) goto end;
 
         if( manApplet->isPRO() )
-            addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERTMAN, JS_GEN_OP_ADD_CRL_PROFILE, "" );
+            addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_ADD_CRL_PROFILE, "" );
 
     }
 

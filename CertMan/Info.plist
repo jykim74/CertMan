@@ -3,26 +3,26 @@
 <plist version="1.0">
 <dict>
 	<key>CFBundleExecutable</key>
-        <string>CertMan</string>
+        <string>CertStudio</string>
 	<key>CFBundleGetInfoString</key>
-        <string>CertMan Application</string>
+        <string>CertStudio Application</string>
 	<key>CFBundleIconFile</key>
-        <string>certman</string>
+        <string>certstudio</string>
 	<key>CFBundleIdentifier</key>
-        <string>io.github.jykim74.CertMan</string>
+        <string>io.github.jykim74.CertStudio</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleName</key>
-        <string>CertMan</string>
+        <string>CertStudio</string>
 	<key>CFBundleShortVersionString</key>
-        <string>2.4.0</string>
+        <string>1.0.0</string>
 	<key>CFBundleVersion</key>
-        <string>2.4.0</string>
+        <string>1.0.0</string>
 	<key>CFBundleSignature</key>
         <string>hbwr</string>
         <key>SUPublicEDKey</key>
         <string>SlJc/+T+jL7Mrp4PDlfttKS7irAwbwHN4u6vXB3SBvQ=</string>
         <key>SUFeedURL</key>
-        <string>https://jykim74.github.io/appcast/certman_appcast_mac.xml</string>
+        <string>https://jykim74.github.io/appcast/certstudio_appcast_mac.xml</string>
 </dict>
 </plist>

@@ -60,7 +60,7 @@ void RemoteDBDlg::initialize()
     }
 
     if( mHostnameText->text().length() < 1 ) mHostnameText->setText( "localhost" );
-    if( mDBNameText->text().length() < 1 ) mDBNameText->setText( "certman" );
+    if( mDBNameText->text().length() < 1 ) mDBNameText->setText( "certstudio" );
 }
 
 void RemoteDBDlg::clickClear()
@@ -129,7 +129,7 @@ void RemoteDBDlg::clickConnect()
 
     QString strConf;
 
-    dbMgr->getConfigValue( JS_GEN_KIND_CERTMAN, "Passwd", strConf );
+    dbMgr->getConfigValue( JS_GEN_KIND_CERT_STUDIO, "Passwd", strConf );
 
     if( strConf.length() > 1 )
     {
@@ -156,7 +156,7 @@ void RemoteDBDlg::clickConnect()
     if( manApplet->isPRO() == true )
     {
         if( manApplet->trayIcon()->supportsMessages() )
-            manApplet->trayIcon()->showMessage( "CertMan", tr("Database connection successful"), QSystemTrayIcon::Information, 10000 );
+            manApplet->trayIcon()->showMessage( "CertStudio", tr("Database connection successful"), QSystemTrayIcon::Information, 10000 );
     }
 
     QString strTitle = QString( "RemoteDB[%1] : %2").arg( strType ).arg( strHost );

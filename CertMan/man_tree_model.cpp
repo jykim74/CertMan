@@ -63,7 +63,7 @@ void ManTreeModel::createTreeMenu()
 
     ManTreeItem *pRootItem = (ManTreeItem *)invisibleRootItem();
 
-    ManTreeItem *pTopItem = new ManTreeItem( QString( tr("CertMan") ) );
+    ManTreeItem *pTopItem = new ManTreeItem( QString( tr("CertStudio") ) );
     pTopItem->setIcon(QIcon(":/images/man.png"));
     pRootItem->insertRow( 0, pTopItem );
 

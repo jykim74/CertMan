@@ -361,7 +361,7 @@ void MainWindow::createViewActions()
     connect( helpHaltLogAct, &QAction::triggered, this, &MainWindow::viewHelpHaltLog );
     helpMenu->addAction( helpHaltLogAct );
 
-    QAction *helpAboutAct = new QAction( tr( "About CertMan" ), this );
+    QAction *helpAboutAct = new QAction( tr( "About CertStudio" ), this );
     bVal = isView( ACT_HELP_ABOUT );
     helpAboutAct->setCheckable( true );
     helpAboutAct->setChecked( bVal );

@@ -117,7 +117,7 @@ int ProgressDlg::runEncryptPrivateKey()
     ConfigRec config;
     QString strHMAC = getPasswdHMAC( strPass );
 
-    config.setKind( JS_GEN_KIND_CERTMAN );
+    config.setKind( JS_GEN_KIND_CERT_STUDIO );
     config.setName( "Passwd" );
     config.setValue( strHMAC );
 
@@ -239,7 +239,7 @@ int ProgressDlg::runChangeEncrypt()
 
     strNewPass = setPassDlg.getPasswd();
     QString strHMAC = getPasswdHMAC( strNewPass );
-    dbMgr->modConfigRec( JS_GEN_KIND_CERTMAN, "Passwd", strHMAC );
+    dbMgr->modConfigRec( JS_GEN_KIND_CERT_STUDIO, "Passwd", strHMAC );
 
     manApplet->setPasswdKey( strNewPass );
 

@@ -44,7 +44,7 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset resource="certman.qrc">
+        <iconset resource="certstudio.qrc">
          <normaloff>:/images/import.png</normaloff>:/images/import.png</iconset>
        </property>
        <property name="flat">
@@ -381,7 +381,7 @@
   <tabstop>mValueText</tabstop>
  </tabstops>
  <resources>
-  <include location="certman.qrc"/>
+  <include location="certstudio.qrc"/>
  </resources>
  <connections>
   <connection>

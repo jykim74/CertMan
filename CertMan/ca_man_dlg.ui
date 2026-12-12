@@ -44,7 +44,7 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset resource="certman.qrc">
+        <iconset resource="certstudio.qrc">
          <normaloff>:/images/caman.png</normaloff>:/images/caman.png</iconset>
        </property>
        <property name="flat">
@@ -100,7 +100,7 @@
             <string/>
            </property>
            <property name="icon">
-            <iconset resource="certman.qrc">
+            <iconset resource="certstudio.qrc">
              <normaloff>:/images/ca.png</normaloff>:/images/ca.png</iconset>
            </property>
            <property name="flat">
@@ -273,7 +273,7 @@
             <string/>
            </property>
            <property name="icon">
-            <iconset resource="certman.qrc">
+            <iconset resource="certstudio.qrc">
              <normaloff>:/images/key_reg.png</normaloff>:/images/key_reg.png</iconset>
            </property>
            <property name="flat">
@@ -416,7 +416,7 @@
             <string/>
            </property>
            <property name="icon">
-            <iconset resource="certman.qrc">
+            <iconset resource="certstudio.qrc">
              <normaloff>:/images/csr.png</normaloff>:/images/csr.png</iconset>
            </property>
            <property name="flat">
@@ -571,7 +571,7 @@
   <tabstop>mCloseBtn</tabstop>
  </tabstops>
  <resources>
-  <include location="certman.qrc"/>
+  <include location="certstudio.qrc"/>
  </resources>
  <connections/>
 </ui>

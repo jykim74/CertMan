@@ -112,7 +112,7 @@ end :
         QDialog::accept();
 
         if( manApplet->isPRO() )
-            addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERTMAN, JS_GEN_OP_ADD_SIGNER, "" );
+            addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_ADD_SIGNER, "" );
 
 //        manApplet->mainWindow()->createRightSignerList(nType);
         if( nType == SIGNER_TYPE_REG )

@@ -1,8 +1,8 @@
 cmake_minimum_required(VERSION 3.5)
 
-project(CertMan
-    VERSION 2.4.0
-    DESCRIPTION "CertMan Application"
+project(CertStudio
+    VERSION 1.0.0
+    DESCRIPTION "CertStudio Application"
     LANGUAGES CXX C )
 
 set(CMAKE_INCLUDE_CURRENT_DIR ON)
@@ -216,15 +216,15 @@ set(PROJECT_SOURCES
     ${PROJECT_SRC} ${PROJECT_HEADER} ${PROJECT_FORM}
 )
 
-set(RESOURCE ${CMAKE_SOURCE_DIR}/certman.qrc)
+set(RESOURCE ${CMAKE_SOURCE_DIR}/certstudio.qrc)
 qt5_add_resources(RESOURCE_ADDED ${RESOURCE})
 
 add_executable(${PROJECT_NAME}
     ${PROJECT_SOURCES}
     ${RESOURCE_ADDED}
-    cm.rc
-    certman.icns
-    CertMan.pro
+    cs.rc
+    CertStudio_64.icns
+    CertStudio.pro
     pki_srv_dlg.h pki_srv_dlg.cpp pki_srv_dlg.ui
     copy_right_dlg.h copy_right_dlg.cpp copy_right_dlg.ui
     mainwindow2.cpp
@@ -291,11 +291,11 @@ elseif(APPLE)
 
     # And the following tells CMake where to find and install the file itself.
 
-    set_source_files_properties(certman.icns PROPERTIES MACOSX_PACKAGE_LOCATION Resources )
+    set_source_files_properties(CertStudio_64.icns PROPERTIES MACOSX_PACKAGE_LOCATION Resources )
 
     set_target_properties( ${PROJECT_NAME} PROPERTIES
         MACOSX_BUNDLE true
-        MACOSX_BUNDLE_ICON_FILE certman.icns
+        MACOSX_BUNDLE_ICON_FILE CertStudio_64.icns
         MACOSX_BUNDLE_INFO_PLIST ${CMAKE_CURRENT_SOURCE_DIR}/Info.plist )
 
     include_directories( ../../PKILib
@@ -353,13 +353,13 @@ elseif(LINUX)
 endif()
 
 target_compile_definitions( ${PROJECT_NAME} PRIVATE
-    CERTMAN_VERSION=${PROJECT_VERSION}
+    CERT_STUDIO_VERSION=${PROJECT_VERSION}
     QT_DEPRECATED_WARNINGS
 )
 
 
 find_package(Qt${QT_VERSION_MAJOR} COMPONENTS Widgets LinguistTools REQUIRED)
-set(TS_FILES certman_ko_KR.ts)
+set(TS_FILES certstudio_ko_KR.ts)
 #qt_create_translation(QM_FILES ${CMAKE_SOURCE_DIR} ${TS_FILES})
 
 if(WIN32)

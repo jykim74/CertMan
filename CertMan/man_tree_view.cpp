@@ -23,7 +23,7 @@ ManTreeView::ManTreeView( QWidget *parent )
 //    setRootIsDecorated(false);
     connect( this, SIGNAL(customContextMenuRequested(QPoint)), this, SLOT(showContextMenu(QPoint)));
 
-    QFile qss(":/certman.qss");
+    QFile qss(":/certstudio.qss");
     qss.open( QFile::ReadOnly );
     setStyleSheet(qss.readAll());
     qss.close();

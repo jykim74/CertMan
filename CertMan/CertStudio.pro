@@ -9,16 +9,16 @@ QT       += core gui sql network
 
 greaterThan(QT_MAJOR_VERSION, 4): QT += widgets
 
-TARGET = CertMan
+TARGET = CertStudio
 TEMPLATE = app
-PROJECT_VERSION = "2.4.0"
+PROJECT_VERSION = "1.0.0"
 
 # The following define makes your compiler emit warnings if you use
 # any feature of Qt which has been marked as deprecated (the exact warnings
 # depend on your compiler). Please consult the documentation of the
 # deprecated API in order to know how to port your code away from it.
 DEFINES += QT_DEPRECATED_WARNINGS
-DEFINES += CERTMAN_VERSION=$$PROJECT_VERSION
+DEFINES += CERT_STUDIO_VERSION=$$PROJECT_VERSION
 
 #DEFINES += JS_PRO
 # DEFINES += USE_SCEP
@@ -266,20 +266,20 @@ else: unix:!android: target.path = /opt/$${TARGET}/bin
 !isEmpty(target.path): INSTALLS += target
 
 RESOURCES += \
-    certman.qrc
+    certstudio.qrc
 
-TRANSLATIONS += i18n/certman_ko_KR.ts
-TRANSLATIONS += i18n/certman_ja_JP.ts
-TRANSLATIONS += i18n/certman_zh_CN.ts
-TRANSLATIONS += i18n/certman_es_ES.ts
-TRANSLATIONS += i18n/certman_de_DE.ts
+TRANSLATIONS += i18n/certstudio_ko_KR.ts
+TRANSLATIONS += i18n/certstudio_ja_JP.ts
+TRANSLATIONS += i18n/certstudio_zh_CN.ts
+TRANSLATIONS += i18n/certstudio_es_ES.ts
+TRANSLATIONS += i18n/certstudio_de_DE.ts
 
 INCLUDEPATH += "../../PKILib"
 
 mac {
     DEFINES += _AUTO_UPDATE
     QMAKE_INFO_PLIST = info.plist
-    ICON = certman.icns
+    ICON = CertStudio_64.icns
 
     QMAKE_LFLAGS += -Wl,-rpath,@loader_path/../Frameworks
     HEADERS += mac_sparkle_support.h
@@ -293,12 +293,12 @@ mac {
     INCLUDEPATH += "/usr/local/include"
 
     CONFIG( debug, debug | release ) {
-        message( "CertMan Debug" );
+        message( "CertStudio Debug" );
         LIBS += -L"../../build-PKILib-Desktop_Qt_5_15_2_clang_64bit-Debug" -lPKILib
         LIBS += -L"../../lib/mac/debug/$$OPENSSL/lib" -lcrypto -lssl
         INCLUDEPATH += "../../lib/mac/debug/$$OPENSSL/include"
     } else {
-        message( "CertMan Release" );
+        message( "CertStudio Release" );
         LIBS += -L"../../build-PKILib-Desktop_Qt_5_15_2_clang_64bit-Release" -lPKILib
         LIBS += -L"../../lib/mac/$$OPENSSL/lib" -lcrypto -lssl
         INCLUDEPATH += "../../lib/mac/$$OPENSSL/include"
@@ -310,7 +310,7 @@ mac {
 
 win32 {
     DEFINES += _AUTO_UPDATE
-    RC_ICONS = certman.ico
+    RC_ICONS = CertStudio_64.ico
 
     contains(QT_ARCH, i386) {
         message( "32bit" )
@@ -358,4 +358,4 @@ linux {
 }
 
 DISTFILES += \
-    i18n/certman_ko_KR.qm
+    i18n/certstudio_ko_KR.qm

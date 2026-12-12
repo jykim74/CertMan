@@ -7,7 +7,7 @@
     <x>0</x>
     <y>0</y>
     <width>611</width>
-    <height>571</height>
+    <height>742</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -44,7 +44,7 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset resource="certman.qrc">
+        <iconset resource="certstudio.qrc">
          <normaloff>:/images/csr.png</normaloff>:/images/csr.png</iconset>
        </property>
        <property name="flat">
@@ -212,7 +212,7 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset resource="certman.qrc">
+        <iconset resource="certstudio.qrc">
          <normaloff>:/images/key_reg.png</normaloff>:/images/key_reg.png</iconset>
        </property>
        <property name="flat">
@@ -824,7 +824,7 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset resource="certman.qrc">
+        <iconset resource="certstudio.qrc">
          <normaloff>:/images/cert_profile.png</normaloff>:/images/cert_profile.png</iconset>
        </property>
        <property name="flat">
@@ -946,7 +946,7 @@
   <tabstop>mHashCombo</tabstop>
  </tabstops>
  <resources>
-  <include location="certman.qrc"/>
+  <include location="certstudio.qrc"/>
  </resources>
  <connections>
   <connection>

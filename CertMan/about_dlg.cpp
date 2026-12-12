@@ -23,14 +23,14 @@ AboutDlg::AboutDlg(QWidget *parent) :
 
     if( manApplet->isPRO() )
     {
-        version_label_ = tr( "%1 [Version %2]").arg( "CertMan PRO").arg(STRINGIZE(CERTMAN_VERSION));
+        version_label_ = tr( "%1 [Version %2]").arg( "CertStudio PRO").arg(STRINGIZE(CERT_STUDIO_VERSION));
     }
     else
     {
         if( manApplet->isLicense() )
-            version_label_ = tr( "%1 [Version %2]").arg(manApplet->getBrand()).arg(STRINGIZE(CERTMAN_VERSION));
+            version_label_ = tr( "%1 [Version %2]").arg(manApplet->getBrand()).arg(STRINGIZE(CERT_STUDIO_VERSION));
         else
-            version_label_ = tr( "%1 [Unlicensed Version %2]").arg(manApplet->getBrand()).arg(STRINGIZE(CERTMAN_VERSION));
+            version_label_ = tr( "%1 [Unlicensed Version %2]").arg(manApplet->getBrand()).arg(STRINGIZE(CERT_STUDIO_VERSION));
     }
 
 

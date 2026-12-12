@@ -163,7 +163,7 @@ void ManApplet::start()
     }
     else
     {
-        info( "The CertMan is unlicensed" );
+        info( "The CertStudio is unlicensed" );
         time_t tLastTime = manApplet->settings_mgr_->getStopMessage();
         if( tLastTime > 0 )
         {
@@ -184,13 +184,13 @@ void ManApplet::start()
         }
     }
 
-    QString strVersion = STRINGIZE(CERTMAN_VERSION);
+    QString strVersion = STRINGIZE(CERT_STUDIO_VERSION);
     log( "======================================================");
 
     if( manApplet->isPRO() )
-        log( QString( "== Start CertMan PRO Version: %1" ).arg( strVersion ));
+        log( QString( "== Start CertStudio PRO Version: %1" ).arg( strVersion ));
     else
-        log( QString( "== Start CertMan Version: %1" ).arg( strVersion ));
+        log( QString( "== Start CertStudio Version: %1" ).arg( strVersion ));
 
     log( "======================================================");
 
@@ -364,7 +364,7 @@ int ManApplet::checkLicense()
         }
     }
 
-    ret = JS_LCN_IsValid( &license_info_, strEmail.toStdString().c_str(), JS_APP_NAME_CERTMAN, strSID.toStdString().c_str(), now_t );
+    ret = JS_LCN_IsValid( &license_info_, strEmail.toStdString().c_str(), JS_APP_NAME_CERT_STUDIO, strSID.toStdString().c_str(), now_t );
 
     if( ret == JSR_VALID )
     {
@@ -422,7 +422,7 @@ void ManApplet::exitApp( int nNum )
 
 QString ManApplet::getBrand()
 {
-    return QString::fromUtf8( "CertMan" );
+    return QString::fromUtf8( JS_APP_NAME_CERT_STUDIO );
 }
 
 QString ManApplet::getDBPath()

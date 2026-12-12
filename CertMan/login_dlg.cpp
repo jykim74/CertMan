@@ -47,7 +47,7 @@ void LoginDlg::initialize()
 void LoginDlg::clickLogin()
 {
     QString strConf;
-    manApplet->dbMgr()->getConfigValue( JS_GEN_KIND_CERTMAN, "Passwd", strConf );
+    manApplet->dbMgr()->getConfigValue( JS_GEN_KIND_CERT_STUDIO, "Passwd", strConf );
 
     if( strConf.length() < 1 ) return;
 

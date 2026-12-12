@@ -7,7 +7,7 @@
     <x>0</x>
     <y>0</y>
     <width>524</width>
-    <height>702</height>
+    <height>865</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -69,7 +69,7 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset resource="certman.qrc">
+        <iconset resource="certstudio.qrc">
          <normaloff>:/images/acme.png</normaloff>:/images/acme.png</iconset>
        </property>
        <property name="flat">
@@ -1047,7 +1047,7 @@
   </layout>
  </widget>
  <resources>
-  <include location="certman.qrc"/>
+  <include location="certstudio.qrc"/>
  </resources>
  <connections/>
 </ui>

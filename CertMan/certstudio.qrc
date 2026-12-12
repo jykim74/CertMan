@@ -11,7 +11,7 @@
         <file>images/paste.png</file>
         <file>images/save.png</file>
         <file>images/trash.png</file>
-        <file>i18n/certman_ko_KR.ts</file>
+        <file>i18n/certstudio_ko_KR.ts</file>
         <file>images/cert.png</file>
         <file>images/crl_profile.png</file>
         <file>images/man.png</file>
@@ -21,12 +21,12 @@
         <file>images/reg_signer.png</file>
         <file>images/done.png</file>
         <file>images/red_cross.png</file>
-        <file>certman.db</file>
+        <file>certstudio.db</file>
         <file>images/ca.png</file>
         <file>images/crl.png</file>
         <file>images/revoke.png</file>
         <file>images/new_key.png</file>
-        <file>i18n/certman_ko_KR.qm</file>
+        <file>i18n/certstudio_ko_KR.qm</file>
         <file>images/cert_profile.png</file>
         <file>images/branch-closed.png</file>
         <file>images/branch-end.png</file>
@@ -47,18 +47,16 @@
         <file>images/get_ldap.png</file>
         <file>images/key_reg.png</file>
         <file>images/key.png</file>
-        <file>certman.sql</file>
-        <file>certman.qss</file>
+        <file>certstudio.qss</file>
         <file>images/certman.png</file>
         <file>images/config.png</file>
         <file>images/critical.png</file>
         <file>images/normal.png</file>
         <file>images/user.png</file>
         <file>images/clear.png</file>
-        <file>certman_license.lcn</file>
         <file>images/ca_revoked.png</file>
         <file>images/cert_revoked.png</file>
-        <file>certman_remote.sql</file>
+        <file>certstudio_remote.sql</file>
         <file>images/csr_profile.png</file>
         <file>images/remotedb.png</file>
         <file>images/logout.png</file>
@@ -68,9 +66,7 @@
         <file>Info.plist</file>
         <file>images/pass_change.png</file>
         <file>images/log_halt.png</file>
-        <file>cm.rc</file>
-        <file>certman.icns</file>
-        <file>certman.ico</file>
+        <file>cs.rc</file>
         <file>images/group.png</file>
         <file>images/manage.png</file>
         <file>images/on.png</file>
@@ -109,13 +105,27 @@
         <file>images/acme.png</file>
         <file>images/manual.png</file>
         <file>LICENSE</file>
-        <file>i18n/certman_ja_JP.ts</file>
-        <file>i18n/certman_ja_JP.qm</file>
-        <file>i18n/certman_de_DE.qm</file>
-        <file>i18n/certman_es_ES.qm</file>
-        <file>i18n/certman_zh_CN.qm</file>
-        <file>i18n/certman_zh_CN.ts</file>
-        <file>i18n/certman_de_DE.ts</file>
-        <file>i18n/certman_es_ES.ts</file>
+        <file>i18n/certstudio_ja_JP.ts</file>
+        <file>i18n/certstudio_ja_JP.qm</file>
+        <file>i18n/certstudio_de_DE.qm</file>
+        <file>i18n/certstudio_es_ES.qm</file>
+        <file>i18n/certstudio_zh_CN.qm</file>
+        <file>i18n/certstudio_zh_CN.ts</file>
+        <file>i18n/certstudio_de_DE.ts</file>
+        <file>i18n/certstudio_es_ES.ts</file>
+        <file>images/logo/CertStudio_128.icns</file>
+        <file>images/logo/CertStudio_128.ico</file>
+        <file>images/logo/CertStudio_128.png</file>
+        <file>images/logo/CertStudio_128.svg</file>
+        <file>images/logo/CertStudio_32.icns</file>
+        <file>images/logo/CertStudio_32.ico</file>
+        <file>images/logo/CertStudio_32.png</file>
+        <file>images/logo/CertStudio_32.svg</file>
+        <file>images/logo/CertStudio_64.icns</file>
+        <file>images/logo/CertStudio_64.ico</file>
+        <file>images/logo/CertStudio_64.png</file>
+        <file>images/logo/CertStudio_64.svg</file>
+        <file>CertStudio_64.icns</file>
+        <file>CertStudio_64.ico</file>
     </qresource>
 </RCC>

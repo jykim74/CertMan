@@ -9,7 +9,7 @@
 #include <QObject>
 
 namespace  {
-const char *kBehaviorGroup = "CertMan";
+const char *kBehaviorGroup = "CertStudio";
 const char *kSaveRemoteInfo = "saveRemoteInfo";
 const char *kRemoteInfo = "remoteInfo";
 const char *kServerStatus = "serverStatus";

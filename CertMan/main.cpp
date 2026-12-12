@@ -24,9 +24,9 @@ int main(int argc, char *argv[])
 
     QCoreApplication::setOrganizationName( JS_ORG_NAME );
     QCoreApplication::setOrganizationDomain( JS_ORG_DOMAIN );
-    QCoreApplication::setApplicationName( JS_APP_NAME_CERTMAN );
+    QCoreApplication::setApplicationName( JS_APP_NAME_CERT_STUDIO );
 
-    QGuiApplication::setWindowIcon(QIcon(":/images/certman.png"));
+    QGuiApplication::setWindowIcon(QIcon(":/images/logo/CertStudio_64.png"));
 
     QCommandLineParser parser;
     parser.setApplicationDescription( QCoreApplication::applicationName() );

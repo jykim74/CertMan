@@ -391,7 +391,7 @@ void NewKeyDlg::clickOK()
 
     manApplet->settingsMgr()->setKeyTypeParam( strDefault );
 
-    if( manApplet->isPRO() ) addAudit( dbMgr, JS_GEN_KIND_CERTMAN, JS_GEN_OP_GEN_KEY_PAIR, "" );
+    if( manApplet->isPRO() ) addAudit( dbMgr, JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_GEN_KEY_PAIR, "" );
 
 end:
     JS_BIN_reset(&binPri);

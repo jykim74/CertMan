@@ -939,7 +939,7 @@ int CAServer::readReady()
 
         client_->flush();
     }
-    else if( path_.compare( "/pkiclient.exe", Qt::CaseInsensitive ) == 0 )
+    else if( path_.contains( "/pkiclient.exe", Qt::CaseInsensitive ) == true )
     {
         QByteArray rsp;
 

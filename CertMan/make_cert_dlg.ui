@@ -7,7 +7,7 @@
     <x>0</x>
     <y>0</y>
     <width>524</width>
-    <height>617</height>
+    <height>788</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -44,7 +44,7 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset resource="certman.qrc">
+        <iconset resource="certstudio.qrc">
          <normaloff>:/images/cert.png</normaloff>:/images/cert.png</iconset>
        </property>
        <property name="flat">
@@ -274,7 +274,7 @@
            <string/>
           </property>
           <property name="icon">
-           <iconset resource="certman.qrc">
+           <iconset resource="certstudio.qrc">
             <normaloff>:/images/csr.png</normaloff>:/images/csr.png</iconset>
           </property>
           <property name="flat">
@@ -381,7 +381,7 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset resource="certman.qrc">
+        <iconset resource="certstudio.qrc">
          <normaloff>:/images/cert_profile.png</normaloff>:/images/cert_profile.png</iconset>
        </property>
        <property name="flat">
@@ -859,7 +859,7 @@
            <string/>
           </property>
           <property name="icon">
-           <iconset resource="certman.qrc">
+           <iconset resource="certstudio.qrc">
             <normaloff>:/images/ca.png</normaloff>:/images/ca.png</iconset>
           </property>
           <property name="flat">
@@ -1026,7 +1026,7 @@
   <tabstop>mEmailText</tabstop>
  </tabstops>
  <resources>
-  <include location="certman.qrc"/>
+  <include location="certstudio.qrc"/>
  </resources>
  <connections>
   <connection>

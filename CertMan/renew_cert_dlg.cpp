@@ -401,12 +401,12 @@ void RenewCertDlg::accept()
         dbMgr->modCertStatus( cert_num_, JS_CERT_STATUS_REVOKE );
 
         if( manApplet->isPRO() )
-            addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERTMAN, JS_GEN_OP_REVOKE_CERT, "" );
+            addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_REVOKE_CERT, "" );
 
     }
 
     if( manApplet->isPRO() )
-        addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERTMAN, JS_GEN_OP_RENEW_CERT, "" );
+        addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_RENEW_CERT, "" );
 
 
     if( madeCertRec.getKind() == JS_CERT_TYPE_CA && madeCertRec.isSelf() )

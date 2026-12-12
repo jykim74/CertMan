@@ -14,7 +14,7 @@ const int kRefreshInterval = 3 * 60 * 1000; // 3 min
 
 ManTrayIcon::ManTrayIcon( QObject *parent )
 {
-    QIcon icon( ":/images/certman.png" );
+    QIcon icon( ":/images/logo/CertStudio_64.png" );
     setIcon( icon );
 
     refresh_timer_ = new QTimer(this);
@@ -60,6 +60,6 @@ void ManTrayIcon::refreshTrayIcon()
 {
     if( !ServerStatusService::instance()->allServersConnected() )
     {
-        showMessage( "CertMan", tr("Connection fails to some servers"), QSystemTrayIcon::Warning, 10000 );
+        showMessage( "CertStudio", tr("Connection fails to some servers"), QSystemTrayIcon::Warning, 10000 );
     }
 }
