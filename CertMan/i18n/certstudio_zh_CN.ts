@@ -172,7 +172,7 @@
     </message>
     <message>
         <location filename="../acme_service_dlg.cpp" line="228"/>
-        <location filename="../acme_service_dlg.cpp" line="452"/>
+        <location filename="../acme_service_dlg.cpp" line="454"/>
         <source>Select a profile</source>
         <translation>请选择模板</translation>
     </message>
@@ -202,22 +202,22 @@
         <translation>TLS 不支持 PKCS#11</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.cpp" line="348"/>
+        <location filename="../acme_service_dlg.cpp" line="350"/>
         <source>failed to start server: %1</source>
         <translation>启动服务器失败: %1</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.cpp" line="399"/>
+        <location filename="../acme_service_dlg.cpp" line="401"/>
         <source>Select CA certificate</source>
         <translation>请选择 CA 证书</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.cpp" line="466"/>
+        <location filename="../acme_service_dlg.cpp" line="468"/>
         <source>No profile selected</source>
         <translation>没有选中的模板</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.cpp" line="492"/>
+        <location filename="../acme_service_dlg.cpp" line="494"/>
         <source>Select TLS Server certificate</source>
         <translation>请选择 TLS 服务器证书</translation>
     </message>
@@ -227,6 +227,11 @@
     <message>
         <source>Information</source>
         <translation type="vanished">信息</translation>
+    </message>
+    <message>
+        <location filename="../about_dlg.ui" line="14"/>
+        <source>About CertStudio</source>
+        <translation>关于 CertStudio</translation>
     </message>
     <message>
         <location filename="../about_dlg.ui" line="78"/>
@@ -287,9 +292,8 @@
         <translation>关闭</translation>
     </message>
     <message>
-        <location filename="../about_dlg.ui" line="14"/>
         <source>About CertMan</source>
-        <translation>关于 CertMan</translation>
+        <translation type="vanished">关于 CertMan</translation>
     </message>
 </context>
 <context>
@@ -662,18 +666,18 @@
         <translation>启动服务器失败: %1</translation>
     </message>
     <message>
-        <location filename="../ca_service_dlg.cpp" line="267"/>
+        <location filename="../ca_service_dlg.cpp" line="269"/>
         <source>Select CA certificate</source>
         <translation>请选择 CA 证书</translation>
     </message>
     <message>
-        <location filename="../ca_service_dlg.cpp" line="358"/>
+        <location filename="../ca_service_dlg.cpp" line="360"/>
         <source>Select TLS Server certificate</source>
         <translation>请选择 TLS 服务器证书</translation>
     </message>
     <message>
         <location filename="../ca_service_dlg.cpp" line="150"/>
-        <location filename="../ca_service_dlg.cpp" line="318"/>
+        <location filename="../ca_service_dlg.cpp" line="320"/>
         <source>Select a profile</source>
         <translation>请选择模板</translation>
     </message>
@@ -683,7 +687,7 @@
         <translation>服务器已启动</translation>
     </message>
     <message>
-        <location filename="../ca_service_dlg.cpp" line="332"/>
+        <location filename="../ca_service_dlg.cpp" line="334"/>
         <source>No profile selected</source>
         <translation>没有选中的模板</translation>
     </message>
@@ -1647,7 +1651,7 @@
         <location filename="../export_dlg.cpp" line="723"/>
         <location filename="../export_dlg.cpp" line="796"/>
         <source>PKCS8 Info exported successfully</source>
-        <translation></translation>
+        <translation>PKCS8 信息导出成功</translation>
     </message>
     <message>
         <source>Unlicense version support only RSA algorithm: %1</source>
@@ -2011,6 +2015,11 @@
         <translation>许可证信息</translation>
     </message>
     <message>
+        <location filename="../lcn_info_dlg.ui" line="37"/>
+        <source>CertStudio License Information</source>
+        <translation>CertStudio 许可证信息</translation>
+    </message>
+    <message>
         <location filename="../lcn_info_dlg.ui" line="102"/>
         <source>Current License</source>
         <translation>当前许可证</translation>
@@ -2020,9 +2029,8 @@
         <translation type="vanished">签发日期</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.ui" line="37"/>
         <source>CertMan License Information</source>
-        <translation>CertMan 许可证信息</translation>
+        <translation type="vanished">CertMan 许可证信息</translation>
     </message>
     <message>
         <location filename="../lcn_info_dlg.ui" line="221"/>
@@ -2046,8 +2054,12 @@
         <translation>CertMan</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.ui" line="329"/>
         <source>Do stop showing this message for the time being</source>
+        <translation type="vanished">暂时不再显示此消息</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.ui" line="329"/>
+        <source>Don&apos;t show this message again for now</source>
         <translation>暂时不再显示此消息</translation>
     </message>
     <message>
@@ -2114,9 +2126,8 @@
         <translation>签发日期</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="115"/>
         <source>The CertMan is licensed version</source>
-        <translation>CertMan 为授权版本</translation>
+        <translation type="vanished">CertMan 为授权版本</translation>
     </message>
     <message>
         <source>The CertMan is unlicensed version.<byte value="xd"/>
@@ -2124,9 +2135,8 @@
         <translation type="vanished">CertMan 为未授权版本</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="120"/>
         <source>The CertMan is unlicensed version</source>
-        <translation>CertMan 为未授权版本</translation>
+        <translation type="vanished">CertMan 为未授权版本</translation>
     </message>
     <message>
         <location filename="../lcn_info_dlg.cpp" line="129"/>
@@ -2152,6 +2162,16 @@
     <message>
         <source>Please enter a email</source>
         <translation type="vanished">请输入电子邮件</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="115"/>
+        <source>This is a licensed version of CertStudio</source>
+        <translation>这是 CertStudio 的授权版本</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="120"/>
+        <source>This is an unlicensed version of CertStudio</source>
+        <translation>这是 CertStudio 的未授权版本</translation>
     </message>
     <message>
         <location filename="../lcn_info_dlg.cpp" line="551"/>
@@ -2919,6 +2939,11 @@
         <translation>吊销证书(&amp;k)</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="341"/>
+        <source>Quit CertStudio</source>
+        <translation>退出 CertStudio</translation>
+    </message>
+    <message>
         <location filename="../mainwindow.cpp" line="398"/>
         <source>&amp;Make Cert Profile</source>
         <translation>创建证书模板(&amp;M)</translation>
@@ -3035,9 +3060,8 @@
         <translation>手册</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="685"/>
         <source>CertMan manual</source>
-        <translation>CertMan 手册</translation>
+        <translation type="vanished">CertMan 手册</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="851"/>
@@ -3054,9 +3078,8 @@
         <translation>打开数据库失败: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1017"/>
         <source>The database(%1) was created successfully</source>
-        <translation>数据(%1)创建成功</translation>
+        <translation type="vanished">数据(%1)创建成功</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1515"/>
@@ -3090,6 +3113,11 @@
         <translation>没有 CA 证书。</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="1852"/>
+        <source>Do you want to remove it?</source>
+        <translation>是否移除?</translation>
+    </message>
+    <message>
         <location filename="../mainwindow.cpp" line="1881"/>
         <source>Private key for HSM is not visible [%1]</source>
         <translation>无法查看 HSM 用私钥 [%1]</translation>
@@ -3108,6 +3136,16 @@
         <location filename="../mainwindow.cpp" line="2045"/>
         <source>Private key for KMS is unreadable [%1]</source>
         <translation>无法读取 KMS 用私钥 [%1]</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="2530"/>
+        <source>No item selected</source>
+        <translation>没有选中的项目</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="2742"/>
+        <source>KeyNum(%1) is already used by a request or certificate</source>
+        <translation>KeyNum(%1) 已被请求或证书使用</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="3092"/>
@@ -3434,20 +3472,16 @@
         <translation type="vanished">必须打开数据库</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="341"/>
         <source>Quit CertMan</source>
-        <translation>退出 CertMan</translation>
+        <translation type="vanished">退出 CertMan</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="700"/>
         <source>&amp;About CertMan</source>
-        <translation>关于 CertMan(&amp;A)</translation>
+        <translation type="vanished">关于 CertMan(&amp;A)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="705"/>
-        <location filename="../mainwindow2.cpp" line="364"/>
         <source>About CertMan</source>
-        <translation>关于 CertMan</translation>
+        <translation type="vanished">关于 CertMan</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1600"/>
@@ -3528,9 +3562,8 @@
         <translation>打开数据库失败</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1070"/>
         <source>The CertMan is open</source>
-        <translation>CertMan 已打开</translation>
+        <translation type="vanished">CertMan 已打开</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1240"/>
@@ -4043,9 +4076,8 @@
         <translation>该证书有已签发的证书或 CRL。</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2742"/>
         <source>KeyNum(%1) is already used in a request or certificate</source>
-        <translation>密钥编号(%1)已被请求或证书使用。</translation>
+        <translation type="vanished">密钥编号(%1)已被请求或证书使用。</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="850"/>
@@ -4073,6 +4105,22 @@
         <translation>导入 CSR</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="685"/>
+        <source>CertStudio manual</source>
+        <translation>CertStudio 手册</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="700"/>
+        <source>&amp;About CertStudio</source>
+        <translation>关于 CertStudio(&amp;A)</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="705"/>
+        <location filename="../mainwindow2.cpp" line="364"/>
+        <source>About CertStudio</source>
+        <translation>关于 CertStudio</translation>
+    </message>
+    <message>
         <location filename="../mainwindow.cpp" line="863"/>
         <source>View CSR</source>
         <translation>查看 CSR</translation>
@@ -4081,6 +4129,21 @@
         <location filename="../mainwindow.cpp" line="903"/>
         <source>Modify User</source>
         <translation>编辑用户</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="1017"/>
+        <source>Database(%1) created successfully</source>
+        <translation>数据库(%1)创建成功</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="1070"/>
+        <source>The CertStudio is open</source>
+        <translation>CertStudio 已打开</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="1244"/>
+        <source>Do you want to close the database?</source>
+        <translation>是否关闭数据库?</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2587"/>
@@ -4177,9 +4240,8 @@
         <translation>数据库已关闭。</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1852"/>
         <source>Are you sure you want to remove it?</source>
-        <translation>确定要移除吗?</translation>
+        <translation type="vanished">确定要移除吗?</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2262"/>
@@ -4232,9 +4294,8 @@
         <translation type="vanished">请选择证书</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2530"/>
         <source>No item is selected</source>
-        <translation>未选择项目</translation>
+        <translation type="vanished">未选择项目</translation>
     </message>
     <message>
         <source>Invalid data type</source>
@@ -4257,9 +4318,8 @@
         <translation>本次更新</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1244"/>
         <source>Are you sure you want to close the database?</source>
-        <translation>确定要关闭数据库吗?</translation>
+        <translation type="vanished">确定要关闭数据库吗?</translation>
     </message>
     <message>
         <source>Change PrivateKey Password</source>
@@ -6422,9 +6482,13 @@
 <context>
     <name>ManTreeModel</name>
     <message>
-        <location filename="../man_tree_model.cpp" line="66"/>
         <source>CertMan</source>
-        <translation>证书管理器</translation>
+        <translation type="vanished">证书管理器</translation>
+    </message>
+    <message>
+        <location filename="../man_tree_model.cpp" line="66"/>
+        <source>CertStudio</source>
+        <translation>CertStudio</translation>
     </message>
     <message>
         <location filename="../man_tree_model.cpp" line="70"/>
@@ -7044,17 +7108,17 @@
         <translation>启动服务器失败: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_service_dlg.cpp" line="274"/>
+        <location filename="../ocsp_service_dlg.cpp" line="276"/>
         <source>Select CA certificate</source>
         <translation>请选择 CA 证书</translation>
     </message>
     <message>
-        <location filename="../ocsp_service_dlg.cpp" line="322"/>
+        <location filename="../ocsp_service_dlg.cpp" line="324"/>
         <source>Select OCSP server certificate</source>
         <translation>请选择 OCSP 服务器证书</translation>
     </message>
     <message>
-        <location filename="../ocsp_service_dlg.cpp" line="373"/>
+        <location filename="../ocsp_service_dlg.cpp" line="375"/>
         <source>Select TLS Server certificate</source>
         <translation>请选择 TLS 服务器证书</translation>
     </message>
@@ -8032,12 +8096,12 @@
     <message>
         <location filename="../commons.cpp" line="3600"/>
         <source>Key Files (*.key);;DER Files (*.der);;All Files(*.*)</source>
-        <translation></translation>
+        <translation>密钥文件 (*.key);;DER 文件 (*.der);;所有文件 (*.*)</translation>
     </message>
     <message>
         <location filename="../commons.cpp" line="3602"/>
         <source>Cert Files (*.crt);;DER Files (*.der);;All Files(*.*)</source>
-        <translation></translation>
+        <translation>证书文件 (*.crt);;DER 文件 (*.der);;所有文件 (*.*)</translation>
     </message>
     <message>
         <location filename="../commons.cpp" line="3605"/>
@@ -8071,7 +8135,7 @@
     <message>
         <location filename="../mainwindow.cpp" line="980"/>
         <source>DB Files (*.db *db3 *.xdb);;All Files(*.*)</source>
-        <translation></translation>
+        <translation>DB 文件 (*.db *db3 *.xdb);;所有文件 (*.*)</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="29"/>
@@ -8429,12 +8493,12 @@
     </message>
     <message>
         <location filename="../renew_cert_dlg.cpp" line="239"/>
-        <source>The time(%1) cannot be earlier than the issuer's validity start(%2).</source>
+        <source>The time(%1) cannot be earlier than the issuer&apos;s validity start(%2).</source>
         <translation>开始时间(%1)不能早于颁发者时间(%2)。</translation>
     </message>
     <message>
         <location filename="../renew_cert_dlg.cpp" line="260"/>
-        <source>The time(%1) cannot be later than the issuer's validity end(%2).</source>
+        <source>The time(%1) cannot be later than the issuer&apos;s validity end(%2).</source>
         <translation>结束时间(%1)不能晚于颁发者时间(%2)。</translation>
     </message>
     <message>
@@ -8804,7 +8868,7 @@
     <message>
         <location filename="../settings_dlg.ui" line="556"/>
         <source>KMIP</source>
-        <translation></translation>
+        <translation>KMIP</translation>
     </message>
     <message>
         <location filename="../settings_dlg.ui" line="562"/>
@@ -8910,7 +8974,7 @@
     <message>
         <location filename="../settings_dlg.ui" line="927"/>
         <source>CMP</source>
-        <translation></translation>
+        <translation>CMP</translation>
     </message>
     <message>
         <location filename="../settings_dlg.ui" line="946"/>
@@ -8945,7 +9009,7 @@
     <message>
         <location filename="../settings_dlg.ui" line="1047"/>
         <source>REG</source>
-        <translation></translation>
+        <translation>REG</translation>
     </message>
     <message>
         <location filename="../settings_dlg.ui" line="1066"/>
@@ -8955,7 +9019,7 @@
     <message>
         <location filename="../settings_dlg.ui" line="1138"/>
         <source>TSP</source>
-        <translation></translation>
+        <translation>TSP</translation>
     </message>
     <message>
         <location filename="../settings_dlg.ui" line="1157"/>
@@ -8975,7 +9039,7 @@
     <message>
         <location filename="../settings_dlg.ui" line="1241"/>
         <source>SCEP</source>
-        <translation></translation>
+        <translation>SCEP</translation>
     </message>
     <message>
         <location filename="../settings_dlg.ui" line="1260"/>
@@ -9164,17 +9228,17 @@
     <message>
         <location filename="../statistics_form.ui" line="29"/>
         <source>Animation:</source>
-        <translation></translation>
+        <translation>动画:</translation>
     </message>
     <message>
         <location filename="../statistics_form.ui" line="39"/>
         <source>Legend:</source>
-        <translation></translation>
+        <translation>图例:</translation>
     </message>
     <message>
         <location filename="../statistics_form.ui" line="49"/>
         <source>Anti-aliasing</source>
-        <translation></translation>
+        <translation>抗锯齿</translation>
     </message>
 </context>
 <context>
@@ -9295,53 +9359,58 @@
         <translation>停止</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="136"/>
+        <location filename="../tsp_service_dlg.ui" line="113"/>
         <source>Need Nonce</source>
         <translation>需要 Nonce</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="292"/>
+        <location filename="../tsp_service_dlg.ui" line="143"/>
+        <source>PKCS#7</source>
+        <translation>PKCS#7</translation>
+    </message>
+    <message>
+        <location filename="../tsp_service_dlg.ui" line="299"/>
         <source>PIN</source>
         <translation>PIN</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="364"/>
+        <location filename="../tsp_service_dlg.ui" line="371"/>
         <source>Authorization</source>
         <translation>认证</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="396"/>
+        <location filename="../tsp_service_dlg.ui" line="403"/>
         <source>UserID</source>
         <translation>用户 ID</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="403"/>
+        <location filename="../tsp_service_dlg.ui" line="410"/>
         <source>Passwd</source>
         <translation>密码</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="470"/>
+        <location filename="../tsp_service_dlg.ui" line="477"/>
         <source>TLS</source>
         <translation>TLS</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="129"/>
+        <location filename="../tsp_service_dlg.ui" line="136"/>
         <source>Port</source>
         <translation>端口</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="237"/>
+        <location filename="../tsp_service_dlg.ui" line="244"/>
         <source>TSP</source>
         <translation>时间戳</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="158"/>
+        <location filename="../tsp_service_dlg.ui" line="165"/>
         <source>TSP Server Certificate and Private Key</source>
         <translation>TSP 服务器证书及私钥</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="184"/>
-        <location filename="../tsp_service_dlg.ui" line="548"/>
+        <location filename="../tsp_service_dlg.ui" line="191"/>
+        <location filename="../tsp_service_dlg.ui" line="555"/>
         <source>Select</source>
         <translation>选择</translation>
     </message>
@@ -9350,23 +9419,23 @@
         <translation type="vanished">名称</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="278"/>
-        <location filename="../tsp_service_dlg.ui" line="555"/>
+        <location filename="../tsp_service_dlg.ui" line="285"/>
+        <location filename="../tsp_service_dlg.ui" line="562"/>
         <source>View</source>
         <translation>查看</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="435"/>
+        <location filename="../tsp_service_dlg.ui" line="442"/>
         <source>TLS Server Certificate and Private Key</source>
         <translation>TSP 服务器证书及私钥</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="670"/>
+        <location filename="../tsp_service_dlg.ui" line="677"/>
         <source>Close</source>
         <translation>关闭</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="677"/>
+        <location filename="../tsp_service_dlg.ui" line="684"/>
         <source>Log Clear</source>
         <translation>清除日志</translation>
     </message>
@@ -9416,22 +9485,22 @@
         <translation>TLS 不支持 PKCS#11</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.cpp" line="230"/>
+        <location filename="../tsp_service_dlg.cpp" line="231"/>
         <source>Failed to configure TLS certificate and private key.</source>
         <translation>设置 TLS 证书和私钥失败</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.cpp" line="240"/>
+        <location filename="../tsp_service_dlg.cpp" line="243"/>
         <source>failed to start server: %1</source>
         <translation>启动服务器失败: %1</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.cpp" line="299"/>
+        <location filename="../tsp_service_dlg.cpp" line="302"/>
         <source>Select CA certificate</source>
         <translation>请选择 CA 证书</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.cpp" line="350"/>
+        <location filename="../tsp_service_dlg.cpp" line="353"/>
         <source>Select TLS Server certificate</source>
         <translation>请选择 TLS 服务器证书</translation>
     </message>

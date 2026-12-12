@@ -172,7 +172,7 @@
     </message>
     <message>
         <location filename="../acme_service_dlg.cpp" line="228"/>
-        <location filename="../acme_service_dlg.cpp" line="452"/>
+        <location filename="../acme_service_dlg.cpp" line="454"/>
         <source>Select a profile</source>
         <translation>プロファイルを選択してください</translation>
     </message>
@@ -202,22 +202,22 @@
         <translation>TLSはPKCS#11をサポートしていません</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.cpp" line="348"/>
+        <location filename="../acme_service_dlg.cpp" line="350"/>
         <source>failed to start server: %1</source>
         <translation>サーバーの起動に失敗しました: %1</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.cpp" line="399"/>
+        <location filename="../acme_service_dlg.cpp" line="401"/>
         <source>Select CA certificate</source>
         <translation>CA証明書を選択してください</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.cpp" line="466"/>
+        <location filename="../acme_service_dlg.cpp" line="468"/>
         <source>No profile selected</source>
         <translation>選択されたプロファイルがありません</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.cpp" line="492"/>
+        <location filename="../acme_service_dlg.cpp" line="494"/>
         <source>Select TLS Server certificate</source>
         <translation>TLSサーバー証明書を選択してください</translation>
     </message>
@@ -227,6 +227,11 @@
     <message>
         <source>Information</source>
         <translation type="vanished">情報</translation>
+    </message>
+    <message>
+        <location filename="../about_dlg.ui" line="14"/>
+        <source>About CertStudio</source>
+        <translation>CertStudio について</translation>
     </message>
     <message>
         <location filename="../about_dlg.ui" line="78"/>
@@ -287,9 +292,8 @@
         <translation>閉じる</translation>
     </message>
     <message>
-        <location filename="../about_dlg.ui" line="14"/>
         <source>About CertMan</source>
-        <translation>CertManについて</translation>
+        <translation type="vanished">CertManについて</translation>
     </message>
 </context>
 <context>
@@ -662,18 +666,18 @@
         <translation>サーバーの起動に失敗しました: %1</translation>
     </message>
     <message>
-        <location filename="../ca_service_dlg.cpp" line="267"/>
+        <location filename="../ca_service_dlg.cpp" line="269"/>
         <source>Select CA certificate</source>
         <translation>CA証明書を選択してください</translation>
     </message>
     <message>
-        <location filename="../ca_service_dlg.cpp" line="358"/>
+        <location filename="../ca_service_dlg.cpp" line="360"/>
         <source>Select TLS Server certificate</source>
         <translation>TLSサーバー証明書を選択してください</translation>
     </message>
     <message>
         <location filename="../ca_service_dlg.cpp" line="150"/>
-        <location filename="../ca_service_dlg.cpp" line="318"/>
+        <location filename="../ca_service_dlg.cpp" line="320"/>
         <source>Select a profile</source>
         <translation>プロファイルを選択してください</translation>
     </message>
@@ -683,7 +687,7 @@
         <translation>サーバーは既に起動しています</translation>
     </message>
     <message>
-        <location filename="../ca_service_dlg.cpp" line="332"/>
+        <location filename="../ca_service_dlg.cpp" line="334"/>
         <source>No profile selected</source>
         <translation>選択されたプロファイルがありません</translation>
     </message>
@@ -1647,7 +1651,7 @@
         <location filename="../export_dlg.cpp" line="723"/>
         <location filename="../export_dlg.cpp" line="796"/>
         <source>PKCS8 Info exported successfully</source>
-        <translation></translation>
+        <translation>PKCS8情報のエクスポートに成功しました</translation>
     </message>
     <message>
         <source>Unlicense version support only RSA algorithm: %1</source>
@@ -2011,6 +2015,11 @@
         <translation>ライセンス情報</translation>
     </message>
     <message>
+        <location filename="../lcn_info_dlg.ui" line="37"/>
+        <source>CertStudio License Information</source>
+        <translation>CertStudio ライセンス情報</translation>
+    </message>
+    <message>
         <location filename="../lcn_info_dlg.ui" line="102"/>
         <source>Current License</source>
         <translation>現在のライセンス</translation>
@@ -2020,9 +2029,8 @@
         <translation type="vanished">発行日</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.ui" line="37"/>
         <source>CertMan License Information</source>
-        <translation>CertMan ライセンス情報</translation>
+        <translation type="vanished">CertMan ライセンス情報</translation>
     </message>
     <message>
         <location filename="../lcn_info_dlg.ui" line="221"/>
@@ -2046,9 +2054,13 @@
         <translation>CertMan</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.ui" line="329"/>
         <source>Do stop showing this message for the time being</source>
-        <translation>しばらくこのメッセージを表示しない</translation>
+        <translation type="vanished">しばらくこのメッセージを表示しない</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.ui" line="329"/>
+        <source>Don&apos;t show this message again for now</source>
+        <translation>当面このメッセージを表示しない</translation>
     </message>
     <message>
         <location filename="../lcn_info_dlg.ui" line="347"/>
@@ -2114,9 +2126,8 @@
         <translation>発行日</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="115"/>
         <source>The CertMan is licensed version</source>
-        <translation>CertManはライセンス版です</translation>
+        <translation type="vanished">CertManはライセンス版です</translation>
     </message>
     <message>
         <source>The CertMan is unlicensed version.<byte value="xd"/>
@@ -2124,9 +2135,8 @@
         <translation type="vanished">CertManはライセンスのないバージョンです</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="120"/>
         <source>The CertMan is unlicensed version</source>
-        <translation>CertManはライセンスのないバージョンです</translation>
+        <translation type="vanished">CertManはライセンスのないバージョンです</translation>
     </message>
     <message>
         <location filename="../lcn_info_dlg.cpp" line="129"/>
@@ -2152,6 +2162,16 @@
     <message>
         <source>Please enter a email</source>
         <translation type="vanished">メールアドレスを入力してください</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="115"/>
+        <source>This is a licensed version of CertStudio</source>
+        <translation>これはライセンス版の CertStudio です</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="120"/>
+        <source>This is an unlicensed version of CertStudio</source>
+        <translation>これはライセンスのない CertStudio です</translation>
     </message>
     <message>
         <location filename="../lcn_info_dlg.cpp" line="551"/>
@@ -2919,6 +2939,11 @@
         <translation>証明書失効(&amp;k)</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="341"/>
+        <source>Quit CertStudio</source>
+        <translation>CertStudio を終了</translation>
+    </message>
+    <message>
         <location filename="../mainwindow.cpp" line="398"/>
         <source>&amp;Make Cert Profile</source>
         <translation>証明書プロファイル作成(&amp;M)</translation>
@@ -3035,9 +3060,8 @@
         <translation>マニュアル</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="685"/>
         <source>CertMan manual</source>
-        <translation>CertManマニュアル</translation>
+        <translation type="vanished">CertManマニュアル</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="851"/>
@@ -3054,9 +3078,8 @@
         <translation>データベースを開けませんでした: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1017"/>
         <source>The database(%1) was created successfully</source>
-        <translation>データ(%1)の作成に成功しました</translation>
+        <translation type="vanished">データ(%1)の作成に成功しました</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1515"/>
@@ -3090,6 +3113,11 @@
         <translation>CA証明書がありません。</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="1852"/>
+        <source>Do you want to remove it?</source>
+        <translation>削除しますか?</translation>
+    </message>
+    <message>
         <location filename="../mainwindow.cpp" line="1881"/>
         <source>Private key for HSM is not visible [%1]</source>
         <translation>HSM用の秘密鍵は表示できません [%1]</translation>
@@ -3108,6 +3136,16 @@
         <location filename="../mainwindow.cpp" line="2045"/>
         <source>Private key for KMS is unreadable [%1]</source>
         <translation>KMS用の秘密鍵は読み込めません [%1]</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="2530"/>
+        <source>No item selected</source>
+        <translation>選択されたアイテムがありません</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="2742"/>
+        <source>KeyNum(%1) is already used by a request or certificate</source>
+        <translation>KeyNum(%1) は既に要求または証明書で使用されています</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="3092"/>
@@ -3434,20 +3472,16 @@
         <translation type="vanished">データベースを開く必要があります</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="341"/>
         <source>Quit CertMan</source>
-        <translation>CertManを終了</translation>
+        <translation type="vanished">CertManを終了</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="700"/>
         <source>&amp;About CertMan</source>
-        <translation>CertManについて(&amp;A)</translation>
+        <translation type="vanished">CertManについて(&amp;A)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="705"/>
-        <location filename="../mainwindow2.cpp" line="364"/>
         <source>About CertMan</source>
-        <translation>CertManについて</translation>
+        <translation type="vanished">CertManについて</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1600"/>
@@ -3528,9 +3562,8 @@
         <translation>データベースを開けませんでした</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1070"/>
         <source>The CertMan is open</source>
-        <translation>CertManが開かれました</translation>
+        <translation type="vanished">CertManが開かれました</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1240"/>
@@ -4043,9 +4076,8 @@
         <translation>この証明書には発行した証明書またはCRLがあります。</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2742"/>
         <source>KeyNum(%1) is already used in a request or certificate</source>
-        <translation>鍵番号(%1)はリクエストまたは証明書で既に使用されています。</translation>
+        <translation type="vanished">鍵番号(%1)はリクエストまたは証明書で既に使用されています。</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="850"/>
@@ -4073,6 +4105,22 @@
         <translation>CSRインポート</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="685"/>
+        <source>CertStudio manual</source>
+        <translation>CertStudio マニュアル</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="700"/>
+        <source>&amp;About CertStudio</source>
+        <translation>CertStudio について(&amp;A)</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="705"/>
+        <location filename="../mainwindow2.cpp" line="364"/>
+        <source>About CertStudio</source>
+        <translation>CertStudio について</translation>
+    </message>
+    <message>
         <location filename="../mainwindow.cpp" line="863"/>
         <source>View CSR</source>
         <translation>CSR表示</translation>
@@ -4081,6 +4129,21 @@
         <location filename="../mainwindow.cpp" line="903"/>
         <source>Modify User</source>
         <translation>ユーザー編集</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="1017"/>
+        <source>Database(%1) created successfully</source>
+        <translation>データベース(%1)の作成に成功しました</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="1070"/>
+        <source>The CertStudio is open</source>
+        <translation>CertStudio が開いています</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="1244"/>
+        <source>Do you want to close the database?</source>
+        <translation>データベースを閉じますか?</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2587"/>
@@ -4177,9 +4240,8 @@
         <translation>データベースが終了しました。</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1852"/>
         <source>Are you sure you want to remove it?</source>
-        <translation>本当に削除しますか?</translation>
+        <translation type="vanished">本当に削除しますか?</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2262"/>
@@ -4232,9 +4294,8 @@
         <translation type="vanished">証明書を選択してください</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2530"/>
         <source>No item is selected</source>
-        <translation>アイテムが選択されていません</translation>
+        <translation type="vanished">アイテムが選択されていません</translation>
     </message>
     <message>
         <source>Invalid data type</source>
@@ -4257,9 +4318,8 @@
         <translation>今回の更新</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1244"/>
         <source>Are you sure you want to close the database?</source>
-        <translation>本当にデータベースを閉じますか?</translation>
+        <translation type="vanished">本当にデータベースを閉じますか?</translation>
     </message>
     <message>
         <source>Change PrivateKey Password</source>
@@ -6422,9 +6482,13 @@
 <context>
     <name>ManTreeModel</name>
     <message>
-        <location filename="../man_tree_model.cpp" line="66"/>
         <source>CertMan</source>
-        <translation>証明書管理者</translation>
+        <translation type="vanished">証明書管理者</translation>
+    </message>
+    <message>
+        <location filename="../man_tree_model.cpp" line="66"/>
+        <source>CertStudio</source>
+        <translation>CertStudio</translation>
     </message>
     <message>
         <location filename="../man_tree_model.cpp" line="70"/>
@@ -7044,17 +7108,17 @@
         <translation>サーバーの起動に失敗しました: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_service_dlg.cpp" line="274"/>
+        <location filename="../ocsp_service_dlg.cpp" line="276"/>
         <source>Select CA certificate</source>
         <translation>CA証明書を選択してください</translation>
     </message>
     <message>
-        <location filename="../ocsp_service_dlg.cpp" line="322"/>
+        <location filename="../ocsp_service_dlg.cpp" line="324"/>
         <source>Select OCSP server certificate</source>
         <translation>OCSPサーバー証明書を選択してください</translation>
     </message>
     <message>
-        <location filename="../ocsp_service_dlg.cpp" line="373"/>
+        <location filename="../ocsp_service_dlg.cpp" line="375"/>
         <source>Select TLS Server certificate</source>
         <translation>TLSサーバー証明書を選択してください</translation>
     </message>
@@ -8032,12 +8096,12 @@
     <message>
         <location filename="../commons.cpp" line="3600"/>
         <source>Key Files (*.key);;DER Files (*.der);;All Files(*.*)</source>
-        <translation></translation>
+        <translation>キーファイル (*.key);;DERファイル (*.der);;すべてのファイル (*.*)</translation>
     </message>
     <message>
         <location filename="../commons.cpp" line="3602"/>
         <source>Cert Files (*.crt);;DER Files (*.der);;All Files(*.*)</source>
-        <translation></translation>
+        <translation>証明書ファイル (*.crt);;DERファイル (*.der);;すべてのファイル (*.*)</translation>
     </message>
     <message>
         <location filename="../commons.cpp" line="3605"/>
@@ -8071,7 +8135,7 @@
     <message>
         <location filename="../mainwindow.cpp" line="980"/>
         <source>DB Files (*.db *db3 *.xdb);;All Files(*.*)</source>
-        <translation></translation>
+        <translation>DBファイル (*.db *db3 *.xdb);;すべてのファイル (*.*)</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="29"/>
@@ -8429,12 +8493,12 @@
     </message>
     <message>
         <location filename="../renew_cert_dlg.cpp" line="239"/>
-        <source>The time(%1) cannot be earlier than the issuer's validity start(%2).</source>
+        <source>The time(%1) cannot be earlier than the issuer&apos;s validity start(%2).</source>
         <translation>開始時刻(%1)は発行者の時刻(%2)より前にできません。</translation>
     </message>
     <message>
         <location filename="../renew_cert_dlg.cpp" line="260"/>
-        <source>The time(%1) cannot be later than the issuer's validity end(%2).</source>
+        <source>The time(%1) cannot be later than the issuer&apos;s validity end(%2).</source>
         <translation>終了時刻(%1)は発行者の時刻(%2)より後にできません。</translation>
     </message>
     <message>
@@ -8804,7 +8868,7 @@
     <message>
         <location filename="../settings_dlg.ui" line="556"/>
         <source>KMIP</source>
-        <translation></translation>
+        <translation>KMIP</translation>
     </message>
     <message>
         <location filename="../settings_dlg.ui" line="562"/>
@@ -8910,7 +8974,7 @@
     <message>
         <location filename="../settings_dlg.ui" line="927"/>
         <source>CMP</source>
-        <translation></translation>
+        <translation>CMP</translation>
     </message>
     <message>
         <location filename="../settings_dlg.ui" line="946"/>
@@ -8945,7 +9009,7 @@
     <message>
         <location filename="../settings_dlg.ui" line="1047"/>
         <source>REG</source>
-        <translation></translation>
+        <translation>REG</translation>
     </message>
     <message>
         <location filename="../settings_dlg.ui" line="1066"/>
@@ -8955,7 +9019,7 @@
     <message>
         <location filename="../settings_dlg.ui" line="1138"/>
         <source>TSP</source>
-        <translation></translation>
+        <translation>TSP</translation>
     </message>
     <message>
         <location filename="../settings_dlg.ui" line="1157"/>
@@ -8975,7 +9039,7 @@
     <message>
         <location filename="../settings_dlg.ui" line="1241"/>
         <source>SCEP</source>
-        <translation></translation>
+        <translation>SCEP</translation>
     </message>
     <message>
         <location filename="../settings_dlg.ui" line="1260"/>
@@ -9164,17 +9228,17 @@
     <message>
         <location filename="../statistics_form.ui" line="29"/>
         <source>Animation:</source>
-        <translation></translation>
+        <translation>アニメーション:</translation>
     </message>
     <message>
         <location filename="../statistics_form.ui" line="39"/>
         <source>Legend:</source>
-        <translation></translation>
+        <translation>凡例:</translation>
     </message>
     <message>
         <location filename="../statistics_form.ui" line="49"/>
         <source>Anti-aliasing</source>
-        <translation></translation>
+        <translation>アンチエイリアス</translation>
     </message>
 </context>
 <context>
@@ -9295,53 +9359,58 @@
         <translation>停止</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="136"/>
+        <location filename="../tsp_service_dlg.ui" line="113"/>
         <source>Need Nonce</source>
         <translation>Nonce必須</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="292"/>
+        <location filename="../tsp_service_dlg.ui" line="143"/>
+        <source>PKCS#7</source>
+        <translation>PKCS#7</translation>
+    </message>
+    <message>
+        <location filename="../tsp_service_dlg.ui" line="299"/>
         <source>PIN</source>
         <translation>PIN</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="364"/>
+        <location filename="../tsp_service_dlg.ui" line="371"/>
         <source>Authorization</source>
         <translation>認証</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="396"/>
+        <location filename="../tsp_service_dlg.ui" line="403"/>
         <source>UserID</source>
         <translation>ユーザーID</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="403"/>
+        <location filename="../tsp_service_dlg.ui" line="410"/>
         <source>Passwd</source>
         <translation>パスワード</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="470"/>
+        <location filename="../tsp_service_dlg.ui" line="477"/>
         <source>TLS</source>
         <translation>TLS</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="129"/>
+        <location filename="../tsp_service_dlg.ui" line="136"/>
         <source>Port</source>
         <translation>ポート</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="237"/>
+        <location filename="../tsp_service_dlg.ui" line="244"/>
         <source>TSP</source>
         <translation>タイムスタンプ</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="158"/>
+        <location filename="../tsp_service_dlg.ui" line="165"/>
         <source>TSP Server Certificate and Private Key</source>
         <translation>TSPサーバー証明書と秘密鍵</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="184"/>
-        <location filename="../tsp_service_dlg.ui" line="548"/>
+        <location filename="../tsp_service_dlg.ui" line="191"/>
+        <location filename="../tsp_service_dlg.ui" line="555"/>
         <source>Select</source>
         <translation>選択</translation>
     </message>
@@ -9350,23 +9419,23 @@
         <translation type="vanished">名前</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="278"/>
-        <location filename="../tsp_service_dlg.ui" line="555"/>
+        <location filename="../tsp_service_dlg.ui" line="285"/>
+        <location filename="../tsp_service_dlg.ui" line="562"/>
         <source>View</source>
         <translation>表示</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="435"/>
+        <location filename="../tsp_service_dlg.ui" line="442"/>
         <source>TLS Server Certificate and Private Key</source>
         <translation>TSPサーバー証明書と秘密鍵</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="670"/>
+        <location filename="../tsp_service_dlg.ui" line="677"/>
         <source>Close</source>
         <translation>閉じる</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="677"/>
+        <location filename="../tsp_service_dlg.ui" line="684"/>
         <source>Log Clear</source>
         <translation>ログクリア</translation>
     </message>
@@ -9416,22 +9485,22 @@
         <translation>TLSはPKCS#11をサポートしていません</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.cpp" line="230"/>
+        <location filename="../tsp_service_dlg.cpp" line="231"/>
         <source>Failed to configure TLS certificate and private key.</source>
         <translation>TLS証明書と秘密鍵の設定に失敗しました</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.cpp" line="240"/>
+        <location filename="../tsp_service_dlg.cpp" line="243"/>
         <source>failed to start server: %1</source>
         <translation>サーバーの起動に失敗しました: %1</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.cpp" line="299"/>
+        <location filename="../tsp_service_dlg.cpp" line="302"/>
         <source>Select CA certificate</source>
         <translation>CA証明書を選択してください</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.cpp" line="350"/>
+        <location filename="../tsp_service_dlg.cpp" line="353"/>
         <source>Select TLS Server certificate</source>
         <translation>TLSサーバー証明書を選択してください</translation>
     </message>

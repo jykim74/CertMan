@@ -172,7 +172,7 @@
     </message>
     <message>
         <location filename="../acme_service_dlg.cpp" line="228"/>
-        <location filename="../acme_service_dlg.cpp" line="452"/>
+        <location filename="../acme_service_dlg.cpp" line="454"/>
         <source>Select a profile</source>
         <translation>프로파일을 선택하세요</translation>
     </message>
@@ -202,22 +202,22 @@
         <translation>TLS는 PKCS#11을 지원 하지 않습니다</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.cpp" line="348"/>
+        <location filename="../acme_service_dlg.cpp" line="350"/>
         <source>failed to start server: %1</source>
         <translation>서버 시작에 실패하였습니다: %1</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.cpp" line="399"/>
+        <location filename="../acme_service_dlg.cpp" line="401"/>
         <source>Select CA certificate</source>
         <translation>CA 인증서를 선택하세요</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.cpp" line="466"/>
+        <location filename="../acme_service_dlg.cpp" line="468"/>
         <source>No profile selected</source>
         <translation>선택된 프로파일이 없습니다</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.cpp" line="492"/>
+        <location filename="../acme_service_dlg.cpp" line="494"/>
         <source>Select TLS Server certificate</source>
         <translation>TLS 서버 인증서를 선택하세요</translation>
     </message>
@@ -231,6 +231,11 @@
     <message>
         <source>Information</source>
         <translation type="vanished">정보</translation>
+    </message>
+    <message>
+        <location filename="../about_dlg.ui" line="14"/>
+        <source>About CertStudio</source>
+        <translation>CertStudio 에 대해서</translation>
     </message>
     <message>
         <location filename="../about_dlg.ui" line="78"/>
@@ -335,9 +340,8 @@
         <translation>닫기</translation>
     </message>
     <message>
-        <location filename="../about_dlg.ui" line="14"/>
         <source>About CertMan</source>
-        <translation>CertMan에 대해</translation>
+        <translation type="vanished">CertMan에 대해</translation>
     </message>
     <message>
         <source>About %1 [Ver %2]</source>
@@ -738,18 +742,18 @@
         <translation>서버 시작에 실패하였습니다: %1</translation>
     </message>
     <message>
-        <location filename="../ca_service_dlg.cpp" line="267"/>
+        <location filename="../ca_service_dlg.cpp" line="269"/>
         <source>Select CA certificate</source>
         <translation>CA 인증서를 선택하세요</translation>
     </message>
     <message>
-        <location filename="../ca_service_dlg.cpp" line="358"/>
+        <location filename="../ca_service_dlg.cpp" line="360"/>
         <source>Select TLS Server certificate</source>
         <translation>TLS 서버 인증서를 선택하세요</translation>
     </message>
     <message>
         <location filename="../ca_service_dlg.cpp" line="150"/>
-        <location filename="../ca_service_dlg.cpp" line="318"/>
+        <location filename="../ca_service_dlg.cpp" line="320"/>
         <source>Select a profile</source>
         <translation>프로파일을 선택하세요</translation>
     </message>
@@ -759,7 +763,7 @@
         <translation>서버가 이미 시작 되었습니다</translation>
     </message>
     <message>
-        <location filename="../ca_service_dlg.cpp" line="332"/>
+        <location filename="../ca_service_dlg.cpp" line="334"/>
         <source>No profile selected</source>
         <translation>선택된 프로파일이 없습니다</translation>
     </message>
@@ -1831,7 +1835,7 @@
         <location filename="../export_dlg.cpp" line="723"/>
         <location filename="../export_dlg.cpp" line="796"/>
         <source>PKCS8 Info exported successfully</source>
-        <translation></translation>
+        <translation>PKCS8 정보 내보내기 성공하였습니다</translation>
     </message>
     <message>
         <source>Unlicense version support only RSA algorithm: %1</source>
@@ -2315,6 +2319,11 @@
         <translation>라이센스 정보</translation>
     </message>
     <message>
+        <location filename="../lcn_info_dlg.ui" line="37"/>
+        <source>CertStudio License Information</source>
+        <translation>CertStudio 라이선스 정보</translation>
+    </message>
+    <message>
         <location filename="../lcn_info_dlg.ui" line="102"/>
         <source>Current License</source>
         <translation>현재 라이선스</translation>
@@ -2324,9 +2333,8 @@
         <translation type="vanished">발급 일자</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.ui" line="37"/>
         <source>CertMan License Information</source>
-        <translation>CertMan 라이선스 정보</translation>
+        <translation type="vanished">CertMan 라이선스 정보</translation>
     </message>
     <message>
         <location filename="../lcn_info_dlg.ui" line="221"/>
@@ -2350,9 +2358,13 @@
         <translation>CertMan</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.ui" line="329"/>
         <source>Do stop showing this message for the time being</source>
-        <translation>당분간 이 메세지를 나타내지 않음</translation>
+        <translation type="vanished">당분간 이 메세지를 나타내지 않음</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.ui" line="329"/>
+        <source>Don&apos;t show this message again for now</source>
+        <translation>당분간 이 메시지를 다시 표시하지 않음</translation>
     </message>
     <message>
         <location filename="../lcn_info_dlg.ui" line="347"/>
@@ -2451,9 +2463,8 @@
         <translation type="vanished">라이선스가 발급 되지 못했습니다</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="115"/>
         <source>The CertMan is licensed version</source>
-        <translation>CertMan 은 라이센스 버전입니다</translation>
+        <translation type="vanished">CertMan 은 라이센스 버전입니다</translation>
     </message>
     <message>
         <source>The CertMan is unlicensed version.<byte value="xd"/>
@@ -2469,9 +2480,8 @@
         <translation type="vanished">라이센스가 유효 하지 않은 라이센스입니다</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="120"/>
         <source>The CertMan is unlicensed version</source>
-        <translation>CertMan은 라이센스가 없는 버전입니다</translation>
+        <translation type="vanished">CertMan은 라이센스가 없는 버전입니다</translation>
     </message>
     <message>
         <location filename="../lcn_info_dlg.cpp" line="129"/>
@@ -2497,6 +2507,16 @@
     <message>
         <source>Please enter a email</source>
         <translation type="vanished">이메일을 입력하세요</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="115"/>
+        <source>This is a licensed version of CertStudio</source>
+        <translation>라이선스가 있는 CertStudio 버전입니다</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="120"/>
+        <source>This is an unlicensed version of CertStudio</source>
+        <translation>라이선스가 없는 CertStudio 버전입니다</translation>
     </message>
     <message>
         <location filename="../lcn_info_dlg.cpp" line="551"/>
@@ -3580,6 +3600,11 @@
         <translation>인증서 폐기(&amp;k)</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="341"/>
+        <source>Quit CertStudio</source>
+        <translation>CertStudio 끝내기</translation>
+    </message>
+    <message>
         <location filename="../mainwindow.cpp" line="398"/>
         <source>&amp;Make Cert Profile</source>
         <translation>인증서 프로파일 만들기(&amp;M)</translation>
@@ -3696,9 +3721,8 @@
         <translation>메뉴얼</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="685"/>
         <source>CertMan manual</source>
-        <translation>CertMan 메뉴얼</translation>
+        <translation type="vanished">CertMan 메뉴얼</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="851"/>
@@ -3715,9 +3739,8 @@
         <translation>데이타 베이스 열기 실패: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1017"/>
         <source>The database(%1) was created successfully</source>
-        <translation>데이타(%1) 생성에 성공하였습니다</translation>
+        <translation type="vanished">데이타(%1) 생성에 성공하였습니다</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1515"/>
@@ -4123,24 +4146,20 @@
         <translation type="vanished">데이타 베이스를 열어야 합니다</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="341"/>
         <source>Quit CertMan</source>
-        <translation>CertMan 끝내기</translation>
+        <translation type="vanished">CertMan 끝내기</translation>
     </message>
     <message>
         <source>Settings CertMan</source>
         <translation type="vanished">CertMan 설정</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="700"/>
         <source>&amp;About CertMan</source>
-        <translation>CertMan에 대해(&amp;A)</translation>
+        <translation type="vanished">CertMan에 대해(&amp;A)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="705"/>
-        <location filename="../mainwindow2.cpp" line="364"/>
         <source>About CertMan</source>
-        <translation>CertMan에 대해</translation>
+        <translation type="vanished">CertMan에 대해</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1600"/>
@@ -4241,9 +4260,8 @@
         <translation>데이타 베이스 열기 실패</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1070"/>
         <source>The CertMan is open</source>
-        <translation>CertMan이 열렸습니다</translation>
+        <translation type="vanished">CertMan이 열렸습니다</translation>
     </message>
     <message>
         <source>failed to open database[%1]</source>
@@ -4884,9 +4902,8 @@
         <translation>해당 인증서는 발급한 인증서 또는 CRL이 있습니다.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2742"/>
         <source>KeyNum(%1) is already used in a request or certificate</source>
-        <translation>키 번호(%1) 은 요청서 또는 인증서에서 이미 사용 되고 있습니다.</translation>
+        <translation type="vanished">키 번호(%1) 은 요청서 또는 인증서에서 이미 사용 되고 있습니다.</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="850"/>
@@ -4926,6 +4943,22 @@
         <translation>CSR 가져오기</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="685"/>
+        <source>CertStudio manual</source>
+        <translation>CertStudio 메뉴얼</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="700"/>
+        <source>&amp;About CertStudio</source>
+        <translation>CertStudio 에 대해서(&amp;A)</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="705"/>
+        <location filename="../mainwindow2.cpp" line="364"/>
+        <source>About CertStudio</source>
+        <translation>CertStudio 에 대해서</translation>
+    </message>
+    <message>
         <location filename="../mainwindow.cpp" line="863"/>
         <source>View CSR</source>
         <translation>CSR 보기</translation>
@@ -4934,6 +4967,31 @@
         <location filename="../mainwindow.cpp" line="903"/>
         <source>Modify User</source>
         <translation>사용자 편집</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="1017"/>
+        <source>Database(%1) created successfully</source>
+        <translation>데이타베이스(%1) 생성 성공하였습니다</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="1070"/>
+        <source>The CertStudio is open</source>
+        <translation>CertStudio 가 열려 있습니다</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="1244"/>
+        <source>Do you want to close the database?</source>
+        <translation>데이타베이스를 닫겠습니까?</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="1852"/>
+        <source>Do you want to remove it?</source>
+        <translation>제거 하겠습니까?</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="2530"/>
+        <source>No item selected</source>
+        <translation>선택된 아이템이 없습니다</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2587"/>
@@ -4959,6 +5017,11 @@
         <location filename="../mainwindow.cpp" line="2727"/>
         <source>Are you sure you want to delete this key pair?</source>
         <translation>이 키 쌍을 삭제 하시겠습니까?</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="2742"/>
+        <source>KeyNum(%1) is already used by a request or certificate</source>
+        <translation>KeyNum(%1) 은 이미 요청 또는 인증서에서 사용 중입니다</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2761"/>
@@ -5034,9 +5097,8 @@
         <translation>데이타베이스가 종료되었습니다.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1852"/>
         <source>Are you sure you want to remove it?</source>
-        <translation>정말로 제거 하겠습니까?</translation>
+        <translation type="vanished">정말로 제거 하겠습니까?</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2262"/>
@@ -5097,9 +5159,8 @@
         <translation type="vanished">인증서를 선택하세요</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2530"/>
         <source>No item is selected</source>
-        <translation>아이템이 선택 되지 않았습니다</translation>
+        <translation type="vanished">아이템이 선택 되지 않았습니다</translation>
     </message>
     <message>
         <source>Invalid data type</source>
@@ -5126,9 +5187,8 @@
         <translation>이번 업데이트</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1244"/>
         <source>Are you sure you want to close the database?</source>
-        <translation>정말 데이타베이스를 닫겠습니까?</translation>
+        <translation type="vanished">정말 데이타베이스를 닫겠습니까?</translation>
     </message>
     <message>
         <source>&amp;GetURI</source>
@@ -7743,9 +7803,13 @@
 <context>
     <name>ManTreeModel</name>
     <message>
-        <location filename="../man_tree_model.cpp" line="66"/>
         <source>CertMan</source>
-        <translation>인증서 관리자</translation>
+        <translation type="vanished">인증서 관리자</translation>
+    </message>
+    <message>
+        <location filename="../man_tree_model.cpp" line="66"/>
+        <source>CertStudio</source>
+        <translation>CertStudio</translation>
     </message>
     <message>
         <location filename="../man_tree_model.cpp" line="70"/>
@@ -8417,17 +8481,17 @@
         <translation>서버 시작에 실패하였습니다: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_service_dlg.cpp" line="274"/>
+        <location filename="../ocsp_service_dlg.cpp" line="276"/>
         <source>Select CA certificate</source>
         <translation>CA 인증서를 선택하세요</translation>
     </message>
     <message>
-        <location filename="../ocsp_service_dlg.cpp" line="322"/>
+        <location filename="../ocsp_service_dlg.cpp" line="324"/>
         <source>Select OCSP server certificate</source>
         <translation>OCSP 서버 인증서를 선택하세요</translation>
     </message>
     <message>
-        <location filename="../ocsp_service_dlg.cpp" line="373"/>
+        <location filename="../ocsp_service_dlg.cpp" line="375"/>
         <source>Select TLS Server certificate</source>
         <translation>TLS 서버 인증서를 선택하세요</translation>
     </message>
@@ -9461,12 +9525,12 @@
     <message>
         <location filename="../commons.cpp" line="3600"/>
         <source>Key Files (*.key);;DER Files (*.der);;All Files(*.*)</source>
-        <translation></translation>
+        <translation>키 파일들 (*.key);;DER 파일들 (*.der);;모든 파일들 (*.*)</translation>
     </message>
     <message>
         <location filename="../commons.cpp" line="3602"/>
         <source>Cert Files (*.crt);;DER Files (*.der);;All Files(*.*)</source>
-        <translation></translation>
+        <translation>인증서 파일들 (*.crt);;DER 파일들 (*.der);;모든 파일들 (*.*)</translation>
     </message>
     <message>
         <location filename="../commons.cpp" line="3605"/>
@@ -9512,7 +9576,7 @@
     <message>
         <location filename="../mainwindow.cpp" line="980"/>
         <source>DB Files (*.db *db3 *.xdb);;All Files(*.*)</source>
-        <translation></translation>
+        <translation>DB 파일들 (*.db *db3 *.xdb);;모든 파일들 (*.*)</translation>
     </message>
     <message>
         <source>DLL Files (*.dll);;SO Files (*.so);;All Files (*.*)</source>
@@ -9890,12 +9954,12 @@
     </message>
     <message>
         <location filename="../renew_cert_dlg.cpp" line="239"/>
-        <source>The time(%1) cannot be earlier than the issuer's validity start(%2).</source>
+        <source>The time(%1) cannot be earlier than the issuer&apos;s validity start(%2).</source>
         <translation>시작 시간(%1)은 발급자 시간(%2) 보다 빠를 수 없습니다.</translation>
     </message>
     <message>
         <location filename="../renew_cert_dlg.cpp" line="260"/>
-        <source>The time(%1) cannot be later than the issuer's validity end(%2).</source>
+        <source>The time(%1) cannot be later than the issuer&apos;s validity end(%2).</source>
         <translation>종료 시간(%1)은 발급자 시간(%2) 보다 늦을 수 없습니다.</translation>
     </message>
     <message>
@@ -10305,7 +10369,7 @@
     <message>
         <location filename="../settings_dlg.ui" line="556"/>
         <source>KMIP</source>
-        <translation></translation>
+        <translation>KMIP</translation>
     </message>
     <message>
         <source>Use KMIP</source>
@@ -10423,7 +10487,7 @@
     <message>
         <location filename="../settings_dlg.ui" line="927"/>
         <source>CMP</source>
-        <translation></translation>
+        <translation>CMP</translation>
     </message>
     <message>
         <source>Use CMP</source>
@@ -10462,7 +10526,7 @@
     <message>
         <location filename="../settings_dlg.ui" line="1047"/>
         <source>REG</source>
-        <translation></translation>
+        <translation>REG</translation>
     </message>
     <message>
         <source>Use REG</source>
@@ -10480,7 +10544,7 @@
     <message>
         <location filename="../settings_dlg.ui" line="1138"/>
         <source>TSP</source>
-        <translation></translation>
+        <translation>TSP</translation>
     </message>
     <message>
         <source>Use TSP</source>
@@ -10504,7 +10568,7 @@
     <message>
         <location filename="../settings_dlg.ui" line="1241"/>
         <source>SCEP</source>
-        <translation></translation>
+        <translation>SCEP</translation>
     </message>
     <message>
         <source>Use SCEP</source>
@@ -10721,17 +10785,17 @@
     <message>
         <location filename="../statistics_form.ui" line="29"/>
         <source>Animation:</source>
-        <translation></translation>
+        <translation>애니메이션:</translation>
     </message>
     <message>
         <location filename="../statistics_form.ui" line="39"/>
         <source>Legend:</source>
-        <translation></translation>
+        <translation>범례:</translation>
     </message>
     <message>
         <location filename="../statistics_form.ui" line="49"/>
         <source>Anti-aliasing</source>
-        <translation></translation>
+        <translation>안티앨리어싱</translation>
     </message>
 </context>
 <context>
@@ -10860,42 +10924,47 @@
         <translation>정지</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="136"/>
+        <location filename="../tsp_service_dlg.ui" line="113"/>
         <source>Need Nonce</source>
         <translation>논스 요구</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="292"/>
+        <location filename="../tsp_service_dlg.ui" line="143"/>
+        <source>PKCS#7</source>
+        <translation>PKCS#7</translation>
+    </message>
+    <message>
+        <location filename="../tsp_service_dlg.ui" line="299"/>
         <source>PIN</source>
         <translation>PIN</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="364"/>
+        <location filename="../tsp_service_dlg.ui" line="371"/>
         <source>Authorization</source>
         <translation>인증</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="396"/>
+        <location filename="../tsp_service_dlg.ui" line="403"/>
         <source>UserID</source>
         <translation>사용자 ID</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="403"/>
+        <location filename="../tsp_service_dlg.ui" line="410"/>
         <source>Passwd</source>
         <translation>암호</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="470"/>
+        <location filename="../tsp_service_dlg.ui" line="477"/>
         <source>TLS</source>
         <translation>TLS</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="129"/>
+        <location filename="../tsp_service_dlg.ui" line="136"/>
         <source>Port</source>
         <translation>포트</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="237"/>
+        <location filename="../tsp_service_dlg.ui" line="244"/>
         <source>TSP</source>
         <translation>타임스탬프</translation>
     </message>
@@ -10904,13 +10973,13 @@
         <translation type="vanished">SSL 포트</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="158"/>
+        <location filename="../tsp_service_dlg.ui" line="165"/>
         <source>TSP Server Certificate and Private Key</source>
         <translation>TSP 서버 인증서 및 개인키</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="184"/>
-        <location filename="../tsp_service_dlg.ui" line="548"/>
+        <location filename="../tsp_service_dlg.ui" line="191"/>
+        <location filename="../tsp_service_dlg.ui" line="555"/>
         <source>Select</source>
         <translation>선택</translation>
     </message>
@@ -10919,23 +10988,23 @@
         <translation type="vanished">이름</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="278"/>
-        <location filename="../tsp_service_dlg.ui" line="555"/>
+        <location filename="../tsp_service_dlg.ui" line="285"/>
+        <location filename="../tsp_service_dlg.ui" line="562"/>
         <source>View</source>
         <translation>보기</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="435"/>
+        <location filename="../tsp_service_dlg.ui" line="442"/>
         <source>TLS Server Certificate and Private Key</source>
         <translation>TSP 서버 인증서 및 개인키</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="670"/>
+        <location filename="../tsp_service_dlg.ui" line="677"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.ui" line="677"/>
+        <location filename="../tsp_service_dlg.ui" line="684"/>
         <source>Log Clear</source>
         <translation>로그 지우기</translation>
     </message>
@@ -10985,22 +11054,22 @@
         <translation>TLS는 PKCS#11을 지원 하지 않습니다</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.cpp" line="230"/>
+        <location filename="../tsp_service_dlg.cpp" line="231"/>
         <source>Failed to configure TLS certificate and private key.</source>
         <translation>TLS 인증서와 개인키 설정에 실패 하였습니다</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.cpp" line="240"/>
+        <location filename="../tsp_service_dlg.cpp" line="243"/>
         <source>failed to start server: %1</source>
         <translation>서버 시작에 실패하였습니다: %1</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.cpp" line="299"/>
+        <location filename="../tsp_service_dlg.cpp" line="302"/>
         <source>Select CA certificate</source>
         <translation>CA 인증서를 선택하세요</translation>
     </message>
     <message>
-        <location filename="../tsp_service_dlg.cpp" line="350"/>
+        <location filename="../tsp_service_dlg.cpp" line="353"/>
         <source>Select TLS Server certificate</source>
         <translation>TLS 서버 인증서를 선택하세요</translation>
     </message>
