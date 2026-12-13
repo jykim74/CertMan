@@ -60,6 +60,6 @@ void ManTrayIcon::refreshTrayIcon()
 {
     if( !ServerStatusService::instance()->allServersConnected() )
     {
-        showMessage( "CertStudio", tr("Connection fails to some servers"), QSystemTrayIcon::Warning, 10000 );
+        showMessage( "CertStudio", tr("Failed to connect to some servers"), QSystemTrayIcon::Warning, 10000 );
     }
 }

@@ -271,7 +271,7 @@ void MakeCertDlg::accept()
     {
         if( mCSRFilePathText->text().length() <= 0 )
         {
-            manApplet->warningBox( tr( "Find a CSR file"), this );
+            manApplet->warningBox( tr( "Select a CSR file"), this );
             mCSRFilePathText->setFocus();
             return;
         }
@@ -392,7 +392,7 @@ void MakeCertDlg::accept()
 
         if( mUseCSRFileCheck->isChecked() )
         {
-            manApplet->warningBox(tr("You cannot create a Self-Sign certificate using CSR"), this );
+            manApplet->warningBox(tr("You cannot create a self-signed certificate from a CSR"), this );
             JS_BIN_reset( &binCSR );
             JS_PKI_resetReqInfo( &sReqInfo );
             JS_BIN_reset( &binCSR );
@@ -495,7 +495,7 @@ void MakeCertDlg::accept()
 
     if( nKeyType != sReqInfo.nKeyAlg )
     {
-        bool bVal = manApplet->yesOrNoBox( tr( "CSR KeyAlg[%1] and SignKey Alg[%2] are different. Continue?" )
+        bool bVal = manApplet->yesOrNoBox( tr( "The CSR key algorithm (%1) differs from the signing key algorithm (%2). Continue?" )
                                            .arg( JS_PKI_getKeyAlgName( sReqInfo.nKeyAlg ) )
                                            .arg( JS_PKI_getKeyAlgName( nKeyType )), this, false );
         if( bVal == false )
@@ -652,7 +652,7 @@ void MakeCertDlg::accept()
         ret = getP11Session( pP11CTX, nSlotID, strPIN );
         if( ret != 0 )
         {
-            manApplet->warningBox( tr( "Failed to fetch session: %1 ").arg( JERR(ret) ), this);
+            manApplet->warningBox( tr( "Failed to open a PKCS11 session: %1").arg( JERR(ret) ), this);
             ret = -1;
             goto end;
         }
@@ -742,19 +742,19 @@ void MakeCertDlg::accept()
     {
         if( bTSP == true )
         {
-            bool bVal = manApplet->yesOrNoBox( tr( "Would you like to designate it for the TSP server?" ), this, true );
+            bool bVal = manApplet->yesOrNoBox( tr( "Would you like to use this certificate for the TSP server?" ), this, true );
             if( bVal ) madeCertRec.setKind( JS_CERT_TYPE_TSP );
         }
 
         if( bOCSP == true )
         {
-            bool bVal = manApplet->yesOrNoBox( tr( "Would you like to designate it for the OCSP server?" ), this, true );
+            bool bVal = manApplet->yesOrNoBox( tr( "Would you like to use this certificate for the OCSP server?" ), this, true );
             if( bVal ) madeCertRec.setKind( JS_CERT_TYPE_OCSP );
         }
 
         if( bTLS == true )
         {
-            bool bVal = manApplet->yesOrNoBox( tr( "Would you like to designate it for the TLS server?" ), this, true );
+            bool bVal = manApplet->yesOrNoBox( tr( "Would you like to use this certificate for the TLS server?" ), this, true );
             if( bVal ) madeCertRec.setKind( JS_CERT_TYPE_TLS );
         }
     }
@@ -773,7 +773,7 @@ void MakeCertDlg::accept()
     ret = dbMgr->addCertRec( madeCertRec );
     if( ret != 0 )
     {
-        manApplet->warnLog( tr("Failed to save DB : %1").arg( JERR(ret) ), this );
+        manApplet->warnLog( tr("Failed to save to the database: %1").arg( JERR(ret) ), this );
         goto end;
     }
 

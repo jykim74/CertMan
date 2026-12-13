@@ -126,7 +126,7 @@ void ImportDlg::accept()
         ret = JS_BIN_fileReadBER( strPath.toLocal8Bit().toStdString().c_str(), &binSrc );
         if( ret <= 0 )
         {
-            manApplet->warningBox( tr( "failed to read : %1").arg( strPass ), this );
+            manApplet->warningBox( tr( "failed to read: %1").arg( strPass ), this );
             return;
         }
     }
@@ -186,7 +186,7 @@ void ImportDlg::accept()
     {
         if( mToKMSCheck->isChecked() )
         {
-            manApplet->warningBox( tr( "Key management server does not support importing CSR" ), this );
+            manApplet->warningBox( tr( "Key management server does not support importing CSRs" ), this );
             return;
         }
 
@@ -210,7 +210,7 @@ void ImportDlg::accept()
     {
         if( mToKMSCheck->isChecked() )
         {
-            manApplet->warningBox( tr( "Key management server does not support importing CRL" ), this );
+            manApplet->warningBox( tr( "Key management server does not support importing CRLs" ), this );
             JS_BIN_reset( &binSrc );
             return;
         }
@@ -260,7 +260,7 @@ void ImportDlg::initUI()
     connect( mValueTypeCombo, SIGNAL(currentIndexChanged(int)), this, SLOT(changeValue()));
     connect( mValueText, SIGNAL(textChanged()), this, SLOT(changeValue()));
 
-    mPathText->setPlaceholderText( tr( "Find a data file" ));
+    mPathText->setPlaceholderText( tr( "Select a data file" ));
     mUseFileCheck->setChecked(true);
 }
 

@@ -59,9 +59,9 @@ void SetPassDlg::checkUsePasswd()
     bool bVal = mUsePassCheck->isChecked();
 
     if( bVal == true )
-        mDescLabel->setText( tr("Please enter password, that will be used to encrypt private keys") );
+        mDescLabel->setText( tr("Please enter a password to encrypt private keys") );
     else
-        mDescLabel->setText( tr("It is set to be unsafe") );
+        mDescLabel->setText( tr("Private keys will be stored without encryption (not secure)") );
 
     mPasswdLabel->setEnabled( bVal );
     mPasswdText->setEnabled( bVal );
@@ -86,14 +86,14 @@ void SetPassDlg::accept()
 
     if( strPasswdConf.length() < 1 )
     {
-        manApplet->warningBox( tr( "Please enter a confirm password" ), this );
+        manApplet->warningBox( tr( "Please confirm your password" ), this );
         mPasswdConfirmText->setFocus();
         return;
     }
 
     if( strPasswd != strPasswdConf )
     {
-        manApplet->warningBox( tr( "Password and confirm values are different"), this );
+        manApplet->warningBox( tr( "Passwords do not match"), this );
         mPasswdConfirmText->setFocus();
         return;
 

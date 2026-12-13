@@ -453,7 +453,7 @@
    <item>
     <widget class="QLabel" name="label_7">
      <property name="text">
-      <string>Revoke list</string>
+      <string>Revoked list</string>
      </property>
     </widget>
    </item>

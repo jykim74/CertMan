@@ -410,7 +410,7 @@ void MakeCertProfileDlg::clickOK()
         else {
             if( mNotBeforeDateTime->dateTime().toSecsSinceEpoch() <= 10 )
             {
-                manApplet->warningBox( QString( tr("time is too early : %1").arg( mNotBeforeDateTime->dateTime().toSecsSinceEpoch())), this );
+                manApplet->warningBox( QString( tr("The NotBefore time is invalid: %1").arg( mNotBeforeDateTime->dateTime().toSecsSinceEpoch())), this );
                 return;
             }
 
@@ -501,10 +501,10 @@ void MakeCertProfileDlg::changeBC()
 void MakeCertProfileDlg::initUI()
 {
     static QStringList kExtUsageList = {
-        tr("The Certificate Extension Only"),
-        tr("The CSR Extension Only"),
-        tr("Both Certificate and CSR and the certificate first"),
-        tr("Both Certificate and CSR and the CSR first")
+        tr("The Certificate Extensions Only"),
+        tr("The CSR Extensions Only"),
+        tr("Both Certificate and CSR (certificate takes precedence)"),
+        tr("Both Certificate and CSR (CSR takes precedence)")
     };
 
     DBMgr* dbMgr = manApplet->dbMgr();

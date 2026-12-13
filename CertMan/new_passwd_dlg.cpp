@@ -42,13 +42,13 @@ void NewPasswdDlg::clickOK()
 
     if( strConfirm.length() < 1 )
     {
-        manApplet->warningBox( tr("Enter a confirm password" ), this );
+        manApplet->warningBox( tr("Please confirm your password" ), this );
         return;
     }
 
     if( strPasswd != strConfirm )
     {
-        manApplet->warningBox( tr( "Password and Confirm are different"), this );
+        manApplet->warningBox( tr( "Passwords do not match"), this );
         return;
     }
 

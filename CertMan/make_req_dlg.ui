@@ -105,7 +105,7 @@
         </size>
        </property>
        <property name="text">
-        <string>ChallengePass</string>
+        <string>Challenge Password</string>
        </property>
       </widget>
      </item>
@@ -238,11 +238,11 @@
       </size>
      </property>
      <property name="currentIndex">
-      <number>0</number>
+      <number>1</number>
      </property>
      <widget class="QWidget" name="mSelTab">
       <attribute name="title">
-       <string>Key Select</string>
+       <string>Select Key</string>
       </attribute>
       <layout class="QVBoxLayout" name="verticalLayout">
        <property name="spacing">
@@ -422,7 +422,7 @@
      </widget>
      <widget class="QWidget" name="mGenTab">
       <attribute name="title">
-       <string>Key Generate</string>
+       <string>Generate Key</string>
       </attribute>
       <layout class="QVBoxLayout" name="verticalLayout_2">
        <property name="spacing">
@@ -872,7 +872,7 @@
      <item row="0" column="2">
       <widget class="QLabel" name="label_11">
        <property name="text">
-        <string>Digest for signature</string>
+        <string>Signature Digest</string>
        </property>
       </widget>
      </item>

@@ -3597,9 +3597,9 @@ QString findPath(int bPri, QWidget *parent )
     QString selectedFilter;
 
     if( bPri )
-        strType = QObject::tr( "Key Files (*.key);;DER Files (*.der);;All Files(*.*)");
+        strType = QObject::tr( "Key Files (*.key);;DER Files (*.der);;All Files (*.*)");
     else
-        strType = QObject::tr("Cert Files (*.crt);;DER Files (*.der);;All Files(*.*)");
+        strType = QObject::tr("Cert Files (*.crt);;DER Files (*.der);;All Files (*.*)");
 
     QString fileName = QFileDialog::getOpenFileName( parent,
                                                      QObject::tr( "Open File" ),

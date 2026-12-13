@@ -239,7 +239,7 @@ int MakeReqDlg::genKeyPair( KeyPairRec& keyPair )
 
     if( strAlg.length() < 1 )
     {
-        manApplet->warningBox( tr( "Please check the mechanism" ), this );
+        manApplet->warningBox( tr( "Please select a mechanism" ), this );
         return -2;
     }
 
@@ -544,7 +544,7 @@ void MakeReqDlg::accept()
         ret = getP11Session( pP11CTX, nSlotID, strPIN );
         if( ret != 0 )
         {
-            manApplet->warningBox( tr( "Failed to fetch session:%1 ").arg( ret ), this);
+            manApplet->warningBox( tr( "Failed to open a PKCS11 session: %1").arg( ret ), this);
             ret = -1;
             goto end;
         }

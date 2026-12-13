@@ -7,7 +7,7 @@
     <x>0</x>
     <y>0</y>
     <width>510</width>
-    <height>466</height>
+    <height>508</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -17,7 +17,7 @@
    <item>
     <widget class="QTabWidget" name="mTabWidget">
      <property name="currentIndex">
-      <number>0</number>
+      <number>1</number>
      </property>
      <widget class="QWidget" name="mBaseTab">
       <attribute name="title">
@@ -178,7 +178,7 @@
        <item>
         <widget class="QCheckBox" name="mServerStatusCheck">
          <property name="text">
-          <string>Server status check</string>
+          <string>Check server status</string>
          </property>
         </widget>
        </item>
@@ -252,7 +252,7 @@
          <item row="0" column="2">
           <widget class="QLabel" name="label_31">
            <property name="text">
-            <string>Need to restart</string>
+            <string>Restart required</string>
            </property>
           </widget>
          </item>
@@ -323,7 +323,7 @@
          <item row="0" column="0">
           <widget class="QLabel" name="label">
            <property name="text">
-            <string>Language(need restart)</string>
+            <string>Language(restart required)</string>
            </property>
           </widget>
          </item>
@@ -426,7 +426,7 @@
             <item row="0" column="2">
              <widget class="QLabel" name="label_32">
               <property name="text">
-               <string>Slot position index to use</string>
+               <string>Slot index to use</string>
               </property>
              </widget>
             </item>
@@ -510,7 +510,7 @@
          <item row="0" column="0">
           <widget class="QLabel" name="label_35">
            <property name="text">
-            <string>Use fixed hex area</string>
+            <string>Use fixed-width hex view</string>
            </property>
           </widget>
          </item>

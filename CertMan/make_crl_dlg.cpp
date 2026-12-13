@@ -310,7 +310,7 @@ void MakeCRLDlg::accept()
 
         if( ret != 0 )
         {
-            manApplet->warningBox( tr( "Failed to fetch session: %1 ").arg( JERR(ret) ), this);
+            manApplet->warningBox( tr( "Failed to open a PKCS11 session: %1").arg( JERR(ret) ), this);
             ret = -1;
             goto end;
         }

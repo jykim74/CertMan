@@ -94,6 +94,10 @@ void LCNInfoDlg::initialize()
         mCurIssueDateText->setText( issueTime.toString( "yyyy-MM-dd HH:mm:ss") );
         mCurExpireDateText->setText( expireTime.toString( "yyyy-MM-dd HH:mm:ss") );
     }
+    else
+    {
+        mRemoveBtn->hide();
+    }
 
     mMessageLabel->setText( tr("%1 version").arg( manApplet->getBrandMode() ) );
 
@@ -586,7 +590,7 @@ void LCNInfoDlg::clickGet()
     ret = JS_LCN_IsValid( &sInfo, sInfo.sUser, JS_APP_NAME_CERT_STUDIO, SID_.toStdString().c_str(), time(NULL) );
     if( ret != JSR_VALID )
     {
-        strErr = tr("The license is not valid :[%1]").arg(ret);
+        strErr = tr("The license is invalid: %1").arg(ret);
 
         manApplet->elog( strErr );
         manApplet->warningBox( strErr, this );
@@ -600,7 +604,7 @@ void LCNInfoDlg::clickGet()
 
         if( memcmp( sLicenseInfo.sExpire, sInfo.sExpire, sizeof(sLicenseInfo.sExpire) ) > 0 )
         {
-            strErr = tr( "Your current license has a longer usage period." );
+            strErr = tr( "Your current license is valid longer than the new one." );
             manApplet->elog( strErr );
             manApplet->warningBox( strErr, this );
             ret = -1;
@@ -724,7 +728,7 @@ void LCNInfoDlg::clickUpdate()
     else
     {
         ret = JSR_LCN_ERR_INVALID_INPUT;
-        manApplet->warnLog( tr( "License is invalid : %1" ).arg(ret), this );
+        manApplet->warnLog( tr( "The license is invalid: %1" ).arg(ret), this );
         goto end;
     }
 

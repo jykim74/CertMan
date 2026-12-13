@@ -37,12 +37,12 @@ void ProgressDlg::setCmd( int nCmd )
 
     switch (cmd_) {
     case kCmdEncPriKey:
-        setHead( tr("Encrypt Private") );
+        setHead( tr("Encrypt Private Keys") );
         nCount = manApplet->dbMgr()->getKeyPairCountAll();
         setMaxValue( nCount );
         break;
     case kCmdChangeEnc:
-        setHead( tr("Change Private Password") );
+        setHead( tr("Change Private Key Password") );
         nCount = manApplet->dbMgr()->getKeyPairCountAll();
         setMaxValue( nCount );
         break;

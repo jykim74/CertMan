@@ -127,7 +127,7 @@ void ConfigDlg::clickOK()
 
 //    manApplet->mainWindow()->createRightConfigList( nKind );
     manApplet->clickTreeMenu( CM_ITEM_TYPE_CONFIG, nKind );
-    manApplet->messageBox( tr("Added settings"), this );
+    manApplet->messageBox( tr("Settings added"), this );
 
     close();
 }

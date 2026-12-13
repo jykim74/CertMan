@@ -96,7 +96,7 @@ void UserDlg::accept()
 
     if( strSSN.length() < 1 )
     {
-        manApplet->warningBox(tr( "Enter a SSN"), this );
+        manApplet->warningBox(tr( "Enter an SSN"), this );
         mSSNText->setFocus();
         return;
     }
@@ -201,7 +201,7 @@ void UserDlg::regServer()
     ret = manApplet->loignRegServer( strToken );
     if( ret != 0 )
     {
-        manApplet->warnLog( tr( "Registration server login failure [%1]" ).arg(ret), this );
+        manApplet->warnLog( tr( "Failed to log in to the registration server: %1" ).arg(ret), this );
         return;
     }
 
@@ -244,7 +244,7 @@ void UserDlg::regServer()
     }
     else
     {
-        manApplet->warningBox( tr("User registration fail [%1]").arg(ret), this );
+        manApplet->warningBox( tr("User registration failed: %1").arg(ret), this );
         ret = -1;
     }
 

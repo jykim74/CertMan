@@ -114,7 +114,7 @@
      <item row="0" column="3">
       <widget class="QCheckBox" name="mChallValidCheck">
        <property name="text">
-        <string>always challenge valid</string>
+        <string>Always treat challenges as valid</string>
        </property>
       </widget>
      </item>
@@ -476,7 +476,7 @@
    <item>
     <widget class="QTabWidget" name="tabWidget">
      <property name="currentIndex">
-      <number>1</number>
+      <number>0</number>
      </property>
      <widget class="QWidget" name="mACMETab">
       <attribute name="title">
@@ -531,7 +531,7 @@
             <item row="0" column="0">
              <widget class="QCheckBox" name="mHTTP01FixCheck">
               <property name="text">
-               <string>Fix Server</string>
+               <string>Fixed Server</string>
               </property>
              </widget>
             </item>
@@ -612,7 +612,7 @@
             <item row="0" column="0">
              <widget class="QCheckBox" name="mDNS01FixCheck">
               <property name="text">
-               <string>Fix Server</string>
+               <string>Fixed Server</string>
               </property>
              </widget>
             </item>
@@ -679,7 +679,7 @@
             <item row="0" column="0">
              <widget class="QCheckBox" name="mTLS_ALPN01FixCheck">
               <property name="text">
-               <string>Fix Server</string>
+               <string>Fixed Server</string>
               </property>
              </widget>
             </item>

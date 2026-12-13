@@ -638,7 +638,7 @@
         <bool>false</bool>
        </property>
        <property name="text">
-        <string>Sign yourself with your own key.</string>
+        <string>Self-sign with your own key.</string>
        </property>
       </widget>
      </item>

@@ -107,7 +107,7 @@ void CRLInfoDlg::clickVerifyCRL()
     BIN binCA = {0,0};
     if( manApplet->isDBOpen() == false )
     {
-        manApplet->warningBox( tr("You need to open the database"), this );
+        manApplet->warningBox( tr("Please open a database first"), this );
         return;
     }
 
@@ -129,11 +129,11 @@ void CRLInfoDlg::clickVerifyCRL()
     ret = JS_PKI_verifyCRL( &binCRL, &binCA );
     if( ret == 1 )
     {
-        manApplet->messageBox( tr("CRL Verification was successful"), this );
+        manApplet->messageBox( tr("CRL verification was successful"), this );
     }
     else
     {
-        manApplet->warningBox( tr( "CRL Verification failed [%1]" ).arg(ret), this);
+        manApplet->warningBox( tr( "CRL Verification failed: %1" ).arg(JERR(ret)), this);
     }
 
 end :

@@ -7,7 +7,7 @@
     <x>0</x>
     <y>0</y>
     <width>474</width>
-    <height>190</height>
+    <height>238</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -41,7 +41,7 @@
      <item row="0" column="1">
       <widget class="QLabel" name="mHeadLabel">
        <property name="text">
-        <string>Password set</string>
+        <string>Set Password</string>
        </property>
       </widget>
      </item>
@@ -70,7 +70,7 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset>
+        <iconset resource="certstudio.qrc">
          <normaloff>:/images/setpass.png</normaloff>:/images/setpass.png</iconset>
        </property>
        <property name="flat">
@@ -95,7 +95,7 @@
      <item row="0" column="0">
       <widget class="QLabel" name="mDescLabel">
        <property name="text">
-        <string>Please enter password, that will be used to encrypt private keys</string>
+        <string>Please enter a password to encrypt private keys</string>
        </property>
       </widget>
      </item>
@@ -133,7 +133,7 @@
      <item row="1" column="0">
       <widget class="QLabel" name="mPasswdConfirmLabel">
        <property name="text">
-        <string>Password Confirm</string>
+        <string>Confirm Password</string>
        </property>
       </widget>
      </item>
@@ -171,7 +171,9 @@
   <tabstop>mPasswdText</tabstop>
   <tabstop>mPasswdConfirmText</tabstop>
  </tabstops>
- <resources/>
+ <resources>
+  <include location="certstudio.qrc"/>
+ </resources>
  <connections>
   <connection>
    <sender>buttonBox</sender>

@@ -304,7 +304,7 @@ void ViewCertProfileDlg::setAIAUse( ProfileExtRec& profileRec )
         setAIAEnable(true);
     }
 
-    QString strCrit = tr("NonCritical" );
+    QString strCrit = tr("Non-critical" );
     if( profileRec.isCritical() == true )
         strCrit = tr( "Critical" );
 

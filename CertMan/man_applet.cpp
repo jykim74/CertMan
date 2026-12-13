@@ -529,7 +529,7 @@ void ManApplet::warnLog( const QString strLog, QWidget *parent )
 
 void ManApplet::formatWarn( int rv, QWidget *parent )
 {
-    warningBox( tr( "There is an invalid format character: %1" ).arg(JERR(rv)), parent );
+    warningBox( tr( "Invalid character: %1" ).arg(JERR(rv)), parent );
 }
 
 

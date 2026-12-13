@@ -156,14 +156,14 @@ void GetURIDlg::clickGet()
 
         if( strHost.length() < 1 )
         {
-            manApplet->warningBox( tr( "Please enter Host" ), this );
+            manApplet->warningBox( tr( "Please enter a host" ), this );
             mLDAPHostText->setFocus();
             return;
         }
 
         if( strDN.length() < 1 )
         {
-            manApplet->warningBox( tr( "Please enter DN value" ), this );
+            manApplet->warningBox( tr( "Please enter a DN" ), this );
             mDNText->setFocus();
             return;
         }
@@ -179,7 +179,7 @@ void GetURIDlg::clickGet()
         QString strURL = mURICombo->currentText();
         if( strURL.length() < 1 )
         {
-            manApplet->warningBox( tr( "Please enter URL value" ), this );
+            manApplet->warningBox( tr( "Please enter a URL" ), this );
             mURICombo->setFocus();
             return;
         }
@@ -354,7 +354,7 @@ int GetURIDlg::getLDAP( BIN *pData )
     ret = JS_LDAP_getData( pLD, strDN.toStdString().c_str(), strFilter.toStdString().c_str(), nType, nScope, pData );
     if( ret != 0 )
     {
-        manApplet->warningBox( tr( "Failed to retrieve data from LDAP server[%1]").arg(ret), this );
+        manApplet->warningBox( tr( "Failed to retrieve data from the LDAP server: %1").arg(JERR(ret)), this );
         goto end;
     }
 

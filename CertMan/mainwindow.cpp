@@ -301,7 +301,7 @@ void MainWindow::createFileActions()
     const QIcon remotedbIcon = QIcon::fromTheme("remotedb", QIcon(":/images/remotedb.png"));
     remote_db_act_ = new QAction( remotedbIcon, tr("&Remote Database"), this );
     remote_db_act_->setShortcut(QKeySequence(Qt::CTRL | Qt::Key_R));
-    remote_db_act_->setStatusTip(tr("Connect remote database"));
+    remote_db_act_->setStatusTip(tr("Connect to a remote database"));
     connect( remote_db_act_, &QAction::triggered, this, &MainWindow::remoteDB);
     fileMenu->addAction(remote_db_act_);
     if( isView( ACT_FILE_REMOTE_DB ) ) file_tool_->addAction(remote_db_act_);
@@ -309,7 +309,7 @@ void MainWindow::createFileActions()
     const QIcon logoutIcon = QIcon::fromTheme("logout", QIcon(":/images/logout.png"));
     logout_act_ = new QAction( logoutIcon, tr("&Logout"), this );
     logout_act_->setShortcut(QKeySequence(Qt::CTRL | Qt::Key_T));
-    logout_act_->setStatusTip(tr("Logout current database"));
+    logout_act_->setStatusTip(tr("Log out of the current database"));
     connect( logout_act_, &QAction::triggered, this, &MainWindow::logout);
     fileMenu->addAction(logout_act_);
     if( isView( ACT_FILE_LOGOUT ) ) file_tool_->addAction(logout_act_);
@@ -512,7 +512,7 @@ void MainWindow::createDataActions()
         tsp_client_act_ = new QAction( timeIcon, tr("&TSP Client"), this);
         tsp_client_act_->setShortcut(QKeySequence(Qt::CTRL | Qt::ALT | Qt::Key_T ));
         connect( tsp_client_act_, &QAction::triggered, this, &MainWindow::tsp);
-        tsp_client_act_->setStatusTip(tr("TimeStampProtocol client tool"));
+        tsp_client_act_->setStatusTip(tr("Time-Stamp Protocol client"));
         dataMenu->addAction( tsp_client_act_ );
         if( isView( ACT_DATA_TSP_CLIENT ) ) data_tool_->addAction( tsp_client_act_ );
 
@@ -526,7 +526,7 @@ void MainWindow::createDataActions()
         ocsp_act_ = new QAction( ocspIcon, tr("&OCSP Server"), this);
         ocsp_act_->setShortcut(QKeySequence(Qt::SHIFT | Qt::Key_O));
         connect( ocsp_act_, &QAction::triggered, this, &MainWindow::OCSPSrv);
-        ocsp_act_->setStatusTip(tr("Setting up an OCSP server"));
+        ocsp_act_->setStatusTip(tr("Set up an OCSP server"));
         serverMenu->addAction( ocsp_act_ );
         if( isView( ACT_SERVER_OCSP ) ) server_tool_->addAction( ocsp_act_ );
 
@@ -534,7 +534,7 @@ void MainWindow::createDataActions()
         tsp_act_ = new QAction( tspIcon, tr("&TSP Server"), this);
         tsp_act_->setShortcut(QKeySequence(Qt::SHIFT | Qt::Key_T));
         connect( tsp_act_, &QAction::triggered, this, &MainWindow::TSPSrv);
-        tsp_act_->setStatusTip(tr("Setting up a TSP server"));
+        tsp_act_->setStatusTip(tr("Set up a TSP server"));
         serverMenu->addAction( tsp_act_ );
         if( isView( ACT_SERVER_TSP ) ) server_tool_->addAction( tsp_act_ );
 
@@ -542,7 +542,7 @@ void MainWindow::createDataActions()
         cmp_act_ = new QAction( cmpIcon, tr("&CMP Server"), this);
         cmp_act_->setShortcut(QKeySequence(Qt::SHIFT | Qt::Key_C));
         connect( cmp_act_, &QAction::triggered, this, &MainWindow::CMPSrv);
-        cmp_act_->setStatusTip(tr("Setting up a CMP server"));
+        cmp_act_->setStatusTip(tr("Set up a CMP server"));
         serverMenu->addAction( cmp_act_ );
         if( isView( ACT_SERVER_CMP ) ) server_tool_->addAction( cmp_act_ );
 
@@ -550,7 +550,7 @@ void MainWindow::createDataActions()
         reg_act_ = new QAction( regIcon, tr("&REG Server"), this);
         reg_act_->setShortcut(QKeySequence(Qt::SHIFT | Qt::Key_R));
         connect( reg_act_, &QAction::triggered, this, &MainWindow::RegSrv);
-        reg_act_->setStatusTip(tr("Setting up a registration server"));
+        reg_act_->setStatusTip(tr("Set up a registration server"));
         serverMenu->addAction( reg_act_ );
         if( isView( ACT_SERVER_REG ) ) server_tool_->addAction( reg_act_ );
 
@@ -558,7 +558,7 @@ void MainWindow::createDataActions()
         cc_act_ = new QAction( ccIcon, tr("&CC Server"), this);
         cc_act_->setShortcut(QKeySequence(Qt::SHIFT | Qt::Key_A));
         connect( cc_act_, &QAction::triggered, this, &MainWindow::CCSrv);
-        cc_act_->setStatusTip(tr("Setting up a CC server"));
+        cc_act_->setStatusTip(tr("Set up a CC server"));
         serverMenu->addAction( cc_act_ );
         if( isView( ACT_SERVER_CC ) ) server_tool_->addAction( cc_act_ );
 
@@ -566,7 +566,7 @@ void MainWindow::createDataActions()
         kms_act_ = new QAction( kmsIcon, tr("&KMS Server"), this);
         kms_act_->setShortcut(QKeySequence(Qt::SHIFT | Qt::Key_K));
         connect( kms_act_, &QAction::triggered, this, &MainWindow::KMSSrv);
-        kms_act_->setStatusTip(tr("Setting up a KMS server"));
+        kms_act_->setStatusTip(tr("Set up a KMS server"));
         serverMenu->addAction( kms_act_ );
         if( isView( ACT_SERVER_KMS ) ) server_tool_->addAction( kms_act_ );
     }
@@ -585,7 +585,7 @@ void MainWindow::createServiceActions()
     tsp_service_act_ = new QAction( tspIcon, tr("&TSP Service"), this);
     tsp_service_act_->setShortcut(QKeySequence(Qt::SHIFT | Qt::Key_T));
     connect( tsp_service_act_, &QAction::triggered, this, &MainWindow::TSPService);
-    tsp_service_act_->setStatusTip(tr("Setting up a TSP service"));
+    tsp_service_act_->setStatusTip(tr("Set up a TSP service"));
     serviceMenu->addAction( tsp_service_act_ );
     if( isView( ACT_SERVICE_TSP ) ) service_tool_->addAction( tsp_service_act_ );
 
@@ -593,7 +593,7 @@ void MainWindow::createServiceActions()
     ocsp_service_act_ = new QAction( ocspIcon, tr("&OCSP Service"), this);
     ocsp_service_act_->setShortcut(QKeySequence(Qt::SHIFT | Qt::Key_O));
     connect( ocsp_service_act_, &QAction::triggered, this, &MainWindow::OCSPService);
-    ocsp_service_act_->setStatusTip(tr("Setting up an OCSP service"));
+    ocsp_service_act_->setStatusTip(tr("Set up an OCSP service"));
     serviceMenu->addAction( ocsp_service_act_ );
     if( isView( ACT_SERVICE_OCSP ) ) service_tool_->addAction( ocsp_service_act_ );
 
@@ -601,7 +601,7 @@ void MainWindow::createServiceActions()
     ca_service_act_ = new QAction( cmpIcon, tr("&CA Service"), this);
     ca_service_act_->setShortcut(QKeySequence(Qt::SHIFT | Qt::Key_C));
     connect( ca_service_act_, &QAction::triggered, this, &MainWindow::CAService);
-    ca_service_act_->setStatusTip(tr("Setting up a CMP server"));
+    ca_service_act_->setStatusTip(tr("Set up a CMP server"));
     serviceMenu->addAction( ca_service_act_ );
     if( isView( ACT_SERVICE_CA ) ) service_tool_->addAction( ca_service_act_ );
 
@@ -609,7 +609,7 @@ void MainWindow::createServiceActions()
     acme_service_act_ = new QAction( acmeIcon, tr("&ACME Service"), this);
     acme_service_act_->setShortcut(QKeySequence(Qt::SHIFT | Qt::Key_A));
     connect( acme_service_act_, &QAction::triggered, this, &MainWindow::ACMEService);
-    acme_service_act_->setStatusTip(tr("Setting up an ACME server"));
+    acme_service_act_->setStatusTip(tr("Set up an ACME server"));
     serviceMenu->addAction( acme_service_act_ );
     if( isView( ACT_SERVICE_ACME ) ) service_tool_->addAction( acme_service_act_ );
 
@@ -975,7 +975,7 @@ void MainWindow::newFile()
 
 
     QString strPath = manApplet->getDBPath();
-    QString strType = QObject::tr("DB Files (*.db *db3 *.xdb);;All Files(*.*)");
+    QString strType = QObject::tr("DB Files (*.db *.db3 *.xdb);;All Files (*.*)");
     QString selectedFilter;
     QFileDialog::Options options;
     options |= QFileDialog::DontUseNativeDialog;
@@ -1065,7 +1065,7 @@ int MainWindow::openDB( const QString dbPath )
     if( manApplet->isENT() == true )
     {
         if( manApplet->trayIcon()->supportsMessages() )
-            manApplet->trayIcon()->showMessage( "CertStudio", tr("The CertStudio is open"), QSystemTrayIcon::Information, 10000 );
+            manApplet->trayIcon()->showMessage( "CertStudio", tr("CertStudio is running"), QSystemTrayIcon::Information, 10000 );
     }
 
     if( ret == 0 )
@@ -1799,11 +1799,11 @@ void MainWindow::verifyCRL()
     ret = JS_PKI_verifyCRL( &binCRL, &binCA );
     if( ret == 1 )
     {
-        manApplet->messageBox( "CRL verification successful", this );
+        manApplet->messageBox( tr("CRL verification successful"), this );
     }
     else
     {
-        manApplet->warningBox( QString( "CRL verification failed [%1]" ).arg(ret), this );
+        manApplet->warningBox( tr( "CRL verification failed: %1" ).arg(ret), this );
     }
 
 end :
@@ -1876,7 +1876,7 @@ void MainWindow::viewPriKey()
     {
         if( manApplet->P11CTX() == NULL )
         {
-            manApplet->warningBox( tr("Private key for HSM is not visible [%1]").arg(strAlg), this);
+            manApplet->warningBox( tr("The HSM private key is not available: %1").arg(strAlg), this);
             return;
         }
     }
@@ -1884,7 +1884,7 @@ void MainWindow::viewPriKey()
 
     if( strAlg.contains( "KMIP" ) )
     {
-        manApplet->warningBox( tr("Private key for KMS is not visible [%1]").arg(strAlg), this);
+        manApplet->warningBox( tr("The KMS private key is not available: %1").arg(strAlg), this);
         return;
     }
 
@@ -2034,13 +2034,13 @@ void MainWindow::exportPriKey()
 
     if( strAlg.contains( "PKCS11" ) )
     {
-        manApplet->warningBox( tr("Private key for HSM is unreadable [%1]").arg(strAlg), this);
+        manApplet->warningBox( tr("Cannot read the HSM private key: %1").arg(strAlg), this);
         return;
     }
 
     if( strAlg.contains( "KMIP" ) )
     {
-        manApplet->warningBox( tr( "Private key for KMS is unreadable [%1]").arg(strAlg), this);
+        manApplet->warningBox( tr( "Cannot read the KMS private key: %1").arg(strAlg), this);
         return;
     }
 
@@ -2213,14 +2213,14 @@ void MainWindow::exportPriKeyAndCert()
 /*
     if( strAlg.contains( "PKCS11" ) )
     {
-        manApplet->warningBox( tr("can not read PKCS11 private key:%1").arg(strAlg), this);
+        manApplet->warningBox( tr("cannot read PKCS11 private key: %1").arg(strAlg), this);
         return;
     }
 */
 
     if( strAlg.contains( "KMIP" ) )
     {
-        manApplet->warningBox( tr("can not read KMIP private key:%1").arg(strAlg), this);
+        manApplet->warningBox( tr("cannot read KMIP private key: %1").arg(strAlg), this);
         return;
     }
 
@@ -2257,7 +2257,7 @@ void MainWindow::setPasswd()
 
     if( dbMgr->isOpen() == false )
     {
-        manApplet->warningBox( tr( "Database is not opened" ), this );
+        manApplet->warningBox( tr( "Database is not open" ), this );
         return;
     }
 
@@ -2269,7 +2269,7 @@ void MainWindow::setPasswd()
 
     if( manApplet->isPasswd() == true )
     {
-        manApplet->warningBox( tr( "The PrivateKeys are already encrypted."), this );
+        manApplet->warningBox( tr( "Private keys are already encrypted."), this );
         return;
     }
 
@@ -2390,7 +2390,7 @@ void MainWindow::changePasswd()
 
     if( manApplet->isPasswd() == false )
     {
-        manApplet->warningBox( tr( "The PrivateKeys are not encrypted."), this );
+        manApplet->warningBox( tr( "Private keys are not encrypted."), this );
         return;
     }
 
@@ -2402,7 +2402,7 @@ void MainWindow::changePasswd()
 
     if( loginDlg.exec() != QDialog::Accepted )
     {
-//        manApplet->warningBox( tr( "failed to login" ), this );
+//        manApplet->warningBox( tr( "failed to log in" ), this );
         return;
     }
 
@@ -2531,7 +2531,7 @@ void MainWindow::publishLDAP()
 
     if( right_type_ != RightType::TYPE_CERTIFICATE && right_type_ != RightType::TYPE_CRL )
     {
-        manApplet->warningBox(tr("Can be used in certificate or CRL lists"), this );
+        manApplet->warningBox(tr("This is available only in the certificate or CRL list"), this );
         return;
     }
 
@@ -2636,7 +2636,7 @@ void MainWindow::deleteCertificate()
         return;
     }
 
-    bool bVal = manApplet->yesOrCancelBox( tr( "Are you sure you want to delete this certificate?" ), this, false );
+    bool bVal = manApplet->yesOrCancelBox( tr( "Do you want to delete this certificate?" ), this, false );
     if( bVal == false ) return;
 
     int row = right_table_->currentRow();
@@ -2656,7 +2656,7 @@ void MainWindow::deleteCertificate()
 
         if( nCertCnt > 0 || nCRLCnt > 0 )
         {
-            manApplet->warningBox( tr("This certificate has issued certificates or CRLs"), this );
+            manApplet->warningBox( tr("This certificate cannot be deleted because it has issued certificates or CRLs"), this );
             return;
         }
 #if 0
@@ -3188,7 +3188,7 @@ void MainWindow::issueCMP()
 
     if( userRec.getAuthCode().length() < 1 )
     {
-        manApplet->warningBox( tr( "There is no AuthNum" ), this );
+        manApplet->warningBox( tr( "There is no authentication number" ), this );
         return;
     }
 
@@ -3296,11 +3296,11 @@ void MainWindow::issueCMP()
 end:
     if( ret == 0 )
     {
-        manApplet->messageBox( tr("The certificate was issued by CMP." ), this );
+        manApplet->messageBox( tr("The certificate was issued via CMP." ), this );
     }
     else
     {
-        manApplet->warningBox( tr( "The certificate could not be issued through CMP [%1]" ).arg(ret), this );
+        manApplet->warningBox( tr( "The certificate could not be issued through CMP: %1" ).arg(JERR(ret)), this );
     }
 
     JS_BIN_reset( &binRefNum );
@@ -3459,12 +3459,12 @@ void MainWindow::updateCMP()
 end :
     if( ret == 0 )
     {
-        manApplet->messageBox( tr("The certificate was updated by CMP." ), this );
+        manApplet->messageBox( tr("The certificate was updated via CMP." ), this );
         manApplet->mainWindow()->createRightCertList( certRec.getIssuerNum() );
     }
     else
     {
-        manApplet->warningBox( tr( "The certificate could not be updated through CMP [%1]" ).arg(ret), this );
+        manApplet->warningBox( tr( "The certificate could not be updated through CMP: %1" ).arg(JERR(ret)), this );
     }
 
     JS_BIN_reset( &binPri );
@@ -3532,12 +3532,12 @@ void MainWindow::revokeCMP()
 end :
     if( ret == 0 )
     {
-        manApplet->messageBox( tr("The certificate was revoked by CMP." ), this );
+        manApplet->messageBox( tr("The certificate was revoked via CMP." ), this );
         manApplet->mainWindow()->createRightCertList( certRec.getIssuerNum() );
     }
     else
     {
-        manApplet->warningBox( tr( "The certificate could not be revoked through CMP [%1]" ).arg(ret), this );
+        manApplet->warningBox( tr( "The certificate could not be revoked through CMP: %1" ).arg(JERR(ret)), this );
     }
 
     JS_BIN_reset( &binPri );
@@ -3759,7 +3759,7 @@ void MainWindow::issueSCEP()
     nRet = writeCertDB( manApplet->dbMgr(), &binNewCert );
     if( nRet == 0 )  manApplet->dbMgr()->modReqStatus( num, 1 );
 
-    if( nRet == 0 ) manApplet->messageLog( tr( "The certificate was issued by SCEP."), this );
+    if( nRet == 0 ) manApplet->messageLog( tr( "The certificate was issued via SCEP."), this );
     manApplet->mainWindow()->createRightCertList( kImportNum );
 
 end :
@@ -3834,7 +3834,7 @@ void MainWindow::renewSCEP()
 
     if( certRec.getKeyNum() < 0 )
     {
-        manApplet->warningBox( tr( "The certificate has no key pair data"), this );
+        manApplet->warningBox( tr( "There is no key pair for this certificate"), this );
         goto end;
     }
 
@@ -3996,7 +3996,7 @@ void MainWindow::renewSCEP()
     writeCertDB( manApplet->dbMgr(), &binNCert );
     manApplet->dbMgr()->modReqStatus( nCSRNum, 1 );
 
-    if( ret == 0 ) manApplet->messageLog( tr( "The certificate was renewed by SCEP"), this );
+    if( ret == 0 ) manApplet->messageLog( tr( "The certificate was renewed via SCEP"), this );
 
     manApplet->mainWindow()->createRightCertList( kImportNum );
 
@@ -4153,7 +4153,7 @@ void MainWindow::getCRLSCEP()
 
     writeCRLDB( manApplet->dbMgr(), &binCRL );
 
-    if( ret == 0 ) manApplet->messageLog( tr( "The getCRL was successful with SCEP"), this );
+    if( ret == 0 ) manApplet->messageLog( tr( "CRL retrieved successfully via SCEP"), this );
 
     manApplet->mainWindow()->createRightCRLList( kImportNum );
 
@@ -4498,7 +4498,7 @@ void MainWindow::certStatus()
         ret = manApplet->dbMgr()->getRevokeRecByCertNum( certRec.getNum(), revokeRec );
         if( revokeRec.getSeq() <= 0 )
         {
-            manApplet->warningBox( tr("failed to get revoke information : %1").arg(ret), this );
+            manApplet->warningBox( tr("failed to get revocation information: %1").arg(JERR(ret)), this );
             return;
         }
     }
@@ -4686,7 +4686,7 @@ void MainWindow::statusByReg()
     ret = manApplet->loignRegServer( strToken );
     if( ret != 0 )
     {
-        manApplet->warnLog( tr( "failed to login RegServer" ), this );
+        manApplet->warnLog( tr( "failed to log in to the RegServer" ), this );
         return;
     }
 

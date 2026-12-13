@@ -139,7 +139,7 @@ void PubLDAPDlg::accept()
     ret = JS_LDAP_bind( pLD, mBindDNText->text().toStdString().c_str(), mPasswordText->text().toStdString().c_str() );
     if( ret != 0 )
     {
-        manApplet->warningBox( tr( "LDAP bind fail: %1").arg( JERR(ret) ), this);
+        manApplet->warningBox( tr( "LDAP bind failed: %1").arg( JERR(ret) ), this);
         goto end;
     }
 
@@ -153,7 +153,7 @@ void PubLDAPDlg::accept()
     ret = JS_LDAP_publishData( pLD, strPubDN.toUtf8().toStdString().c_str(), nType, &binData );
     if( ret != 0 )
     {
-        manApplet->warningBox( tr( "LDAP Publish fail: %1" ).arg( JERR(ret) ), this );
+        manApplet->warningBox( tr( "LDAP Publish failed: %1" ).arg( JERR(ret) ), this );
         goto end;
     }
 
@@ -173,7 +173,7 @@ void PubLDAPDlg::initUI()
     QString strHost = manApplet->settingsMgr()->LDAPHost();
     QString strPort = QString("%1").arg( manApplet->settingsMgr()->LDAPPort() );
 
-    mLDAPHostText->setPlaceholderText( tr( "LDAP Server hostname or ipaddress" ) );
+    mLDAPHostText->setPlaceholderText( tr( "LDAP Server hostname or IP address" ) );
     mLDAPPortText->setPlaceholderText( tr( "Num" ));
 
     mBindDNText->setPlaceholderText( tr("Distinguished Name") );

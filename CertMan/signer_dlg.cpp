@@ -74,7 +74,7 @@ void SignerDlg::accept()
 
     if( strCertPath.length() < 1 )
     {
-        manApplet->warningBox( tr( "find a certificate" ), this );
+        manApplet->warningBox( tr( "Select a certificate" ), this );
         mCertPathText->setFocus();
         return;
     }

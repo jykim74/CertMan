@@ -212,7 +212,7 @@ void SearchForm::changeCond( int index )
         QRegExpValidator* regVal = new QRegExpValidator( regExp );
 
         mInputText->setValidator( regVal );
-        mInputText->setPlaceholderText( tr( "[A-Za-f0-9]*" ));
+        mInputText->setPlaceholderText( tr( "[A-Fa-f0-9]*" ));
     }
     else
     {

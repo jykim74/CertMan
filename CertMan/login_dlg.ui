@@ -6,8 +6,8 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>414</width>
-    <height>145</height>
+    <width>422</width>
+    <height>174</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -22,7 +22,7 @@
      <item row="0" column="1">
       <widget class="QLabel" name="mHeadLabel">
        <property name="text">
-        <string>Please enter the password for unlocking database</string>
+        <string>Please enter the password to unlock the database</string>
        </property>
       </widget>
      </item>
@@ -44,7 +44,7 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset>
+        <iconset resource="certstudio.qrc">
          <normaloff>:/images/setpass.png</normaloff>:/images/setpass.png</iconset>
        </property>
        <property name="flat">
@@ -110,7 +110,7 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset resource="../../CryptokiMan/CryptokiMan/cryptokiman.qrc">
+        <iconset resource="certstudio.qrc">
          <normaloff>:/images/passwd.png</normaloff>:/images/passwd.png</iconset>
        </property>
        <property name="flat">
@@ -167,6 +167,8 @@
   <tabstop>mLoginBtn</tabstop>
   <tabstop>mCloseBtn</tabstop>
  </tabstops>
- <resources/>
+ <resources>
+  <include location="certstudio.qrc"/>
+ </resources>
  <connections/>
 </ui>

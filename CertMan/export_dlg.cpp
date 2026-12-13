@@ -361,7 +361,7 @@ void ExportDlg::clickOK()
 
     if( QFileInfo::exists( strFilename ) == true )
     {
-        bool bVal = manApplet->yesOrNoBox( tr( "That file name already exists. Do you want to overwrite it?" ), this );
+        bool bVal = manApplet->yesOrNoBox( tr( "The file already exists. Do you want to overwrite it?" ), this );
         if( bVal == false ) return;
     }
 

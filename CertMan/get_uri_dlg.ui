@@ -6,12 +6,12 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>540</width>
-    <height>376</height>
+    <width>554</width>
+    <height>466</height>
    </rect>
   </property>
   <property name="windowTitle">
-   <string>get data from URI</string>
+   <string>Get Data from URI</string>
   </property>
   <layout class="QVBoxLayout" name="verticalLayout">
    <item>
@@ -90,7 +90,7 @@
            <string/>
           </property>
           <property name="icon">
-           <iconset>
+           <iconset resource="certstudio.qrc">
             <normaloff>:/images/online.png</normaloff>:/images/online.png</iconset>
           </property>
           <property name="flat">
@@ -122,7 +122,7 @@
      <item row="0" column="0">
       <widget class="QPushButton" name="mClearUsedURIBtn">
        <property name="text">
-        <string>Clear Used URI</string>
+        <string>Clear URI History</string>
        </property>
       </widget>
      </item>
@@ -275,7 +275,7 @@
       <item>
        <widget class="QLabel" name="label_5">
         <property name="text">
-         <string>- This part is the search condition used in the LDAP address</string>
+         <string>Search conditions used in the LDAP URL</string>
         </property>
        </widget>
       </item>
@@ -401,6 +401,8 @@
   <tabstop>mGetBtn</tabstop>
   <tabstop>mCloseBtn</tabstop>
  </tabstops>
- <resources/>
+ <resources>
+  <include location="certstudio.qrc"/>
+ </resources>
  <connections/>
 </ui>

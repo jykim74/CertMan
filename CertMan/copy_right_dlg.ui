@@ -19,7 +19,7 @@
      <item row="0" column="0">
       <widget class="QLabel" name="mCopyRightLabel">
        <property name="text">
-        <string>CopyRight</string>
+        <string>Copyright</string>
        </property>
       </widget>
      </item>

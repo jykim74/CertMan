@@ -123,7 +123,7 @@ void RemoteDBDlg::clickConnect()
     ret = dbMgr->remoteOpen( strType, strHost, strUserName, strPasswd, strDBName );
     if( ret != 0 )
     {
-        manApplet->warningBox( tr( "failed to connect database"), this );
+        manApplet->warningBox( tr( "failed to connect to the database"), this );
         return;
     }
 

@@ -158,7 +158,7 @@
       </size>
      </property>
      <property name="currentIndex">
-      <number>3</number>
+      <number>4</number>
      </property>
      <property name="tabSpacing">
       <number>1</number>
@@ -168,7 +168,7 @@
        <rect>
         <x>0</x>
         <y>0</y>
-        <width>335</width>
+        <width>576</width>
         <height>345</height>
        </rect>
       </property>
@@ -614,7 +614,7 @@
        <rect>
         <x>0</x>
         <y>0</y>
-        <width>395</width>
+        <width>576</width>
         <height>304</height>
        </rect>
       </property>
@@ -1016,7 +1016,7 @@
        <rect>
         <x>0</x>
         <y>0</y>
-        <width>214</width>
+        <width>576</width>
         <height>339</height>
        </rect>
       </property>
@@ -1029,7 +1029,7 @@
          <item row="0" column="0">
           <widget class="QLabel" name="mEKULabel">
            <property name="text">
-            <string>Extend Key Usage</string>
+            <string>Extended Key Usage</string>
            </property>
           </widget>
          </item>
@@ -1425,12 +1425,12 @@
        <rect>
         <x>0</x>
         <y>0</y>
-        <width>507</width>
+        <width>576</width>
         <height>309</height>
        </rect>
       </property>
       <attribute name="label">
-       <string>Extension4 [ PolicyConstraint, PolicyMapping, NameConstraint ]</string>
+       <string>Extension4 [ PolicyConstraints, PolicyMappings, NameConstraints ]</string>
       </attribute>
       <layout class="QVBoxLayout" name="verticalLayout_6">
        <item>

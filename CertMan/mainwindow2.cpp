@@ -1062,7 +1062,7 @@ void MainWindow::viewHelpAbout( bool bChecked )
 
 void MainWindow::viewSetDefault()
 {
-    bool bVal = manApplet->yesOrCancelBox( tr( "Would you like to change to the initial toolbar view?"), this, true );
+    bool bVal = manApplet->yesOrCancelBox( tr( "Reset the toolbar to its default layout?"), this, true );
     if( bVal == false ) return;
 
     manApplet->settingsMgr()->clearViewValue(VIEW_FILE);

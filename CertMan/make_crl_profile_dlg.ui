@@ -11,7 +11,7 @@
    </rect>
   </property>
   <property name="windowTitle">
-   <string>Make CRL policy</string>
+   <string>Make CRL profile</string>
   </property>
   <layout class="QVBoxLayout" name="verticalLayout">
    <item>
@@ -23,7 +23,7 @@
       </sizepolicy>
      </property>
      <property name="currentIndex">
-      <number>0</number>
+      <number>1</number>
      </property>
      <widget class="QWidget" name="mBaseTab">
       <attribute name="title">
@@ -166,7 +166,7 @@
             <item row="0" column="0">
              <widget class="QCheckBox" name="mUseFromNowCheck">
               <property name="text">
-               <string>Use From Now</string>
+               <string>Start from now</string>
               </property>
              </widget>
             </item>
@@ -417,7 +417,7 @@
             <item row="0" column="2">
              <widget class="QCheckBox" name="mCRLNumAutoCheck">
               <property name="text">
-               <string>Auto ( Use Sequence )</string>
+               <string>Auto ( use sequence )</string>
               </property>
              </widget>
             </item>

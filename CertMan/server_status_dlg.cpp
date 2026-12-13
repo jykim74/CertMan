@@ -36,7 +36,7 @@ void ServerStatusDlg::refreshStatus()
 
     if( keys.size() == 0 )
     {
-        QString strLabel = tr("There is no list or ServerStatus is not set in settings" );
+        QString strLabel = tr("No servers to check. Configure server status in Settings." );
         QListWidgetItem *item = new QListWidgetItem( mServerList );
         item->setData( Qt::DisplayRole, strLabel );
         return;
