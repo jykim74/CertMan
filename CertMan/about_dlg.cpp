@@ -14,23 +14,20 @@ AboutDlg::AboutDlg(QWidget *parent) :
     QDialog(parent)
 {
     setupUi(this);
-    setWindowTitle(tr("About %1").arg(manApplet->getBrand()));
+    setWindowTitle(tr("About %1").arg(manApplet->getBrandMode()));
     setWindowFlags( (windowFlags() & ~Qt::WindowContextHelpButtonHint) | Qt::WindowStaysOnTopHint );
     initialize();
 
     connect( mCloseBtn, SIGNAL(clicked()), this, SLOT(close()));
     connect( mCopyRightText, SIGNAL(anchorClicked(QUrl)), this, SLOT(anchorClick(QUrl)));
 
-    if( manApplet->isPRO() )
+    if( manApplet->isENT() )
     {
         version_label_ = tr( "%1 [Version %2]").arg( "CertStudio PRO").arg(STRINGIZE(CERT_STUDIO_VERSION));
     }
     else
     {
-        if( manApplet->isLicense() )
-            version_label_ = tr( "%1 [Version %2]").arg(manApplet->getBrand()).arg(STRINGIZE(CERT_STUDIO_VERSION));
-        else
-            version_label_ = tr( "%1 [Unlicensed Version %2]").arg(manApplet->getBrand()).arg(STRINGIZE(CERT_STUDIO_VERSION));
+        version_label_ = tr( "%1 [Version %2]").arg(manApplet->getBrandMode()).arg(STRINGIZE(CERT_STUDIO_VERSION));
     }
 
 

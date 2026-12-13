@@ -430,7 +430,7 @@ void MakeCertProfileDlg::clickOK()
         dbMgr->delCertProfileExtensionList( profile_num_ );
         nProfileNum = profile_num_;
 
-        if( manApplet->isPRO() )
+        if( manApplet->isENT() )
             addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_MOD_CERT_PROFILE, "" );
 
     }
@@ -439,7 +439,7 @@ void MakeCertProfileDlg::clickOK()
         ret = dbMgr->addCertProfileRec( certProfileRec );
         if( ret != 0 ) goto end;
 
-        if( manApplet->isPRO() )
+        if( manApplet->isENT() )
             addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_ADD_CERT_PROFILE, "" );
 
     }

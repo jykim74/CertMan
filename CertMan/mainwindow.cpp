@@ -174,10 +174,8 @@ void MainWindow::closeEvent(QCloseEvent *event)
 
 void MainWindow::setTitle(const QString strName)
 {
-    QString strTitle = manApplet->getBrand();
+    QString strTitle = manApplet->getBrandMode();
 
-    if( manApplet->isLicense() == false )
-        strTitle += " (Unlicensed version)";
 
     if( strName.length() >= 1 )
         strTitle += QString( " - %1" ).arg( strName );
@@ -375,7 +373,7 @@ void MainWindow::createToolsActions()
     toolsMenu->addAction( reg_user_act_ );
     if( isView( ACT_TOOL_REG_USER ) ) tool_tool_->addAction( reg_user_act_ );
 
-    if( manApplet->isPRO() )
+    if( manApplet->isENT() )
     {
         const QIcon configIcon = QIcon::fromTheme( "make config", QIcon(":/images/config.png"));
         make_config_act_ = new QAction( configIcon, tr( "Make Config"), this );
@@ -508,7 +506,7 @@ void MainWindow::createDataActions()
     }
 
 
-    if( manApplet->isPRO() )
+    if( manApplet->isENT() )
     {
         const QIcon timeIcon = QIcon::fromTheme("Timestamp", QIcon(":/images/timestamp.png"));
         tsp_client_act_ = new QAction( timeIcon, tr("&TSP Client"), this);
@@ -632,7 +630,7 @@ void MainWindow::createHelpActions()
     help_tool_->setIconSize( QSize(TOOL_BAR_WIDTH, TOOL_BAR_HEIGHT));
     help_tool_->layout()->setSpacing(0);
 
-    if( manApplet->isPRO() )
+    if( manApplet->isENT() )
     {
         const QIcon statusIcon = QIcon::fromTheme("server-status", QIcon(":/images/server_status.png"));
         server_status_act_ = new QAction( statusIcon, tr("Server S&tatus"), this);
@@ -806,7 +804,7 @@ void MainWindow::showRightMenu(QPoint point)
         menu.addAction( tr( "View Certificate"), this, &MainWindow::viewCertificate );
         menu.addAction( tr("Delete Certificate" ), this, &MainWindow::deleteCertificate );
 
-        if( manApplet->isPRO() )
+        if( manApplet->isENT() )
         {
 #ifdef USE_OCSP
             menu.addAction( tr("Check OCSP"), this, &MainWindow::checkOCSP );
@@ -866,7 +864,7 @@ void MainWindow::showRightMenu(QPoint point)
         if( nStatus == JS_REC_STATUS_NOT_USED )
             menu.addAction(tr("Make Certificate"), this, &MainWindow::makeCertificate );
 
-        if( manApplet->isPRO() )
+        if( manApplet->isENT() )
         {
 #ifdef USE_SCEP
             menu.addAction(tr("Issue with SCEP"), this, &MainWindow::issueSCEP );
@@ -902,7 +900,7 @@ void MainWindow::showRightMenu(QPoint point)
         menu.addAction(tr("Delete User"), this, &MainWindow::deleteUser );
         menu.addAction(tr("Modify User"), this, &MainWindow::modifyUser );
 
-        if( manApplet->isPRO() )
+        if( manApplet->isENT() )
         {
 #ifdef USE_CMP
             menu.addAction(tr("Issue with CMP"), this, &MainWindow::issueCMP );
@@ -1064,7 +1062,7 @@ int MainWindow::openDB( const QString dbPath )
 
     left_model_->createTreeMenu();
 
-    if( manApplet->isPRO() == true )
+    if( manApplet->isENT() == true )
     {
         if( manApplet->trayIcon()->supportsMessages() )
             manApplet->trayIcon()->showMessage( "CertStudio", tr("The CertStudio is open"), QSystemTrayIcon::Information, 10000 );
@@ -1074,7 +1072,7 @@ int MainWindow::openDB( const QString dbPath )
     {
         setTitle( dbPath );
         adjustForCurrentFile( dbPath );
-        if( manApplet->isPRO() ) addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_OPENDB, "" );
+        if( manApplet->isENT() ) addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_OPENDB, "" );
         manApplet->setDBPath( dbPath );
     }
 
@@ -1250,7 +1248,7 @@ void MainWindow::logout()
         manApplet->clearPasswdKey();
         manApplet->messageBox( tr( "Database is closed"), this );
 
-        if( manApplet->isPRO() )
+        if( manApplet->isENT() )
             addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_LOGOUT, "" );
 
     }
@@ -1699,7 +1697,7 @@ void MainWindow::deleteConfig()
 
     manApplet->dbMgr()->delConfigRec( num );
 
-    if( manApplet->isPRO() )
+    if( manApplet->isENT() )
         addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_DEL_CONFIG, "" );
 
     createRightConfigList();
@@ -2595,7 +2593,7 @@ void MainWindow::deleteCertProfile()
     manApplet->dbMgr()->delCertProfile( num );
     manApplet->dbMgr()->delCertProfileExtensionList( num );
 
-    if( manApplet->isPRO() )
+    if( manApplet->isENT() )
         addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_DEL_CERT_PROFILE, "" );
 
 //    createRightCertProfileList();
@@ -2621,7 +2619,7 @@ void MainWindow::deleteCRLProfile()
     manApplet->dbMgr()->delCRLProfile( num );
     manApplet->dbMgr()->delCRLProfileExtensionList( num );
 
-    if( manApplet->isPRO() )
+    if( manApplet->isENT() )
         addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_DEL_CRL_PROFILE, "" );
 
 //    createRightCRLProfileList();
@@ -2790,7 +2788,7 @@ void MainWindow::deleteUser()
     manApplet->dbMgr()->delUserRec( num );
     manApplet->log( QString("UserNum:%1 is deleted").arg(num));
 
-    if( manApplet->isPRO() )
+    if( manApplet->isENT() )
         addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_DEL_USER, "" );
 
 
@@ -2835,7 +2833,7 @@ void MainWindow::deleteSigner()
     manApplet->dbMgr()->getSignerRec( num, signer );
     manApplet->dbMgr()->delSignerRec( num );
 
-    if( manApplet->isPRO() )
+    if( manApplet->isENT() )
         addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_DEL_SIGNER, "" );
 
 
@@ -5892,7 +5890,7 @@ void MainWindow::infoCertificate( int seq )
     info( QString("NotAfter      : %1\n").arg(sNotAfter));
     info( QString("KeyNum        : %1 = %2\n").arg( strKeyName, nFieldWidth ).arg(certRec.getKeyNum()));
 
-    if( manApplet->isPRO() )
+    if( manApplet->isENT() )
         info( QString("UserNum       : %1 | %2\n").arg( strUserName, nFieldWidth ).arg(certRec.getUserNum()));
 
     info( QString("SignAlgorithm : %1\n").arg(certRec.getSignAlg()));

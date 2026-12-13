@@ -127,7 +127,7 @@ void UserDlg::accept()
     JS_BIN_reset( &binRef );
 //    if( pHexRef ) JS_free( pHexRef );
 
-    if( manApplet->isPRO() )
+    if( manApplet->isENT() )
         addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_REG_USER, "" );
 
 
@@ -166,7 +166,7 @@ void UserDlg::initUI()
     connect( mAuthCodeBtn, SIGNAL(clicked()), this, SLOT(getAuthCode()));
     connect( mRegServerBtn, SIGNAL(clicked()), this, SLOT(regServer()));
 
-    if( manApplet->isPRO() == false )
+    if( manApplet->isENT() == false )
     {
         mRegServerBtn->hide();
     }

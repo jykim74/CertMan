@@ -95,6 +95,8 @@ void LCNInfoDlg::initialize()
         mCurExpireDateText->setText( expireTime.toString( "yyyy-MM-dd HH:mm:ss") );
     }
 
+    mMessageLabel->setText( tr("%1 version").arg( manApplet->getBrandMode() ) );
+
     if( manApplet->isLicense() )
     {
         ret = JS_LCN_IsValid( &sLicenseInfo, strEmail.toStdString().c_str(), JS_APP_NAME_CERT_STUDIO, SID_.toStdString().c_str(), time(NULL) );
@@ -112,13 +114,13 @@ void LCNInfoDlg::initialize()
             mUpdateBtn->hide();
         }
 
-        mMessageLabel->setText( tr("This is a licensed version of CertStudio") );
+
         mStopMessageCheck->hide();
     }
     else
     {
-        QString strMsg = tr( "This is an unlicensed version of CertStudio" );
         QString strAppend;
+        QString strMsg = mMessageLabel->text();
 
         if( sLicenseInfo.nVersion > 0 )
         {

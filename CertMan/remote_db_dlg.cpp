@@ -153,7 +153,7 @@ void RemoteDBDlg::clickConnect()
 
     manApplet->mainWindow()->getTreeModel()->createTreeMenu();
 
-    if( manApplet->isPRO() == true )
+    if( manApplet->isENT() == true )
     {
         if( manApplet->trayIcon()->supportsMessages() )
             manApplet->trayIcon()->showMessage( "CertStudio", tr("Database connection successful"), QSystemTrayIcon::Information, 10000 );

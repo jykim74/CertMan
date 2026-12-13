@@ -77,7 +77,7 @@ void ManTreeModel::createTreeMenu()
     pCSRItem->setType( CM_ITEM_TYPE_REQUEST );
     pTopItem->appendRow( pCSRItem );
 
-    if( manApplet->isPRO() )
+    if( manApplet->isENT() )
     {
         ManTreeItem *pManItem = new ManTreeItem( QString(tr("Manage")));
         pManItem->setIcon(QIcon(":/images/manage.png"));
@@ -177,7 +177,7 @@ void ManTreeModel::createTreeMenu()
     pImportCRLItem->setType( CM_ITEM_TYPE_IMPORT_CRL );
     pTopItem->appendRow( pImportCRLItem );
 
-    if( manApplet->isPRO() )
+    if( manApplet->isENT() )
     {
         ManTreeItem *pServiceItem = new ManTreeItem( QString( tr("Service") ));
         pServiceItem->setIcon(QIcon(":/images/group.png"));

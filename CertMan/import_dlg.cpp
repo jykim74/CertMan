@@ -266,7 +266,7 @@ void ImportDlg::initUI()
 
 void ImportDlg::initialize()
 {
-    if( manApplet->isPRO() == false )
+    if( manApplet->isENT() == false )
         mToKMSCheck->hide();
 
     if( manApplet->P11CTX() == NULL )
@@ -372,7 +372,7 @@ int ImportDlg::ImportKeyPair( const BIN *pPriKey, int nStatus )
     {
         if( nKeyType != JS_PKI_KEY_TYPE_RSA )
         {
-            manApplet->warnLog( tr("The unlicensed version supports only the RSA algorithm: %1").arg( nKeyType ), this );
+            manApplet->warnLog( tr("The lite version supports only the RSA algorithm: %1").arg( nKeyType ), this );
             ret = -1;
             goto end;
         }

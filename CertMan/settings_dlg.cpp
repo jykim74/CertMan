@@ -154,7 +154,7 @@ void SettingsDlg::updateSettings()
     if( language_changed && manApplet->yesOrNoBox(tr("The language has changed. Restart now to apply it?"), this, true))
         manApplet->restartApp();
 
-    if( manApplet->isPRO() )
+    if( manApplet->isENT() )
     {
         mgr->setKMIPUse( mKMIPGroup->isChecked() );
         mgr->setKMIPHost( mKMIPHostText->text() );
@@ -394,7 +394,7 @@ void SettingsDlg::clickRestoreDefaults()
     mgr->removeSet( kBehaviorGroup, kShowPriInfo );
     mgr->removeSet( kBehaviorGroup, kPriEncMethod );
 
-    if( manApplet->isPRO() == true )
+    if( manApplet->isENT() == true )
     {
         mgr->removeSet( kBehaviorGroup, kKMIPUse );
         mgr->removeSet( kBehaviorGroup, kKMIPHost );
@@ -509,7 +509,7 @@ void SettingsDlg::initialize()
     mPriEncMethodCombo->setCurrentText( mgr->getPriEncMethod() );
     mLangCombo->setCurrentIndex(I18NHelper::getInstance()->preferredLanguage());
 
-    if( manApplet->isPRO() )
+    if( manApplet->isENT() )
     {
         mKMIPGroup->setChecked( mgr->KMIPUse() );
 

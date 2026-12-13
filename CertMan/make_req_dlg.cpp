@@ -139,7 +139,7 @@ void MakeReqDlg::initialize()
     DBMgr* dbMgr = manApplet->dbMgr();
     if( dbMgr == NULL ) return;
 
-    if( manApplet->isPRO() == false )
+    if( manApplet->isENT() == false )
     {
         mKMIPCheck->hide();
     }
@@ -373,7 +373,7 @@ int MakeReqDlg::genKeyPair( KeyPairRec& keyPair )
     ret = manApplet->dbMgr()->addKeyPairRec( keyPair );
     if( ret == 0 )
     {
-        if( manApplet->isPRO() ) addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_GEN_KEY_PAIR, "" );
+        if( manApplet->isENT() ) addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_GEN_KEY_PAIR, "" );
     }
     else
     {
@@ -652,7 +652,7 @@ void MakeReqDlg::accept()
 
 
     dbMgr->modKeyPairStatus( keyRec.getNum(), JS_REC_STATUS_USED );
-    if( manApplet->isPRO() ) addAudit( dbMgr, JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_GEN_CSR, strDN );
+    if( manApplet->isENT() ) addAudit( dbMgr, JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_GEN_CSR, strDN );
 
 end :
     JS_BIN_reset( &binPri );

@@ -60,13 +60,15 @@ public:
     void clickRootTreeMenu( int nType, int nNum = -1 );
 
     static QString getBrand();
+    QString getBrandMode();
+
     void restartApp();
     void exitApp( int nNum = 0 );
 
     QString getDBPath();
     void setDBPath( const QString strPath );
 
-    bool isPRO() { return is_pro_; };
+    bool isENT() { return is_ent_; };
     bool isDBOpen();
     bool isLicense() { return  is_license_; };
 
@@ -109,7 +111,7 @@ private:
 
     void*       p11_ctx_;
 
-    bool is_pro_;
+    bool is_ent_;
     bool is_license_;
     JS_LICENSE_INFO license_info_;
 

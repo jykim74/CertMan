@@ -354,7 +354,7 @@ void ExportDlg::clickOK()
     {
         if( data_type_ != DataCRL && key_type_ != JS_PKI_KEY_TYPE_RSA )
         {
-            manApplet->warnLog( tr("The unlicensed version supports only the RSA algorithm: %1").arg( key_type_ ), this );
+            manApplet->warnLog( tr("The lite version supports only the RSA algorithm: %1").arg( key_type_ ), this );
             return;
         }
     }

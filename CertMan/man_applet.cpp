@@ -49,10 +49,10 @@ ManApplet *manApplet;
 
 ManApplet::ManApplet(QObject *parent) : QObject(parent)
 {
-#ifdef JS_PRO
-    is_pro_ = true;
+#ifdef JK_ENT
+    is_ent_ = true;
 #else
-    is_pro_ = false;
+    is_ent_ = false;
 #endif
 
     settings_mgr_ = new SettingsMgr;
@@ -76,7 +76,7 @@ ManApplet::ManApplet(QObject *parent) : QObject(parent)
     }
 #endif
 
-    if( is_pro_ == true )
+    if( is_ent_ == true )
     {
         if( settings_mgr_->serverStatus() )
             ServerStatusService::instance()->start(settings_mgr_);
@@ -90,7 +90,7 @@ ManApplet::~ManApplet()
 #endif
 
     if( main_win_ != nullptr ) delete main_win_;
-    if( is_pro_ == true )
+    if( is_ent_ == true )
     {
         if( tray_icon_ != nullptr ) delete tray_icon_;
     }
@@ -151,7 +151,7 @@ void ManApplet::start()
 
     db_mgr_ = new DBMgr;
 
-    if( is_pro_ == true )
+    if( is_ent_ == true )
     {
         tray_icon_ = new ManTrayIcon;
         tray_icon_->show();
@@ -163,7 +163,6 @@ void ManApplet::start()
     }
     else
     {
-        info( "The CertStudio is unlicensed" );
         time_t tLastTime = manApplet->settings_mgr_->getStopMessage();
         if( tLastTime > 0 )
         {
@@ -187,10 +186,10 @@ void ManApplet::start()
     QString strVersion = STRINGIZE(CERT_STUDIO_VERSION);
     log( "======================================================");
 
-    if( manApplet->isPRO() )
-        log( QString( "== Start CertStudio PRO Version: %1" ).arg( strVersion ));
+    if( manApplet->isENT() )
+        log( QString( "== Start CertStudio ENT Version: %1" ).arg( strVersion ));
     else
-        log( QString( "== Start CertStudio Version: %1" ).arg( strVersion ));
+        log( QString( "== Start %1 Version: %2" ).arg( getBrandMode() ).arg( strVersion ));
 
     log( "======================================================");
 
@@ -327,7 +326,7 @@ int ManApplet::checkLicense()
     time_t now_t = time(NULL);
     QString strSID = GetSystemID();
 
-    if( is_pro_ == true )
+    if( is_ent_ == true )
     {
         is_license_ = true;
         return is_license_;
@@ -423,6 +422,18 @@ void ManApplet::exitApp( int nNum )
 QString ManApplet::getBrand()
 {
     return QString::fromUtf8( JS_APP_NAME_CERT_STUDIO );
+}
+
+QString ManApplet::getBrandMode()
+{
+    QString strBrand = getBrand();
+
+    if( isLicense() == true )
+        strBrand += " Pro";
+    else
+        strBrand += " Lite";
+
+    return strBrand;
 }
 
 QString ManApplet::getDBPath()

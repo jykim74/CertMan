@@ -95,7 +95,7 @@ void MainWindow::createViewActions()
     QMenu *serverMenu = NULL;
     QMenu *serviceMenu = viewMenu->addMenu( tr( "Service ToolBar" ));
 
-    if( manApplet->isPRO() )
+    if( manApplet->isENT() )
     {
         serverMenu = viewMenu->addMenu( tr( "Server ToolBar" ));
     }
@@ -151,7 +151,7 @@ void MainWindow::createViewActions()
     connect( toolRegUserAct, &QAction::triggered, this, &MainWindow::viewToolRegUser );
     toolMenu->addAction( toolRegUserAct );
 
-    if( manApplet->isPRO() == true )
+    if( manApplet->isENT() == true )
     {
         QAction *toolMakeConfigAct = new QAction( tr( "Make Config" ), this );
         bVal = isView( ACT_TOOL_MAKE_CONFIG );
@@ -252,7 +252,7 @@ void MainWindow::createViewActions()
     connect( dataChangePasswdAct, &QAction::triggered, this, &MainWindow::viewDataChangePasswd );
     dataMenu->addAction( dataChangePasswdAct );
 
-    if( manApplet->isPRO() )
+    if( manApplet->isENT() )
     {
         QAction *dataTSPClientAct = new QAction( tr( "TSP Client" ), this );
         bVal = isView( ACT_DATA_IMPORT_DATA );

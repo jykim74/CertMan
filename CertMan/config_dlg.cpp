@@ -114,14 +114,14 @@ void ConfigDlg::clickOK()
     if( cur_num_ > 0 )
     {
         dbMgr->modConfigRec( cur_num_, config );
-        if( manApplet->isPRO() )
+        if( manApplet->isENT() )
             addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_MOD_CONFIG, "" );
 
     }
     else
     {
         dbMgr->addConfigRec( config );
-        if( manApplet->isPRO() )
+        if( manApplet->isENT() )
             addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_ADD_CONFIG, "" );
     }
 

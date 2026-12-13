@@ -152,7 +152,7 @@ void AdminDlg::clickRegister()
 //    manApplet->mainWindow()->createRightAdminList();
     manApplet->clickTreeMenu( CM_ITEM_TYPE_ADMIN );
 
-    if( manApplet->isPRO() )
+    if( manApplet->isENT() )
         addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_REG_ADMIN, "" );
 
     QDialog::accept();
@@ -171,7 +171,7 @@ void AdminDlg::clickDelete()
 //    manApplet->mainWindow()->createRightAdminList();
     manApplet->clickTreeMenu( CM_ITEM_TYPE_ADMIN );
 
-    if( manApplet->isPRO() )
+    if( manApplet->isENT() )
         addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_DEL_ADMIN, "" );
 
     QDialog::accept();
@@ -233,7 +233,7 @@ void AdminDlg::clickModify()
 //    manApplet->mainWindow()->createRightAdminList();
     manApplet->clickTreeMenu( CM_ITEM_TYPE_ADMIN );
 
-    if( manApplet->isPRO() )
+    if( manApplet->isENT() )
         addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_MOD_ADMIN, "" );
 
     QDialog::accept();

@@ -73,7 +73,7 @@ MakeCertDlg::MakeCertDlg(QWidget *parent) :
     mReqGroup->layout()->setSpacing(5);
     mReqGroup->layout()->setMargin(5);
 #endif
-    if( manApplet->isPRO() == false )
+    if( manApplet->isENT() == false )
     {
         mUserGroup->hide();
         resize( width(), height() - 120 );
@@ -779,7 +779,7 @@ void MakeCertDlg::accept()
 
     if( reqRec.getSeq() > 0 ) dbMgr->modReqStatus( reqRec.getSeq(), 1 );
 
-    if( manApplet->isPRO() )
+    if( manApplet->isENT() )
     {
         userRec.setName( mUserNameText->text() );
         userRec.setSSN( mSSNText->text() );
