@@ -31,11 +31,11 @@ namespace  {
 }
 
 QString getAppcastURI() {
-    QString url_from_env = qgetenv("CERT_MAN_APPCAST_URI");
+    QString url_from_env = qgetenv("CERT_STUDIO_APPCAST_URI");
 
     if( !url_from_env.isEmpty() )
     {
-        qWarning( "winsparkle: using app cast url from CERT_MAN_APPCAST_URI: "
+        qWarning( "winsparkle: using app cast url from CERT_STUDIO_APPCAST_URI: "
                   "%s", url_from_env.toUtf8().data() );
 
         return url_from_env;

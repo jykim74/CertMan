@@ -3,7 +3,7 @@
 
   <String Id="AppName">CertStudio</String>
   <String Id="PackageDescription">CertStudio Installer</String>
-  <String Id="PackageComments">CertMan Installer</String>
+  <String Id="PackageComments">CertStudio Installer</String>
   <String Id="Manufacturer">JKLab</String>
   <String Id="DowngradeErrorMessage">A more up-to-date version of CertStudio is detected on your machine. The installer will now quit</String>
   <String Id="UninstallCertStudio">Uninstall CertStudio</String>

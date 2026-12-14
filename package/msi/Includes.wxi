@@ -6,7 +6,7 @@
   <?define ProductGuid="75409269-5ECF-4403-90EE-26122850753B" ?> <!-- Version 1.0.0-->
 
   <?define CurrentUpdateGuid="51BD6738-571D-490C-AB88-5A8BA063EB41" ?>
-  <?define GuidOfCustomComponent="51BD6738-571D-490C-AB88-5A8BA063EB41" ?>
-  <?define GuidOfAutoStartComponent="51BD6738-571D-490C-AB88-5A8BA063EB41" ?>
-  <?define GuidOfStartMenuShortCutComponent="51BD6738-571D-490C-AB88-5A8BA063EB41" ?>
+  <?define GuidOfCustomComponent="51BD6738-571D-490C-AB88-5A8BA063EB42" ?>
+  <?define GuidOfAutoStartComponent="51BD6738-571D-490C-AB88-5A8BA063EB43" ?>
+  <?define GuidOfStartMenuShortCutComponent="51BD6738-571D-490C-AB88-5A8BA063EB44" ?>
 </Include>
