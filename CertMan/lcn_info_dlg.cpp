@@ -99,7 +99,7 @@ void LCNInfoDlg::initialize()
         mRemoveBtn->hide();
     }
 
-    mMessageLabel->setText( tr("%1 version").arg( manApplet->getBrandMode() ) );
+    mMessageLabel->setText( tr("This is the %1 edition").arg( manApplet->getBrandMode() ) );
 
     if( manApplet->isLicense() )
     {
@@ -137,10 +137,6 @@ void LCNInfoDlg::initialize()
             mCurEmailText->setStyleSheet( "color: grey;" );
             mCurIssueDateText->setStyleSheet( "color: grey;" );
             mCurExpireDateText->setStyleSheet( "color: grey;" );
-        }
-        else
-        {
-            strAppend = tr( "[No license]" );
         }
 
         strMsg += "\n";
