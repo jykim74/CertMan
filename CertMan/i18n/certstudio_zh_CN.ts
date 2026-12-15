@@ -2178,7 +2178,7 @@
     </message>
     <message>
         <location filename="../lcn_info_dlg.ui" line="419"/>
-        <location filename="../lcn_info_dlg.cpp" line="772"/>
+        <location filename="../lcn_info_dlg.cpp" line="768"/>
         <source>Get</source>
         <translation>导入</translation>
     </message>
@@ -2247,18 +2247,17 @@
         <translation>[到期日: %1]</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="143"/>
         <source>[No license]</source>
-        <translation>[无许可证]</translation>
+        <translation type="vanished">[无许可证]</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="228"/>
+        <location filename="../lcn_info_dlg.cpp" line="224"/>
         <source>Notice: </source>
         <translation>通知:</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="465"/>
-        <location filename="../lcn_info_dlg.cpp" line="551"/>
+        <location filename="../lcn_info_dlg.cpp" line="461"/>
+        <location filename="../lcn_info_dlg.cpp" line="547"/>
         <source>This service is not yet supported.</source>
         <translation>尚不支持此服务</translation>
     </message>
@@ -2275,17 +2274,17 @@
         <translation type="vanished">这是 CertStudio 的未授权版本</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="557"/>
+        <location filename="../lcn_info_dlg.cpp" line="553"/>
         <source>Please enter an email</source>
         <translation>请输入电子邮件</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="564"/>
+        <location filename="../lcn_info_dlg.cpp" line="560"/>
         <source>Please enter a license key</source>
         <translation>请输入许可证密钥</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="572"/>
+        <location filename="../lcn_info_dlg.cpp" line="568"/>
         <source>failed to get license %1 : %2</source>
         <translation>获取许可证失败 %1 : %2</translation>
     </message>
@@ -2294,12 +2293,12 @@
         <translation type="vanished">许可证无效 [%1]</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="647"/>
+        <location filename="../lcn_info_dlg.cpp" line="643"/>
         <source>An email address is required to issue a free license.</source>
         <translation>申请免费许可证需要电子邮件地址</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="652"/>
+        <location filename="../lcn_info_dlg.cpp" line="648"/>
         <source>Would you like to request a free license?</source>
         <translation>是否申请免费许可证?</translation>
     </message>
@@ -2308,22 +2307,27 @@
         <translation type="vanished">请输入电子邮件</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="658"/>
+        <location filename="../lcn_info_dlg.cpp" line="102"/>
+        <source>This is the %1 edition</source>
+        <translation>这是 %1 版</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="654"/>
         <source>failed to get free license %1 : %2</source>
         <translation>获取免费许可证失败 %1 : %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="671"/>
+        <location filename="../lcn_info_dlg.cpp" line="667"/>
         <source>A free license has been issued. Restart to apply it?</source>
         <translation>免费许可证已签发。是否重新启动?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="707"/>
+        <location filename="../lcn_info_dlg.cpp" line="703"/>
         <source>failed to renew the license %1 : %2</source>
         <translation>更新许可证失败 %1 : %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="768"/>
+        <location filename="../lcn_info_dlg.cpp" line="764"/>
         <source>Find</source>
         <translation>浏览</translation>
     </message>
@@ -2336,17 +2340,17 @@
         <translation type="vanished">许可证无效: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="751"/>
+        <location filename="../lcn_info_dlg.cpp" line="747"/>
         <source>Are you sure you want to remove invalid license information?</source>
         <translation>是否移除无效的许可证信息?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="758"/>
+        <location filename="../lcn_info_dlg.cpp" line="754"/>
         <source>Remove invalid license settings</source>
         <translation>移除无效的许可证设置</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="584"/>
+        <location filename="../lcn_info_dlg.cpp" line="580"/>
         <source>failed to parse license file [%1]</source>
         <translation>解析许可证文件失败 [%1]</translation>
     </message>
@@ -2355,34 +2359,33 @@
         <translation type="vanished">许可证无效: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="718"/>
+        <location filename="../lcn_info_dlg.cpp" line="714"/>
         <source>Your current license has a longer usage period.</source>
         <translation>当前许可证的使用期限更长</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="626"/>
-        <location filename="../lcn_info_dlg.cpp" line="742"/>
+        <location filename="../lcn_info_dlg.cpp" line="622"/>
+        <location filename="../lcn_info_dlg.cpp" line="738"/>
         <source>The license has changed. Restart now to apply it?</source>
         <translation>许可证已更改。是否重新启动以应用?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="102"/>
         <source>%1 version</source>
-        <translation>%1 版本</translation>
+        <translation type="vanished">%1 版本</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="593"/>
-        <location filename="../lcn_info_dlg.cpp" line="731"/>
+        <location filename="../lcn_info_dlg.cpp" line="589"/>
+        <location filename="../lcn_info_dlg.cpp" line="727"/>
         <source>The license is invalid: %1</source>
         <translation>许可证无效: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="607"/>
+        <location filename="../lcn_info_dlg.cpp" line="603"/>
         <source>Your current license is valid longer than the new one.</source>
         <translation>当前许可证的有效期比新许可证更长。</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="695"/>
+        <location filename="../lcn_info_dlg.cpp" line="691"/>
         <source>There is currently no license.</source>
         <translation>当前没有许可证</translation>
     </message>

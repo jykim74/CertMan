@@ -2178,7 +2178,7 @@
     </message>
     <message>
         <location filename="../lcn_info_dlg.ui" line="419"/>
-        <location filename="../lcn_info_dlg.cpp" line="772"/>
+        <location filename="../lcn_info_dlg.cpp" line="768"/>
         <source>Get</source>
         <translation>Importieren</translation>
     </message>
@@ -2247,18 +2247,17 @@
         <translation>[Ablaufdatum: %1]</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="143"/>
         <source>[No license]</source>
-        <translation>[Keine Lizenz]</translation>
+        <translation type="vanished">[Keine Lizenz]</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="228"/>
+        <location filename="../lcn_info_dlg.cpp" line="224"/>
         <source>Notice: </source>
         <translation>Hinweis:</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="465"/>
-        <location filename="../lcn_info_dlg.cpp" line="551"/>
+        <location filename="../lcn_info_dlg.cpp" line="461"/>
+        <location filename="../lcn_info_dlg.cpp" line="547"/>
         <source>This service is not yet supported.</source>
         <translation>Dieser Dienst wird noch nicht unterstützt</translation>
     </message>
@@ -2275,17 +2274,17 @@
         <translation type="vanished">Dies ist eine nicht lizenzierte Version von CertStudio</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="557"/>
+        <location filename="../lcn_info_dlg.cpp" line="553"/>
         <source>Please enter an email</source>
         <translation>Bitte E-Mail-Adresse eingeben</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="564"/>
+        <location filename="../lcn_info_dlg.cpp" line="560"/>
         <source>Please enter a license key</source>
         <translation>Bitte Lizenzschlüssel eingeben</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="572"/>
+        <location filename="../lcn_info_dlg.cpp" line="568"/>
         <source>failed to get license %1 : %2</source>
         <translation>Abrufen der Lizenz fehlgeschlagen %1 : %2</translation>
     </message>
@@ -2294,12 +2293,12 @@
         <translation type="vanished">Die Lizenz ist ungültig [%1]</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="647"/>
+        <location filename="../lcn_info_dlg.cpp" line="643"/>
         <source>An email address is required to issue a free license.</source>
         <translation>Für eine kostenlose Lizenz ist eine E-Mail-Adresse erforderlich</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="652"/>
+        <location filename="../lcn_info_dlg.cpp" line="648"/>
         <source>Would you like to request a free license?</source>
         <translation>Kostenlose Lizenz anfordern?</translation>
     </message>
@@ -2308,22 +2307,27 @@
         <translation type="vanished">Bitte E-Mail-Adresse eingeben</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="658"/>
+        <location filename="../lcn_info_dlg.cpp" line="102"/>
+        <source>This is the %1 edition</source>
+        <translation>Dies ist die %1-Edition</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="654"/>
         <source>failed to get free license %1 : %2</source>
         <translation>Abrufen der kostenlosen Lizenz fehlgeschlagen %1 : %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="671"/>
+        <location filename="../lcn_info_dlg.cpp" line="667"/>
         <source>A free license has been issued. Restart to apply it?</source>
         <translation>Die kostenlose Lizenz wurde ausgestellt. Jetzt neu starten?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="707"/>
+        <location filename="../lcn_info_dlg.cpp" line="703"/>
         <source>failed to renew the license %1 : %2</source>
         <translation>Erneuern der Lizenz fehlgeschlagen %1 : %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="768"/>
+        <location filename="../lcn_info_dlg.cpp" line="764"/>
         <source>Find</source>
         <translation>Durchsuchen</translation>
     </message>
@@ -2336,17 +2340,17 @@
         <translation type="vanished">Die Lizenz ist ungültig: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="751"/>
+        <location filename="../lcn_info_dlg.cpp" line="747"/>
         <source>Are you sure you want to remove invalid license information?</source>
         <translation>Ungültige Lizenzinformationen entfernen?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="758"/>
+        <location filename="../lcn_info_dlg.cpp" line="754"/>
         <source>Remove invalid license settings</source>
         <translation>Ungültige Lizenzeinstellungen entfernen</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="584"/>
+        <location filename="../lcn_info_dlg.cpp" line="580"/>
         <source>failed to parse license file [%1]</source>
         <translation>Parsen der Lizenzdatei fehlgeschlagen [%1]</translation>
     </message>
@@ -2355,34 +2359,33 @@
         <translation type="vanished">Die Lizenz ist ungültig: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="718"/>
+        <location filename="../lcn_info_dlg.cpp" line="714"/>
         <source>Your current license has a longer usage period.</source>
         <translation>Die aktuelle Lizenz hat eine längere Laufzeit</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="626"/>
-        <location filename="../lcn_info_dlg.cpp" line="742"/>
+        <location filename="../lcn_info_dlg.cpp" line="622"/>
+        <location filename="../lcn_info_dlg.cpp" line="738"/>
         <source>The license has changed. Restart now to apply it?</source>
         <translation>Die Lizenz wurde geändert. Jetzt neu starten, um sie zu übernehmen?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="102"/>
         <source>%1 version</source>
-        <translation>%1-Version</translation>
+        <translation type="vanished">%1-Version</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="593"/>
-        <location filename="../lcn_info_dlg.cpp" line="731"/>
+        <location filename="../lcn_info_dlg.cpp" line="589"/>
+        <location filename="../lcn_info_dlg.cpp" line="727"/>
         <source>The license is invalid: %1</source>
         <translation>Die Lizenz ist ungültig: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="607"/>
+        <location filename="../lcn_info_dlg.cpp" line="603"/>
         <source>Your current license is valid longer than the new one.</source>
         <translation>Die aktuelle Lizenz ist länger gültig als die neue.</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="695"/>
+        <location filename="../lcn_info_dlg.cpp" line="691"/>
         <source>There is currently no license.</source>
         <translation>Derzeit ist keine Lizenz vorhanden</translation>
     </message>

@@ -2178,7 +2178,7 @@
     </message>
     <message>
         <location filename="../lcn_info_dlg.ui" line="419"/>
-        <location filename="../lcn_info_dlg.cpp" line="772"/>
+        <location filename="../lcn_info_dlg.cpp" line="768"/>
         <source>Get</source>
         <translation>インポート</translation>
     </message>
@@ -2247,18 +2247,17 @@
         <translation>[有効期限: %1]</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="143"/>
         <source>[No license]</source>
-        <translation>[ライセンスなし]</translation>
+        <translation type="vanished">[ライセンスなし]</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="228"/>
+        <location filename="../lcn_info_dlg.cpp" line="224"/>
         <source>Notice: </source>
         <translation>お知らせ:</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="465"/>
-        <location filename="../lcn_info_dlg.cpp" line="551"/>
+        <location filename="../lcn_info_dlg.cpp" line="461"/>
+        <location filename="../lcn_info_dlg.cpp" line="547"/>
         <source>This service is not yet supported.</source>
         <translation>まだサポートしていないサービスです</translation>
     </message>
@@ -2275,17 +2274,17 @@
         <translation type="vanished">これはライセンスのない CertStudio です</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="557"/>
+        <location filename="../lcn_info_dlg.cpp" line="553"/>
         <source>Please enter an email</source>
         <translation>メールアドレスを入力してください</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="564"/>
+        <location filename="../lcn_info_dlg.cpp" line="560"/>
         <source>Please enter a license key</source>
         <translation>ライセンスキーを入力してください</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="572"/>
+        <location filename="../lcn_info_dlg.cpp" line="568"/>
         <source>failed to get license %1 : %2</source>
         <translation>ライセンス取得失敗 %1 : %2</translation>
     </message>
@@ -2294,12 +2293,12 @@
         <translation type="vanished">ライセンスが無効です [%1]</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="647"/>
+        <location filename="../lcn_info_dlg.cpp" line="643"/>
         <source>An email address is required to issue a free license.</source>
         <translation>無料ライセンスの発行にはメールアドレスが必要です</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="652"/>
+        <location filename="../lcn_info_dlg.cpp" line="648"/>
         <source>Would you like to request a free license?</source>
         <translation>無料ライセンスを要求しますか?</translation>
     </message>
@@ -2308,22 +2307,27 @@
         <translation type="vanished">メールアドレスを入力してください</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="658"/>
+        <location filename="../lcn_info_dlg.cpp" line="102"/>
+        <source>This is the %1 edition</source>
+        <translation>%1 エディションです</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="654"/>
         <source>failed to get free license %1 : %2</source>
         <translation>無料ライセンス取得失敗 %1 : %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="671"/>
+        <location filename="../lcn_info_dlg.cpp" line="667"/>
         <source>A free license has been issued. Restart to apply it?</source>
         <translation>無料ライセンスが発行されました。再起動しますか?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="707"/>
+        <location filename="../lcn_info_dlg.cpp" line="703"/>
         <source>failed to renew the license %1 : %2</source>
         <translation>ライセンスの更新に失敗しました %1 : %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="768"/>
+        <location filename="../lcn_info_dlg.cpp" line="764"/>
         <source>Find</source>
         <translation>参照</translation>
     </message>
@@ -2336,17 +2340,17 @@
         <translation type="vanished">ライセンスが無効です: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="751"/>
+        <location filename="../lcn_info_dlg.cpp" line="747"/>
         <source>Are you sure you want to remove invalid license information?</source>
         <translation>無効なライセンス情報を削除しますか?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="758"/>
+        <location filename="../lcn_info_dlg.cpp" line="754"/>
         <source>Remove invalid license settings</source>
         <translation>無効なライセンス設定を削除</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="584"/>
+        <location filename="../lcn_info_dlg.cpp" line="580"/>
         <source>failed to parse license file [%1]</source>
         <translation>ライセンスファイルのパースに失敗 [%1]</translation>
     </message>
@@ -2355,34 +2359,33 @@
         <translation type="vanished">ライセンスが無効です: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="718"/>
+        <location filename="../lcn_info_dlg.cpp" line="714"/>
         <source>Your current license has a longer usage period.</source>
         <translation>現在のライセンスの方が使用期間が長いライセンスです</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="626"/>
-        <location filename="../lcn_info_dlg.cpp" line="742"/>
+        <location filename="../lcn_info_dlg.cpp" line="622"/>
+        <location filename="../lcn_info_dlg.cpp" line="738"/>
         <source>The license has changed. Restart now to apply it?</source>
         <translation>ライセンスが変更されました。適用するために再起動しますか?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="102"/>
         <source>%1 version</source>
-        <translation>%1 バージョン</translation>
+        <translation type="vanished">%1 バージョン</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="593"/>
-        <location filename="../lcn_info_dlg.cpp" line="731"/>
+        <location filename="../lcn_info_dlg.cpp" line="589"/>
+        <location filename="../lcn_info_dlg.cpp" line="727"/>
         <source>The license is invalid: %1</source>
         <translation>ライセンスが無効です: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="607"/>
+        <location filename="../lcn_info_dlg.cpp" line="603"/>
         <source>Your current license is valid longer than the new one.</source>
         <translation>現在のライセンスは新しいライセンスより有効期間が長いです。</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="695"/>
+        <location filename="../lcn_info_dlg.cpp" line="691"/>
         <source>There is currently no license.</source>
         <translation>現在ライセンスがありません</translation>
     </message>
