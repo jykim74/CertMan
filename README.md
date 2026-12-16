@@ -2,13 +2,13 @@
 
 CertStudio is a desktop application for managing X.509 certificates and related PKI data. It helps users generate and inspect key pairs, certificate signing requests (CSRs), certificates, and certificate revocation lists (CRLs), and organize those records in a database. It also includes tools for certificate profiles, revocation workflows, importing and exporting data, and running selected PKI services.
 
-![CertStudio main window](https://jykim74.github.io/certman_manual/images/mainwindow.png)
+![CertStudio main window](https://jykim74.github.io/certstudio_man/images/mainwindow.png)
 
 ## Download
 
 Executable files are available for download for Windows, macOS (Intel), and Linux 64-bit.
 
-[CertStudio Download](https://jykim74.github.io/wiki/certman/download/)
+[CertStudio Download](https://jykim74.github.io/jklab/certstudio/download/)
 
 ## What you can do
 
