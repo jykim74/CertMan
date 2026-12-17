@@ -275,6 +275,8 @@ void MakeCertDlg::accept()
             mCSRFilePathText->setFocus();
             return;
         }
+
+        strIssuerNum = mIssuerNumText->text();
     }
     else
     {
