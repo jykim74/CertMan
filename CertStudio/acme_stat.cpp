@@ -16,6 +16,7 @@ ACMEStat::ACMEStat()
     auths_.clear();
     challs_.clear();
     orders_.clear();
+    valid_time_ = 0;
 }
 
 // 복사 생성자
@@ -30,6 +31,7 @@ ACMEStat::ACMEStat(const ACMEStat& other)
     auths_ = other.auths_;
     challs_ = other.challs_;
     orders_ = other.orders_;
+    valid_time_ = other.valid_time_;
 }
 
 // 대입 연산자
@@ -47,6 +49,7 @@ ACMEStat& ACMEStat::operator=(const ACMEStat& other)
         auths_ = other.auths_;
         challs_ = other.challs_;
         orders_ = other.orders_;
+        valid_time_ = other.valid_time_;
     }
 
     return *this;

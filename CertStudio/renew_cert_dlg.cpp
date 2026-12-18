@@ -144,7 +144,7 @@ void RenewCertDlg::accept()
     time_t now_t = time(NULL);
     time_t notBefore = -1;
     time_t notAfter = -1;
-    const char *pSerial = NULL;
+    QString strSerial;
     QString strKeyAlg;
 
     int nRenewCertNum = -1;
@@ -155,6 +155,8 @@ void RenewCertDlg::accept()
     DBMgr* dbMgr = manApplet->dbMgr();
     memset( &sCertInfo, 0x00, sizeof(sCertInfo));
     memset( &sMadeCertInfo, 0x00, sizeof(sMadeCertInfo));
+
+    strSerial = mSerialText->text();
 
     dbMgr->getCertRec( cert_num_, cert );
 
@@ -269,8 +271,6 @@ void RenewCertDlg::accept()
         }
     }
 \
-    if( mSerialText->text().length() > 0 )
-        pSerial = mSerialText->text().toStdString().c_str();
 
     strKeyAlg = keyPair.getAlg();
 
@@ -306,7 +306,7 @@ void RenewCertDlg::accept()
 
         JS_BIN_decodeHex( keyPair.getPrivateKey().toStdString().c_str(), &binID  );
 
-        ret = JS_PKI_renewCertificateByP11( &binCert, &binSignCert, &binID, pP11CTX, notBefore, notAfter, pSerial, &binRenewCert );
+        ret = JS_PKI_renewCertificateByP11( &binCert, &binSignCert, &binID, pP11CTX, notBefore, notAfter, strSerial.toStdString().c_str(), &binRenewCert );
 
         JS_PKCS11_Logout( pP11CTX );
         JS_PKCS11_CloseSession( pP11CTX );
@@ -328,7 +328,7 @@ void RenewCertDlg::accept()
 
         if( ret == 0 )
         {
-            ret = JS_PKI_renewCertificateByKMIP( &binCert, &binSignCert, &binID, pSSL, pAuth, notBefore, notAfter, pSerial, &binRenewCert );
+            ret = JS_PKI_renewCertificateByKMIP( &binCert, &binSignCert, &binID, pSSL, pAuth, notBefore, notAfter, strSerial.toStdString().c_str(), &binRenewCert );
         }
 
         if( pSSL ) JS_SSL_clear( pSSL );
@@ -344,7 +344,7 @@ void RenewCertDlg::accept()
     {
         manApplet->getPriKey( keyPair.getPrivateKey(), &binSignPri );
 
-        ret = JS_PKI_renewCertificate( &binCert, &binSignPri, notBefore, notAfter, pSerial, &binRenewCert );
+        ret = JS_PKI_renewCertificate( &binCert, &binSignPri, notBefore, notAfter, strSerial.toStdString().c_str(), &binRenewCert );
     }
 
     if( ret != 0 )

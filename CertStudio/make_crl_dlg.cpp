@@ -251,7 +251,7 @@ void MakeCRLDlg::accept()
     for( int i = 0; i < revokeList.size(); i++ )
     {
         JRevokeInfo sRevokeInfo;
-        const char *pSerial = NULL;
+        QString strSerial;
         time_t tRevokeDate = -1;
         int nReason = -1;
         JExtensionInfo sExtReason;
@@ -262,7 +262,7 @@ void MakeCRLDlg::accept()
         memset( &sRevokeInfo, 0x00, sizeof(sRevokeInfo) );
         memset( &sExtReason, 0x00, sizeof(sExtReason) );
 
-        pSerial = revoke.getSerial().toStdString().c_str();
+        strSerial = revoke.getSerial();
         nReason = revoke.getReason();
         tRevokeDate = revoke.getRevokeDate();
 
@@ -273,7 +273,7 @@ void MakeCRLDlg::accept()
 
         transExtInfoFromDBRec( &sExtReason, profileReason );
 
-        JS_PKI_setRevokeInfo( &sRevokeInfo, pSerial, tRevokeDate, &sExtReason );
+        JS_PKI_setRevokeInfo( &sRevokeInfo, strSerial.toStdString().c_str(), tRevokeDate, &sExtReason );
 
         if( pRevokeInfoList == NULL )
             JS_PKI_createRevokeInfoList( &sRevokeInfo, &pRevokeInfoList );

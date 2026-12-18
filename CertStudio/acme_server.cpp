@@ -19,6 +19,8 @@
 #include "js_http.h"
 #include "js_dns.h"
 #include "js_net.h"
+#include "js_cms.h"
+#include "js_pkcs7.h"
 
 #include "db_mgr.h"
 #include "audit_rec.h"
@@ -987,7 +989,7 @@ int ACMEServer::readReady()
         ret = procEST( path_.toStdString().c_str(), &binReq, &binRsp );
         if( ret != 0 )
         {
-            elog( QString( "fail procCMP(%1)" ).arg( JERR(ret)) );
+            elog( QString( "fail procEST(%1)" ).arg( JERR(ret)) );
             goto end;
         }
 
@@ -1538,19 +1540,24 @@ int ACMEServer::runEST_SimpleEnroll( const BIN *pReq, BIN *pRsp )
     int nType = -1;
     BIN binCSR = {0,0};
     BIN binNewCert = {0,0};
-    char *pPEM = NULL;
+    BIN binSigned = {0,0};
+
+    char *pBase64 = NULL;
 
     JS_BIN_string( pReq, &pCSR );
-    JS_BIN_decodePEM( pCSR, &nType, &binCSR );
+//    JS_BIN_decodePEM( pCSR, &nType, &binCSR );
+    JS_BIN_decodeBase64( pCSR, &binCSR );
 
     ret = issueCert( &binCSR, &binNewCert );
     if( ret != 0 ) goto end;
 
-    JS_BIN_encodePEM( JS_PEM_TYPE_CERTIFICATE, &binNewCert, &pPEM );
-    JS_BIN_set( pRsp, (unsigned char *)pPEM, strlen( pPEM ));
+    JS_CMS_makeSignedDataOnly( &binNewCert, &binSigned );
+
+    JS_BIN_encodeBase64( &binSigned, &pBase64 );
+    JS_BIN_set( pRsp, (unsigned char *)pBase64, strlen( pBase64 ));
 
 end :
-    if( pPEM ) JS_free( pPEM );
+    if( pBase64 ) JS_free( pBase64 );
     if( pCSR ) JS_free( pCSR );
     JS_BIN_reset( &binCSR );
     JS_BIN_reset( &binNewCert );

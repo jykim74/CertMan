@@ -2760,8 +2760,7 @@ int DBMgr::delCertProfile( int nNum )
 
     sqlQuery.bindValue( 0, nNum );
 
-    sqlQuery.exec();
-    return 0;
+    return sqlQuery.exec();
 }
 
 int DBMgr::delCRLProfile( int nNum )
@@ -2771,9 +2770,7 @@ int DBMgr::delCRLProfile( int nNum )
 
     sqlQuery.bindValue( 0, nNum );
 
-    sqlQuery.exec();
-
-    return 0;
+    return sqlQuery.exec();
 }
 
 int DBMgr::delCertProfileExtensionList( int nProfileNum )
@@ -2783,7 +2780,7 @@ int DBMgr::delCertProfileExtensionList( int nProfileNum )
 
     sqlQuery.bindValue( 0, nProfileNum );
 
-    sqlQuery.exec();
+    return sqlQuery.exec();
 }
 
 int DBMgr::delCertProfileExtension( int nProfileNum, const QString strSN )
@@ -2794,7 +2791,7 @@ int DBMgr::delCertProfileExtension( int nProfileNum, const QString strSN )
     sqlQuery.bindValue( 0, nProfileNum );
     sqlQuery.bindValue( 1, strSN );
 
-    sqlQuery.exec();
+    return sqlQuery.exec();
 }
 
 int DBMgr::delCRLProfileExtensionList( int nProfileNum )
@@ -2804,7 +2801,7 @@ int DBMgr::delCRLProfileExtensionList( int nProfileNum )
 
     sqlQuery.bindValue( 0, nProfileNum );
 
-    sqlQuery.exec();
+    return sqlQuery.exec();
 }
 
 int DBMgr::delCRLProfileExtension( int nProfileNum, const QString strSN )
@@ -2815,7 +2812,7 @@ int DBMgr::delCRLProfileExtension( int nProfileNum, const QString strSN )
     sqlQuery.bindValue( 0, nProfileNum );
     sqlQuery.bindValue( 1, strSN );
 
-    sqlQuery.exec();
+    return sqlQuery.exec();
 }
 
 
@@ -2826,9 +2823,7 @@ int DBMgr::delCertRec( int nNum )
 
     sqlQuery.bindValue( 0, nNum );
 
-    sqlQuery.exec();
-
-    return 0;
+    return sqlQuery.exec();
 }
 
 int DBMgr::delCRLRec( int nNum )
@@ -2838,9 +2833,7 @@ int DBMgr::delCRLRec( int nNum )
 
     sqlQuery.bindValue( 0, nNum );
 
-    sqlQuery.exec();
-
-    return 0;
+    return sqlQuery.exec();
 }
 
 int DBMgr::delKeyPairRec(int nNum)
@@ -2849,9 +2842,7 @@ int DBMgr::delKeyPairRec(int nNum)
     sqlQuery.prepare( "DELETE FROM TB_KEY_PAIR WHERE NUM = ?" );
     sqlQuery.bindValue( 0, nNum );
 
-    sqlQuery.exec();
-
-    return 0;
+    return sqlQuery.exec();
 }
 
 int DBMgr::delReqRec(int nNum)
@@ -2860,9 +2851,7 @@ int DBMgr::delReqRec(int nNum)
     sqlQuery.prepare( "DELETE FROM TB_REQ WHERE SEQ = ?" );
     sqlQuery.bindValue( 0, nNum );
 
-    sqlQuery.exec();
-
-    return 0;
+    return sqlQuery.exec();
 }
 
 int DBMgr::delRevokeRec( int nNum )
@@ -2871,9 +2860,7 @@ int DBMgr::delRevokeRec( int nNum )
     sqlQuery.prepare( "DELETE FROM TB_REVOKED WHERE SEQ = ?" );
     sqlQuery.bindValue( 0, nNum );
 
-    sqlQuery.exec();
-
-    return 0;
+    return sqlQuery.exec();
 }
 
 int DBMgr::delUserRec(int nNum)
@@ -2882,9 +2869,7 @@ int DBMgr::delUserRec(int nNum)
     sqlQuery.prepare( "DELETE FROM TB_USER WHERE NUM = ?" );
     sqlQuery.bindValue( 0, nNum );
 
-    sqlQuery.exec();
-
-    return 0;
+    return sqlQuery.exec();
 }
 
 int DBMgr::delSignerRec(int nNum)
@@ -2893,9 +2878,7 @@ int DBMgr::delSignerRec(int nNum)
     sqlQuery.prepare( "DELETE FROM TB_SIGNER WHERE NUM = ?" );
     sqlQuery.bindValue( 0, nNum );
 
-    sqlQuery.exec();
-
-    return 0;
+    return sqlQuery.exec();
 }
 
 int DBMgr::delKMSRec( int nSeq )
@@ -2904,9 +2887,7 @@ int DBMgr::delKMSRec( int nSeq )
     sqlQuery.prepare( "DELETE FROM TB_KMS WHERE SEQ = ?" );
     sqlQuery.bindValue( 0, nSeq );
 
-    sqlQuery.exec();
-
-    return 0;
+    return sqlQuery.exec();
 }
 
 int DBMgr::delAdminRec( int nSeq )
@@ -2915,9 +2896,7 @@ int DBMgr::delAdminRec( int nSeq )
     sqlQuery.prepare( "DELETE FROM TB_ADMIN WHERE SEQ = ?" );
     sqlQuery.bindValue( 0, nSeq );
 
-    sqlQuery.exec();
-
-    return 0;
+    return sqlQuery.exec();
 }
 
 int DBMgr::addConfigRec( ConfigRec& configRec )
@@ -2940,8 +2919,7 @@ int DBMgr::addConfigRec( ConfigRec& configRec )
     sqlQuery.bindValue( i++, configRec.getName() );
     sqlQuery.bindValue( i++, configRec.getValue() );
 
-    sqlQuery.exec();
-    return 0;
+    return sqlQuery.exec();
 }
 
 int DBMgr::delConfigRec( int nNum )
@@ -2951,8 +2929,7 @@ int DBMgr::delConfigRec( int nNum )
 
     sqlQuery.bindValue( 0, nNum );
 
-    sqlQuery.exec();
-    return 0;
+    return sqlQuery.exec();
 }
 
 int DBMgr::modConfigRec( int nNum, ConfigRec configRec )
@@ -2970,8 +2947,7 @@ int DBMgr::modConfigRec( int nNum, ConfigRec configRec )
     sqlQuery.bindValue( i++, configRec.getValue() );
     sqlQuery.bindValue( i++, nNum );
 
-    sqlQuery.exec();
-    return 0;
+    return sqlQuery.exec();
 }
 
 int DBMgr::modConfigRec( int nKind, const QString strName, const QString strValue )
@@ -2987,8 +2963,7 @@ int DBMgr::modConfigRec( int nKind, const QString strName, const QString strValu
     sqlQuery.bindValue( i++, strValue );
     sqlQuery.bindValue( i++, strName );
 
-    sqlQuery.exec();
-    return 0;
+    return sqlQuery.exec();
 }
 
 int DBMgr::getConfigRec( int nNum, ConfigRec& configRec )
