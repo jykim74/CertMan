@@ -778,7 +778,7 @@ void TSPServer::responseUnauthorized()
     dateTime.setTime_t( time(NULL));
 
     QByteArray strRsp = "HTTP/1.0 401 Unauthorized\r\n";
-    strRsp += QString( "Data: %1\r\n" ).arg( dateTime.toString());
+    strRsp += QString( "Date: %1\r\n" ).arg( dateTime.toString());
     strRsp += "WWW-Authenticate: Berarer\r\n";
 
     if( tls_ == true )

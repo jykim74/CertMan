@@ -398,8 +398,6 @@ int LCNInfoDlg::getFreeLCN( const QString& strEmail, BIN *pLCN, QString& strErro
     manApplet->log( QString( "Body: %1" ).arg( strBody ));
 #endif
 
-    manApplet->log( QString( "Body: %1" ).arg( strBody ));
-
     ret = JS_HTTP_requestPost2(
         strURL.toStdString().c_str(),
         NULL,

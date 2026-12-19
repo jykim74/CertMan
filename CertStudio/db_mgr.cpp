@@ -1246,7 +1246,7 @@ int DBMgr::getSignerRec( int nNum, SignerRec& signerRec )
 int DBMgr::getSignerRecByDNHash( int nType, const QString strDNHash, SignerRec& signerRec )
 {
     QList<SignerRec> signerList;
-    QString strQuery = QString( "SELECT * FROM TB_SIGNER WHERE DNHASH = %1 AND TYPE = %2")
+    QString strQuery = QString( "SELECT * FROM TB_SIGNER WHERE DNHASH = '%1' AND TYPE = %2")
                            .arg( strDNHash ).arg( nType );
 
     _getSignerList( strQuery, signerList );

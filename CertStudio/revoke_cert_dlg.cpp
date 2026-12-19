@@ -55,7 +55,7 @@ void RevokeCertDlg::initialize()
     if( ret != 0 ) return;
 
     mSubjectDNText->setText( cert.getSubjectDN() );
-    mSerialText->setText( QString("%1").arg(cert.getNum()));
+    mSerialText->setText( QString("%1").arg(cert.getSerial()));
 
     QDateTime dateTime = QDateTime::currentDateTime();
     mRevokeDateTime->setDateTime( dateTime );

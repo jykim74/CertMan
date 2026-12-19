@@ -660,7 +660,7 @@ static const QString _getBCProfile( const QString strVal )
         }
         else
         {
-            strShow = QString( "PathLengthConstraint=None\n" );
+            strShow += QString( "PathLengthConstraint=None\n" );
         }
     }
 
@@ -1315,7 +1315,7 @@ static int _getCRLReason( const BIN *pBinExt, bool bShow, QString& strVal )
 
     ret = JS_PKI_getCRLReasonValue( pBinExt, &nReason );
 
-    if( nReason >= 0 ) strVal = crl_reasons[nReason];
+    if( nReason >= 0 && nReason <= 10 ) strVal = crl_reasons[nReason];
 
     return 0;
 }
@@ -4213,7 +4213,7 @@ const QString getExtUsage( int nExtUsage )
     else if( nExtUsage == JS_PKI_EXT_BOTH_CERT_FIRST )
         strUsage = "BothAndCertFirst";
     else if( nExtUsage == JS_PKI_EXT_BOTH_CSR_FIRST )
-        strUsage = "BothAdnCSRFirst";
+        strUsage = "BothAndCSRFirst";
     else
         strUsage = "Unknown";
 
@@ -4300,7 +4300,7 @@ int getKeyMechType( const QString strKeyMech )
 
 bool isEmail( const QString strEmail )
 {
-    QRegExp mailREX("\\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,4}\\b");
+    QRegExp mailREX("\\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}\\b");
     mailREX.setCaseSensitivity(Qt::CaseInsensitive );
 
     return mailREX.exactMatch( strEmail );

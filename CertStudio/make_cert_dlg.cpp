@@ -624,7 +624,13 @@ void MakeCertDlg::accept()
         ret = transExtInfoFromDBRec( &sExtInfo, profileExt );
 
         if( ret == 0 )
+        {
             JS_PKI_addExtensionInfoList( &pCertExtInfoList, &sExtInfo );
+        }
+        else
+        {
+            manApplet->elog( tr( "Invalid Extensions: %1").arg(JERR(ret)) );
+        }
     }
     /* need to support extensions end */
 

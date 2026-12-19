@@ -464,6 +464,10 @@ int ACMEServer::makeCert( const JIssueCertInfo *pIssueCertInfo, const JExtension
         ret = transExtInfoFromDBRec( &sExtInfo, profileExt );
         if( ret == 0 )
             JS_PKI_addExtensionInfoList( &pExtInfoList, &sExtInfo );
+        else
+        {
+            manApplet->elog( tr( "Invalid Extensions: %1").arg(JERR(ret)) );
+        }
     }
 
     ret = JS_PKI_getExtensionUsageList( profileRec.getExtUsage(), pExtInfoList, pCSRExtInfoList, &pNewExtInfoList );
@@ -2411,7 +2415,7 @@ int ACMEServer::runACME_Finalize( ACMEObject& acmeObj, QJsonObject& rspJson )
     rspJson["identifiers"] = stat.getIDListArray();
     rspJson["profile"] = "default";
     rspJson["finalize"] = strACME_URL( kACME_Finalize );
-    rspJson["autorizaions"] = jArr;
+    rspJson["authorizations"] = jArr;
 
     nStatus |= JS_ACME_STATUS_CERTIFICATE;
     stat.setStatus( nStatus );

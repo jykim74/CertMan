@@ -174,11 +174,17 @@ void MainWindow::closeEvent(QCloseEvent *event)
 
 void MainWindow::setTitle(const QString strName)
 {
-    QString strTitle = manApplet->getBrandMode();
-
+    QString strTitle;
 
     if( strName.length() >= 1 )
+    {
+        strTitle = manApplet->getBrand();
         strTitle += QString( " - %1" ).arg( strName );
+    }
+    else
+    {
+        strTitle = manApplet->getBrandMode();
+    }
 
     setWindowTitle( strTitle );
 }
@@ -5697,7 +5703,7 @@ void MainWindow::createRightTSPList()
     }
     else
     {
-        nTotalCount = manApplet->dbMgr()->getAuditCount();
+        nTotalCount = manApplet->dbMgr()->getTSPCount();
         manApplet->dbMgr()->getTSPList( nOffset, nLimit, tspList );
     }
 
@@ -6331,7 +6337,7 @@ void MainWindow::infoSigner(int seq)
     info( QString("Type         : %1 = %2\n").arg(getSignerTypeName(signerRec.getType()), nFieldWidth).arg(signerRec.getType()));
     info( QString("DN           : %1\n").arg(signerRec.getDN()));
     info( QString("DNHash       : %1\n").arg(signerRec.getDNHash()));
-    info( QString("Status       : %1 = %2\n").arg(getStatusName(signerRec.getType()), nFieldWidth).arg(signerRec.getStatus()));
+    info( QString("Status       : %1 = %2\n").arg(getStatusName(signerRec.getStatus()), nFieldWidth).arg(signerRec.getStatus()));
     info( QString("Info         : %1\n").arg(signerRec.getInfo()));
     info( QString("Certificate\n") );
 

@@ -347,6 +347,10 @@ int CAServer::makeCert( const JIssueCertInfo *pIssueCertInfo, BIN *pCert )
         ret = transExtInfoFromDBRec( &sExtInfo, profileExt );
         if( ret == 0 )
             JS_PKI_addExtensionInfoList( &pExtInfoList, &sExtInfo );
+        else
+        {
+            manApplet->elog( tr( "Invalid Extensions: %1").arg(JERR(ret)) );
+        }
     }
 
 
@@ -406,10 +410,15 @@ int CAServer::procCMP( const BIN *pReq, BIN *pRsp )
     int nProtectNid = -1;
 
     const char* kSYMAlg = "1.2.840.113533.7.66.13";
+    JP11_CTX    *pP11CTX = (JP11_CTX *)manApplet->P11CTX();
 
     memset( &sReqInfo, 0x00, sizeof(sReqInfo));
 
-    pSrvCTX = JS_CMP_getSrvCTX( NULL, &ca_cert_, &ca_pri_key_ );
+    if( p11_ == true )
+        pSrvCTX = JS_CMP_getSrvCTXByP11( NULL, &ca_cert_, pP11CTX, &ca_pri_key_ );
+    else
+        pSrvCTX = JS_CMP_getSrvCTX( NULL, &ca_cert_, &ca_pri_key_ );
+
     if( pSrvCTX == NULL )
     {
         log( QString( "failed to get server ctx" ) );

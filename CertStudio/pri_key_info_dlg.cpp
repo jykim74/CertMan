@@ -1010,7 +1010,7 @@ void PriKeyInfoDlg::setKey( const BIN *pKey, bool bPri )
     {
         mKeyTab->setCurrentIndex( 2 );
         mKeyTab->setTabEnabled(2, true);
-        setDSAKey( nKeyType );
+        setDSAKey( nKeyType, bPri );
     }
     else if( nKeyType == JS_PKI_KEY_TYPE_EDDSA
              || nKeyType == JS_PKI_KEY_TYPE_ML_KEM
